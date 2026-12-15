@@ -1,6 +1,6 @@
 {
  "id": "ch01-cs00",
- "description": "Cafe flashback at the very start (story000), dubbed line by line; the Spanish of the two men stays",
+ "description": "Cafe flashback at the very start (story000), dubbed line by line; what the two men say in Spanish stays Spanish, with new voices",
  "game_version": "Xbox Series v1.0.2.1",
  "rpf": "pack/story000/story000.rpf",
  "bank_offset": "0x16ea08000",
@@ -40,11 +40,15 @@
  "english_edge_max_s": 0,
  "dub_spans": [
   [
+   11.0,
+   17.7
+  ],
+  [
    22.6,
    23.8
   ],
   [
-   29.06,
+   26.6,
    33.68
   ],
   [

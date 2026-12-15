@@ -44,5 +44,12 @@
    "shift": -9.93333
   }
  ],
- "english_edge_max_s": 0
+ "english_edge_max_s": 0,
+ "line_gains": [
+  [
+   73.4,
+   74.33,
+   -3
+  ]
+ ]
 }

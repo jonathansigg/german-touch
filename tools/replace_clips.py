@@ -213,7 +213,7 @@ def main():
         arc = os.path.splitext(os.path.basename(rpf))[0]
         write_patch(os.path.join(patches, f'{scene}-{tid}-audio-{arc}-{bank + lo:x}.ftp'), rpf, bank + lo, old, parts)
         if len(col) >= 7 and col[4]:
-            texts.setdefault(col[4], []).append(col[6])
+            texts.setdefault(col[4], [col[6]])          # the same line recorded twice: one subtitle
         if a.preview:
             os.makedirs(a.preview, exist_ok=True)
             from streamed_exact import write_wav

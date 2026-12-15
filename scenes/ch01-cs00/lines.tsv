@@ -1,6 +1,11 @@
 # One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
 # id	code	speaker	start	end	latest	text	direction
+m1	73fea01a	Typ 1	11.13	13.51	13.60	Bro, ich sag's dir, der Laden está empingao.	excited, fast
+m2	2ab40d86	Typ 1	13.62	14.90	14.93	Warum je woanders hin?	fast, grinning
+m3	9880691d	Typ 2	14.95	17.28	17.60	Yo, bin dabei, Bro. Los, zeig her.	excited, fast
 01	c0b1397e	Lucia	22.69	23.40	23.75	Scheiße.	under her breath, frustrated
+m4	af6a16f0	Typ 1	26.74	28.02	28.05	Un cafecito, por favor.	casual, ordering
+m5	652f027b	Typ 2	28.08	28.98	29.04	Dos, y un menú.	casual, quick
 02	d3b9df8f	Lucia	29.10	30.55	30.70	Noch ein Wasser, bitte?	tired, polite
 03	1bd0efc0	Kellnerin	30.75	33.51	33.65	Noch eins? Nicht lieber 'ne Leche caliente?	chatty, teasing, brisk
 04	09984b4f	Lucia	34.18	34.83	35.40	Nur Wasser.	flat, embarrassed

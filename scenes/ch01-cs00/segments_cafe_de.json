@@ -1,29 +1,36 @@
 [
  {
-  "rec_start": 0.11,
-  "rec_end": 1.31,
-  "offset": 22.49,
+  "rec_start": 0.07,
+  "rec_end": 6.77,
+  "offset": 10.93,
+  "game_start": 11.0,
+  "game_end": 17.7
+ },
+ {
+  "rec_start": 11.67,
+  "rec_end": 12.87,
+  "offset": 10.93,
   "game_start": 22.6,
   "game_end": 23.8
  },
  {
-  "rec_start": 6.57,
-  "rec_end": 11.19,
-  "offset": 22.49,
-  "game_start": 29.06,
+  "rec_start": 15.67,
+  "rec_end": 22.75,
+  "offset": 10.93,
+  "game_start": 26.6,
   "game_end": 33.68
  },
  {
-  "rec_start": 11.63,
-  "rec_end": 12.97,
-  "offset": 22.49,
+  "rec_start": 23.19,
+  "rec_end": 24.53,
+  "offset": 10.93,
   "game_start": 34.12,
   "game_end": 35.46
  },
  {
-  "rec_start": 24.46,
-  "rec_end": 35.81,
-  "offset": 22.49,
+  "rec_start": 36.02,
+  "rec_end": 47.37,
+  "offset": 10.93,
   "game_start": 46.95,
   "game_end": 58.3
  }
