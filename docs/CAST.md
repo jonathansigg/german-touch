@@ -16,7 +16,7 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 | Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton, lebhaft | [anhören](samples/wilson.mp3) |
 | Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
 | Jason | GT Jason | `6WSW1BmNsUou341kHlAF` | Mitte dreissig, rauer, müder Bariton, ruhig und wortkarg | |
-| Cal | GT Cal | `C62VFPSfD2MHQoWtkLUH` | etwa vierzig, voll, rau, warm, laut und lustig | |
+| Cal | GT Cal 2 | `g8FPbfWgaoz6Yhl5RovO` | Ende dreissig, runder, kratziger Tenor, verspielt, albern, dramatisch | |
 | Donnie | GT Donnie | `oUSloaVNopIXDFd3665u` | etwa dreissig, dünn, sehr hell, näselnd, überdreht | |
 | Jasons erster Chef | GT Chef | `cFA4bVl8rXD2hcbkUhkY` | Ende sechzig, sehr tief, kratzig, langsam, ruhig bedrohlich | |
 | Lexa | GT Lexa | `FBAft5bZP21I8Pvv1Aps` | jung, klar, frech, viel Energie, leichter Akzent | |
