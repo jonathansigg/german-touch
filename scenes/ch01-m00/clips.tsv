@@ -2,3 +2,41 @@
 # id	archive	bank	clip	code	speaker	text	direction
 y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder raus?	bored, teasing
 y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausstarren, Girl. Ändert sich nix.	dry, worldly-wise
+l01	pack/story000/story000.rpf	0x31aae8000	06539370	58e16536	Lucia	Oh, du machst das immer noch? Lass hören.	amused, friendly
+z01	pack/story000/story000.rpf	0x31aae8000	0ca50837	4723c1bb	Zoey	Hinweis: „Planet der Liebe“. Dieser hier ist es jedenfalls nicht.	reading slowly, then dry
+l02	pack/story000/story000.rpf	0x31ab1c000	0fc1a746	9a0744b9	Lucia	Wie wär's mit Venus?	quick, helpful
+z02	pack/story000/story000.rpf	0x31ab1c000	1d314a73	b55e7b67	Zoey	Yo, das ... das passt. Nice. Oh ja, ich kannte mal 'ne Venus. Völlig irre, die Frau.	delighted, then laughing at a memory
+l03	pack/story000/story000.rpf	0x31ae37000	13a61ce5	218a00dd	Lucia	Was Gutes dabei?	casual
+a01	pack/story000/story000.rpf	0x31ae37000	159c2122	c7ba4d3f	Insassin	Ja, lauter Zeug, das mein Anwalt verpennt hat.	sarcastic, annoyed
+l04	pack/story000/story000.rpf	0x31ae37000	12b8ff84	d5dbe982	Lucia	War klar.	dry
+a02	pack/story000/story000.rpf	0x31ae37000	04a61c2a	ef149bf3	Insassin	Pflichtverteidiger können mich mal.	grumbling
+l05	pack/story000/story000.rpf	0x31ae23000	1b4f6b26	09b8a34a	Lucia	Hättest vielleicht vor dem Knast Jura studieren sollen, hm?	teasing
+a03	pack/story000/story000.rpf	0x31ae23000	121392ab	f6887cea	Insassin	Fick dich, Lucia.	deadpan, not really angry
+l06	pack/story000/story000.rpf	0x31ae12000	120fe042	d6537a39	Lucia	Immer noch dran, hm?	amused
+x01	pack/story000/story000.rpf	0x31ae12000	091ce589	a8dc9f4c	Lexa	Girl, wer nicht wirft, trifft auch nicht.	cheeky, out of breath, laughing
+w01	pack/story000/story000.rpf	0x31b1a1000	1101c866	58c5c3dd	Wilson	Caminos!	calling across the room
+w02	pack/story000/story000.rpf	0x31a929000	01d47135	ce14e853	Wilson	Zur Tür!	calling, firm
+l07	pack/story000/story000.rpf	0x31a387000	1e2a188d	e58e3687	Lucia	Na endlich, verdammt!	impatient, relieved
+l08	pack/story000/story000.rpf	0x31b5ba000	169ed7ef	0cca9062	Lucia	Yo, warum dauert das so lang?	impatient
+w03	pack/story000/story000.rpf	0x31b5ba000	0993b53c	47e5869b	Wilson	Shit, nicht gehört? Berater Reigns ist gefeuert.	quiet, gossiping
+l09	pack/story000/story000.rpf	0x31b5ba000	1def45dd	5a1bab07	Lucia	Oh, Shit. Und wen hab ich jetzt?	worried
+w04	pack/story000/story000.rpf	0x31b5ba000	10429c18	4172f9b2	Wilson	Irgendeine Gates. Mehr weiß ich nicht.	low, shrugging
+l10	pack/story000/story000.rpf	0x31b5d9000	03c3e17b	355fcbe7	Lucia	Yo, doch nicht wegen ...	lowering her voice, alarmed
+w05	pack/story000/story000.rpf	0x31b5d9000	0d0ec7db	216da403	Wilson	Nee, nee, alles gut. Er soll 'ne Insassin „beraten“ haben, mit den Händen in ihrer Hose.	calming, then dry
+l11	pack/story000/story000.rpf	0x31b5d9000	17300360	6b11b74a	Lucia	Bäh. Dreckskerl.	disgusted
+w06	pack/story000/story000.rpf	0x31a93c000	1b3b40d4	a1b5cafa	Wilson	Ich hab mich umgehört wegen Gates. Du bist nicht die Einzige, die fragt.	quiet, conspiratorial
+l12	pack/story000/story000.rpf	0x31b196000	0f6499ca	30890f59	Lucia	Und?	quick
+w07	pack/story000/story000.rpf	0x31b196000	02f67a86	3a4f22e5	Wilson	Stefanie Gates. Kommt vom County.	matter-of-fact
+w08	pack/story000/story000.rpf	0x31b1a1000	15cd7f4a	1335c3c8	Wilson	Zehn Jahre im Job, streng nach Vorschrift. Mehr hab ich nicht.	matter-of-fact
+l13	pack/story000/story000.rpf	0x31b1a1000	1b397ddb	44c5a6cf	Lucia	Super.	sarcastic
+w09	pack/story000/story000.rpf	0x31b1a1000	1cf9dd5e	250be768	Wilson	Sag ihr, was sie wissen muss. Ehrlich, kein Scheiß.	giving advice, serious
+w10	pack/story000/story000.rpf	0x31b1c0000	033cb787	ba42b3ef	Wilson	Und im County haben die's nicht so mit Humor, also ...	dry, warning
+l14	pack/story000/story000.rpf	0x31b1c0000	17d1ae5a	cbf0574a	Lucia	Brav sein?	dry, quick
+w11	pack/story000/story000.rpf	0x31b1c0000	08ef06e7	9dbcfae4	Wilson	Genau.	amused
+l15	pack/story000/story000.rpf	0x31b1c0000	0f966fe8	af639e31	Lucia	Okay.	quiet
+w12	pack/story000/story000.rpf	0x31b1c0000	01a8484b	117e6251	Wilson	Okay. Lucia Caminos ist hier.	official, into the room
+s01	pack/story000/story000.rpf	0x31b1c0000	08ef2489	23f80744	Stefanie	Rein mit ihr.	warm, from inside the room
+l16	pack/story000/story000.rpf	0x31b1c0000	14dd7607	f62aabaa	Lucia	Danke.	quiet
+s02	pack/story000/story000.rpf	0x31b36f000	1595809c	62c4a2cb	Stefanie	Lucia Caminos?	warm, questioning
+l17	pack/story000/story000.rpf	0x31b36f000	1b625c2d	38054d4d	Lucia	Klar.	hesitant
+s03	pack/story000/story000.rpf	0x31b36f000	049c53d8	8e287992	Stefanie	Bitte.	warm
