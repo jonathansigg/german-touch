@@ -43,6 +43,8 @@ python -I tools\assemble_lines.py scenes\ch01-cs02\scene.json
 
 It reads one file per line from `input/<id>/lines/<line id>.*`, trims and levels it, and places it at its time; a take too long for its slot is sped up by at most 15 %, beyond that it is refused. `"clean": true` on the `dubs` entry skips the voice separation of the recording. `line_repeats` copies a span that the game has twice on its track: in `ch01-cs02`, the first 9.93 s of the bank are a copy of what follows.
 
+`split_takes.py` cuts one long take of a speaker into line files at its pauses. `"english_edge_max_s": 0` keeps the English line that follows the dubbed part whole (by default, speech touching the edge is removed, up to 1.5 s).
+
 Set `DEMUCS_REPO` to a folder with the `htdemucs` model to use a local copy of it.
 
 ### Notes

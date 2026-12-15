@@ -10,7 +10,7 @@ Unofficial German fan dub, a fork of French Touch. Work in progress: one trial s
 
 | Szene | Inhalt | Stand |
 |---|---|---|
-| `ch01-cs02` | Gespräch mit der Bewährungshelferin, erster Teil | Text (Entwurf) und Zeiten fertig, Stimmen fehlen |
+| `ch01-cs02` | Gespräch mit der Bewährungshelferin, erster Teil | Stimmen, Ton-Patch und Untertitel gebaut, Test im Spiel steht aus |
 
 ## Stimmen
 

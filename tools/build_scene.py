@@ -135,7 +135,7 @@ def main():
     others = {f't{k}': T(k) for k in range(n_tracks) if k not in (tr['voice'], tr['audio_description'])}
     cfg = dict(t0=T(tr['voice']), en_voice=os.path.join(sep_voice, 'vocals.wav'), dubs=placed,
                out_dir=dub, others=others, preview=sc.get('preview', [0, 60]))
-    for key in ('extra_gain_db', 'game_end_cap', 'leak_refs', 'line_gains', 'match_tone'):
+    for key in ('extra_gain_db', 'game_end_cap', 'leak_refs', 'line_gains', 'match_tone', 'english_edge_max_s'):
         if key in sc:
             cfg[key] = sc[key]
     cfg_path = os.path.join(W, 'place.json')
