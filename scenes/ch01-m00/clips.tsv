@@ -1,0 +1,4 @@
+# Prison walk before ch01-cs02 (gameplay). One clip per row, see tools/replace_clips.py.
+# id	archive	bank	clip	code	speaker	text	direction
+y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder raus?	bored, teasing
+y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausstarren, Girl. Ändert sich nix.	dry, worldly-wise

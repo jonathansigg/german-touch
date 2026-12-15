@@ -3,6 +3,8 @@
     python -I tools/replace_clips.py <clips.tsv> <takes folder> --game "<game folder>" [--dist dist] [--preview folder]
 
 clips.tsv: <take id> <tab> <archive, e.g. pack/story000/story000.rpf> <tab> <bank offset> <tab> <clip id, hex>
+           [<tab> <subtitle code> <tab> <speaker> <tab> <text> <tab> <direction>]
+With a subtitle code, the texts of the written clips go to <scene folder>-text.ftt.
 The take of a line is <takes folder>/<take id>.wav (or .mp3, .flac, .ogg, .m4a).
 
 A gameplay line is one Opus stream of its bank, in the same 2048-byte pages as a cutscene track (docs/FORMATS.md).
@@ -109,11 +111,13 @@ def main():
     a = ap.parse_args()
     patches = os.path.join(a.dist, 'patches')
     os.makedirs(patches, exist_ok=True)
-    errors = 0
+    scene = os.path.basename(os.path.dirname(os.path.abspath(a.clips)))
+    errors, texts = 0, {}
     for line in open(a.clips, encoding='utf-8'):
         if not line.strip() or line.startswith('#'):
             continue
-        tid, rpf, bank, clip = line.rstrip('\n').split('\t')[:4]
+        col = line.rstrip('\n').split('\t')
+        tid, rpf, bank, clip = col[:4]
         bank, clip = int(bank, 0), int(clip, 16)
         path = find(a.takes, tid)
         if not path:
@@ -136,13 +140,20 @@ def main():
         m = min(len(back), len(y))
         snr = 10 * np.log10((y[:m] ** 2).sum() / max(((y[:m] - back[:m]) ** 2).sum(), 1e-12))
         arc = os.path.splitext(os.path.basename(rpf))[0]
-        write_patch(os.path.join(patches, f'{tid}-audio-{arc}-{bank + off:x}.ftp'), rpf, bank + off, old, new)
+        write_patch(os.path.join(patches, f'{scene}-{tid}-audio-{arc}-{bank + off:x}.ftp'), rpf, bank + off, old, new)
+        if len(col) >= 7 and col[4]:
+            texts.setdefault(col[4], []).append(col[6])
         if a.preview:
             os.makedirs(a.preview, exist_ok=True)
             from streamed_exact import write_wav
             write_wav(os.path.join(a.preview, f'{tid}_original.wav'), np.round(original[:samples] * 32767).astype(np.int16))
             write_wav(os.path.join(a.preview, f'{tid}_new.wav'), np.round(back * 32767).astype(np.int16))
         print(f'{tid}: clip {samples / SR:.2f} s, SNR {snr:.1f} dB  {note}')
+    if texts:
+        with open(os.path.join(patches, f'{scene}-text.ftt'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(f'# German Touch texts, {scene}: <key> = <text>\n')
+            f.writelines(f'{k} = {" ".join(v)}\n' for k, v in texts.items())
+        print(f'{len(texts)} texts')
     if errors:
         raise SystemExit(f'{errors} line(s) not written')
 
