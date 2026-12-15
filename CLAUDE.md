@@ -19,7 +19,7 @@ German Touch is the German fork of French Touch, a dub mod: a DLL (`dll/`) loade
 
 `ch01-cs02` is the trial scene: text and times in `lines.tsv` (subtitle lines 1-3 have no speech in the bank), takes go to `input/ch01-cs02/lines/`. Cast (ElevenLabs v4, chosen by ear, keep them): Lucia = "Kimi" (`oZ93adalcGPeqhpETMt5`), Stefanie = "Irene" (`ZswvODxwIaNVszyBPqBF`). Generate a character's lines in one prompt with a delivery tag per line, `[long pause]` between lines, stability 0.3 and no pace tag; shorten the text rather than speeding up a take. The patch passes the offline checks and plays in game (LarpCity, 2026-12-15: audio replaced, all 23 subtitles served). CI uploads the DLL and `test_ft.exe`, so no local gcc is needed.
 
-Story order at the start: `ch01-cs00` (cafe flashback, waitress = "Merle" `QXHnki3JKYlV5gTqZISB`, Spanish of the two men stays), `ch01-m00` (prison walk, single clips in `clips.tsv`; done: the window lines of Yolanda = "Fiona" `YSsw6Xh8H4vnTOiBI2n5`), then `ch01-cs02`. Clip replacement passes the offline test, not tested in game yet. `work/capture/match1.json` links the recorded lines of the prison walk to their clips.
+Story order at the start: `ch01-cs00` (cafe flashback, waitress = "Merle" `QXHnki3JKYlV5gTqZISB`, Spanish of the two men stays), `ch01-m00` (prison walk, single clips in `clips.tsv`; done: the window lines of Yolanda = designed voice "GT Yolanda" `zq8xEfwfI6Y3j7sto86I`), then `ch01-cs02`. Clip replacement passes the offline test, not tested in game yet. `work/capture/match1.json` links the recorded lines of the prison walk to their clips.
 
 ## Commands
 
