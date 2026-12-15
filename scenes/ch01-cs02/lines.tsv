@@ -1,33 +1,33 @@
 # One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
 # id	code	speaker	start	end	latest	text	direction
-04	537c043a	Stefanie	15.72	17.48	17.72	Darf ich Sie Lucia nennen,	freundlich, offen
-05	a9ba30b5	Stefanie	17.78	19.79	20.20	oder ist Ihnen ein anderer Name lieber?	freundlich, offen
-06	515cb198	Lucia	20.31	21.75	21.78	Lucia passt schon.	knapp, zurückhaltend
-07	630854ef	Stefanie	21.80	24.58	24.70	Okay, Lucia.	warm, ohne Eile
-08a	316971b2	Stefanie	24.80	25.48	26.30	Ich bin Stefanie.	warm
-08b	316971b2	Stefanie	26.40	27.38	28.20	Wissen Sie, warum Sie hier sind?	ruhig fragend
-09	43291531	Lucia	28.31	29.22	29.55	Pech gehabt, schätz ich.	trocken, müde
-10a	fc0506ea	Stefanie	29.63	30.78	31.00	Nein.	kurz auflachen nach dem Wort
-10b	fc0506ea	Stefanie	31.06	32.54	33.50	Ich meine, hier bei mir.	schmunzelnd
-10c	fc0506ea	Stefanie	33.63	34.56	35.50	Sie haben ein Formular ausgefüllt.	sachlich, freundlich
-11a	0dba2a54	Lucia	35.61	35.99	36.45	Ja.	knapp
-11b	0dba2a54	Lucia	36.56	37.38	37.85	Im Knast wird geredet.	trocken
-12	e6a35c23	Stefanie	37.93	39.08	39.60	Und was erzählt man sich so?	neugierig
-13	1217a058	Lucia	39.67	42.30	42.35	Dass hier viel mehr sitzen, als ihr unterkriegt,	nüchtern, leicht provozierend
-14	e7e94bfc	Lucia	42.40	44.04	44.25	und jetzt müsst ihr ein paar rauslassen.	nüchtern, leicht provozierend
-15a	f686e937	Stefanie	44.31	46.17	46.33	Na ja, nicht einfach rauslassen.	abwägend
-15b	f686e937	Stefanie	46.39	48.51	49.10	Es ist ein Programm mit Bewährungsaufsicht.	sachlich erklärend
-16	c83c0ca2	Stefanie	49.20	51.04	51.70	Hausarrest, elektronische Fußfessel.	sachlich aufzählend
-17	a4854591	Stefanie	51.82	53.44	54.05	Der Bezirk will ein paar Betten freibekommen.	sachlich
-18	d22720d4	Stefanie	54.16	55.97	56.90	Sie kämen für den Testlauf infrage.	ermutigend
-19	c7300ae6	Lucia	57.03	57.98	58.60	Und was muss ich dafür tun?	vorsichtig, misstrauisch
-20	f63ee903	Stefanie	58.75	61.48	62.00	Sie müssen mir nur helfen, Sie zu verstehen, okay?	warm, ernst gemeint
-21a	6cfbd67f	Stefanie	62.11	62.87	63.40	Erste Frage:	geschäftsmäßig
-21b	6cfbd67f	Stefanie	63.48	64.50	64.85	Wie kam es zu dem Ärger?	ruhig fragend
-22a	9b21b2ca	Lucia	64.92	67.39	67.90	Genau wie bei allen anderen hier drin.	müde, resigniert
-22b	9b21b2ca	Lucia	67.98	68.93	69.85	Ich hatte 'nen Scheißtag.	müde, trocken
-23	63404440	Lucia	69.95	70.92	71.45	Verdammt dämlich von mir.	leise, zu sich selbst
-24	919420e7	Stefanie	71.52	72.97	73.42	Es war also nicht geplant?	aufmerksam fragend
-25a	87b60d2b	Lucia	73.50	74.00	74.31	Nein.	schnell, bestimmt
-25b	87b60d2b	Lucia	74.34	77.69	79.20	Ich saß in 'nem Café, mein ganzes Leben ging den Bach runter, und ...	erzählend, wird leiser
-26	b888eed0	Lucia	79.30	81.08	81.20	da hab ich ein Zeichen bekommen.	nachdenklich, ruhig
+04	537c043a	Stefanie	15.72	17.48	17.72	Darf ich Sie Lucia nennen,	warm, unhurried
+05	a9ba30b5	Stefanie	17.78	19.79	20.20	oder lieber ein anderer Name?	warm, unhurried
+06	515cb198	Lucia	20.31	21.75	21.78	Lucia passt schon.	guarded, dry
+07	630854ef	Stefanie	21.80	24.58	24.70	Okay, Lucia.	warmly
+08a	316971b2	Stefanie	24.80	25.48	26.30	Ich bin Stefanie.	gentle
+08b	316971b2	Stefanie	26.40	27.38	28.28	Wissen Sie, warum Sie hier sind?	calm, curious
+09	43291531	Lucia	28.31	29.22	29.78	Pech, schätz ich.	tired half-laugh
+10a	fc0506ea	Stefanie	29.83	30.78	31.00	Nein.	amused, soft laugh
+10b	fc0506ea	Stefanie	31.06	32.54	33.50	Ich meine, hier bei mir.	smiling
+10c	fc0506ea	Stefanie	33.63	34.56	35.50	Wegen Ihres Formulars.	smiling
+11a	0dba2a54	Lucia	35.61	35.99	36.45	Ja.	flat
+11b	0dba2a54	Lucia	36.56	37.38	37.85	Spricht sich rum.	dry
+12	e6a35c23	Stefanie	37.93	39.08	39.60	Und was erzählt man sich so?	curious, amused
+13	1217a058	Lucia	39.67	42.30	42.35	Dass hier viel mehr sitzen, als ihr unterkriegt,	low voice, bitter
+14	e7e94bfc	Lucia	42.40	44.04	44.25	und jetzt müsst ihr ein paar rauslassen.	provoking
+15a	f686e937	Stefanie	44.31	46.17	46.60	Na ja, nicht ganz.	hesitant, weighing words
+15b	f686e937	Stefanie	46.65	48.51	49.10	Es ist ein Programm mit Bewährungsaufsicht.	matter-of-fact
+16	c83c0ca2	Stefanie	49.20	51.04	51.70	Hausarrest, elektronische Fußfessel.	matter-of-fact
+17	a4854591	Stefanie	51.82	53.44	54.05	Der Bezirk will ein paar Betten freibekommen.	dry, honest
+18	d22720d4	Stefanie	54.16	55.97	56.90	Sie kämen für den Testlauf infrage.	encouraging
+19	c7300ae6	Lucia	57.03	57.98	58.60	Was muss ich tun?	wary, hopeful
+20	f63ee903	Stefanie	58.75	61.48	62.00	Sie müssen mir nur helfen, Sie zu verstehen, okay?	sincere, softer
+21a	6cfbd67f	Stefanie	62.11	62.87	63.40	Erste Frage:	businesslike
+21b	6cfbd67f	Stefanie	63.48	64.50	64.85	Wie kam es dazu?	calm
+22a	9b21b2ca	Lucia	64.92	67.39	67.90	Genau wie bei allen anderen hier drin.	weary
+22b	9b21b2ca	Lucia	67.98	68.93	69.85	Ich hatte 'nen Scheißtag.	weary
+23	63404440	Lucia	69.95	70.92	71.45	Verdammt dämlich von mir.	muttering, ashamed
+24	919420e7	Stefanie	71.52	72.97	73.42	Es war also nicht geplant?	quiet, careful
+25a	87b60d2b	Lucia	73.50	74.00	74.31	Nein.	firm, defensive
+25b	87b60d2b	Lucia	74.34	77.69	79.20	Ich saß in 'nem Café, mein ganzes Leben ging den Bach runter, und ...	voice breaking slightly
+26	b888eed0	Lucia	79.30	81.08	81.20	da hab ich ein Zeichen bekommen.	quietly, to herself
