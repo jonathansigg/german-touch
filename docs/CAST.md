@@ -15,6 +15,10 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 | Stefanie | GT Stefanie | `z4oxg1EtmKa5JnD1Tlns` | Mitte vierzig, tief, rund, warm, ruhig | [anhören](samples/stefanie.mp3) |
 | Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton, lebhaft | [anhören](samples/wilson.mp3) |
 | Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
+| Jason | GT Jason | `6WSW1BmNsUou341kHlAF` | Mitte dreissig, rauer, müder Bariton, ruhig und wortkarg | |
+| Cal | GT Cal | `C62VFPSfD2MHQoWtkLUH` | etwa vierzig, voll, rau, warm, laut und lustig | |
+| Donnie | GT Donnie | `oUSloaVNopIXDFd3665u` | etwa dreissig, dünn, sehr hell, näselnd, überdreht | |
+| Jasons erster Chef | GT Chef | `cFA4bVl8rXD2hcbkUhkY` | Ende sechzig, sehr tief, kratzig, langsam, ruhig bedrohlich | |
 | Lexa | GT Lexa | `FBAft5bZP21I8Pvv1Aps` | jung, klar, frech, viel Energie, leichter Akzent | |
 | Insassin mit den Akten | GT Insassin Akten | `G8V52hdC7bA8fID7RokZ` | dunkel, rau, gereizt, spöttisch, leichter Akzent | |
 | Kellnerin im Café | Merle - Fresh and Natural (Bibliothek) | `QXHnki3JKYlV5gTqZISB` | jung, frisch, freundlich, natürlich | [anhören](samples/merle.mp3) |
@@ -42,17 +46,6 @@ Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 | Café: Polizistin | GT Polizistin | `isTpq7qQsJnZFDNXIjxD` | etwa 35, klar, ruhig, Routine |
 | Café: erster Mann | GT Cafe Typ 1 | `pkO6PmmRrXK6nhvNDegI` | jung, frech, warm, schnell |
 | Café: zweiter Mann | GT Cafe Typ 2 | `6mzq6j2XVn95XI7rIbqO` | jung, entspannt, amüsiert |
-
-## Noch zu besetzen
-
-Nur als Typ beschrieben. Beim Entwerfen der Stimme nie einen Schauspieler, Sprecher oder die Originalstimme nennen oder nachbauen.
-
-| Figur | Gesuchter Typ |
-|---|---|
-| Cal | laut, rau, warm, lustig |
-| Donny | hell, quietschig, überdreht |
-| Jasons erster Chef | alt, kratzig, wortkarg, leise bedrohlich |
-| Jason | offen |
 
 ## Einstellungen
 
