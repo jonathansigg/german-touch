@@ -4,7 +4,7 @@ on:
   pull_request:
   workflow_dispatch:
 env:
-  NAME: french-touch
+  NAME: german-touch
 jobs:
   dll:
     runs-on: windows-latest

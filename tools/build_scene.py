@@ -50,7 +50,7 @@ def write_texts(edits_path, out_path, scene_id):
     import text_patch
     edits = text_patch.load_edits(edits_path)
     with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(f'# French Touch texts, {scene_id}: <key> = <text>\n')
+        f.write(f'# German Touch texts, {scene_id}: <key> = <text>\n')
         for k, t in edits.items():
             if '\n' in t or '\r' in t:
                 raise SystemExit(f'{k}: a line break must be written ~n~')
@@ -63,7 +63,8 @@ def demucs(src, outdir):
     stem = os.path.splitext(os.path.basename(src))[0]
     dst = os.path.join(outdir, 'htdemucs', stem)
     if not os.path.exists(os.path.join(dst, 'vocals.wav')):
-        subprocess.run([sys.executable, '-m', 'demucs', '--two-stems', 'vocals', '-n', 'htdemucs', '-o', outdir, src], check=True)
+        repo = ['--repo', os.environ['DEMUCS_REPO']] if os.environ.get('DEMUCS_REPO') else []
+        subprocess.run([sys.executable, '-m', 'demucs', *repo, '--two-stems', 'vocals', '-n', 'htdemucs', '-o', outdir, src], check=True)
     return dst
 
 
@@ -108,7 +109,8 @@ def main():
     step('3. separation (Demucs)')
     sep = os.path.join(W, 'separation')
     sep_voice = demucs(T(tr['voice']), sep)
-    dubs = [(d, demucs(d['file'], sep)) for d in dub_list(sc)]
+    # "clean": a recording with nothing but the voice needs no separation (and cannot be aligned: it ships its segments)
+    dubs = [(d, None if d.get('clean') else demucs(d['file'], sep)) for d in dub_list(sc)]
 
     step('4. alignment')
     refs = [T(k) for k in tr['music'] + tr['sfx']] + [os.path.join(sep_voice, 'no_vocals.wav')]
@@ -117,12 +119,14 @@ def main():
         stem = os.path.splitext(os.path.basename(d['file']))[0]
         seg = os.path.join(scene_dir, d['segments']) if d.get('segments') else os.path.join(W, f'segments_{stem}.json')
         if not os.path.exists(seg):
+            if not sep_dub:
+                raise SystemExit(f'{seg} not found: run assemble_lines.py first')
             import align_dub, refine_cuts
             align = os.path.join(W, f'align_{stem}.json')
             align_dub.main(os.path.join(sep_dub, 'no_vocals.wav'), align, refs)
             refine_cuts.main(align, os.path.join(sep_dub, 'no_vocals.wav'), seg, refs)
         print(seg)
-        placed.append({'voice': os.path.join(sep_dub, 'vocals.wav'), 'segments': seg})
+        placed.append({'voice': os.path.join(sep_dub, 'vocals.wav') if sep_dub else d['file'], 'segments': seg})
 
     step('5. dub placement')
     dub = os.path.join(W, 'dub')

@@ -1,6 +1,6 @@
 {
  "id": "ch01-cs02",
- "description": "Interview with the parole officer, first part (story000), dubbed from game time 9 to 81 s; the robbery that follows is not dubbed",
+ "description": "Interview with the parole officer, first part (story000), dubbed from game time 15.5 to 81.6 s; the robbery that follows is not dubbed",
  "game_version": "Xbox Series v1.0.2.1",
  "rpf": "pack/story000/story000.rpf",
  "bank_offset": "0x16ed79000",
@@ -8,15 +8,40 @@
  "bank_crc32": "d0666d52",
  "tracks": {
   "voice": 0,
-  "echo": [1, 5],
-  "music": [3, 4],
-  "sfx": [2],
+  "echo": [
+   1,
+   5
+  ],
+  "music": [
+   3,
+   4
+  ],
+  "sfx": [
+   2
+  ],
   "audio_description": 6
  },
  "dubs": [
-  {"file": "input/ch01-cs02/prison_interview1.mp3", "segments": "segments_prison_interview1.json"}
+  {
+   "file": "input/ch01-cs02/interview_de.wav",
+   "segments": "segments_interview_de.json",
+   "clean": true
+  }
  ],
  "echo": "replace",
- "preview": [0, 90],
- "subtitles": {"edits": "subtitles.txt"}
+ "preview": [
+  0,
+  90
+ ],
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "lines": "lines.tsv",
+ "line_repeats": [
+  {
+   "from": 15.52,
+   "to": 19.82,
+   "shift": -9.93333
+  }
+ ]
 }

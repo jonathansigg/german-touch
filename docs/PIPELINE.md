@@ -33,6 +33,18 @@ Working files go to `work/<id>/` and the patches to `dist/patches/`, as `<id>-au
 | 9 | Compare the rebuilt tracks with the game's: bursts, echo level, lost effects (reports only) | `check_audio.py` | warnings |
 | 10 | Subtitles, if the scene has a `subtitles` entry ([SUBTITLES.md](SUBTITLES.md)) | `build_scene.py` | `dist/patches/<id>-text.ftt` |
 
+### Voices recorded or generated line by line
+
+Such files carry no game music, so step 4 cannot align them. The scene names a table of lines with their times instead (`"lines": "lines.tsv"`), and `assemble_lines.py` builds the recording and its segments before `build_scene.py` runs:
+
+```powershell
+python -I tools\assemble_lines.py scenes\ch01-cs02\scene.json
+```
+
+It reads one file per line from `input/<id>/lines/<line id>.*`, trims and levels it, and places it at its time; a take too long for its slot is sped up by at most 15 %, beyond that it is refused. `"clean": true` on the `dubs` entry skips the voice separation of the recording. `line_repeats` copies a span that the game has twice on its track: in `ch01-cs02`, the first 9.93 s of the bank are a copy of what follows.
+
+Set `DEMUCS_REPO` to a folder with the `htdemucs` model to use a local copy of it.
+
 ### Notes
 
 - **Alignment (4).** The recording's accompaniment (no voice) is matched against the game's music and SFX in 3 s windows; a cut in the recording shows as a jump in offset. A quiet take (voices in a silent room) only matches in a few windows, so the offset is not picked window by window: a Viterbi path over the whole take keeps one offset unless many windows confirm a jump, and only moves forward (a take skips parts of the game, it does not replay them). Each segment is then aligned to the sample (median over 6 s pieces with a clear match, so a repeating engine sound does not mislead it) and each cut is located exactly. On the five chapter-1 scenes, ignoring their shipped segments, this lands within 0.5 ms of them. Each recording is aligned on its own, so a long cutscene can come in several recordings: `"dubs"` in `scene.json` lists them, each with its `file` and, once aligned, the `segments` file shipped with the scene (which skips this step). Recordings must not overlap in game time; each one gets its own level match to the English voice.

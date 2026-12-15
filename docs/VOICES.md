@@ -1,0 +1,11 @@
+# Stimmen mit ElevenLabs erzeugen
+
+Alle Zeilen mit Text, Sprechhinweis und Zeiten stehen in `scenes/<Szene>/lines.tsv`.
+
+1. Pro Figur **eine feste Stimme** wählen und nie wechseln. Keine Stimme, die eine Originalfigur oder eine echte Person nachahmt.
+2. Modell **Eleven v4** (oder v3). Den Sprechhinweis als kurzes Wort in eckigen Klammern vor den Satz setzen, zum Beispiel `[tired]`, `[warmly]`, `[curious]`, `[laughs softly]`. Die Klammern werden nicht vorgelesen.
+3. **Eine Datei pro Zeile.** Dateiname = Nummer aus der ersten Spalte, zum Beispiel `04.mp3`, `08a.mp3`, `25b.wav`. Erlaubt sind WAV, FLAC, MP3, OGG und M4A.
+4. Ablegen in `input/<Szene>/lines/`.
+5. `python -I tools\assemble_lines.py scenes\<Szene>\scene.json` starten. Die Tabelle zeigt, welche Zeile fehlt oder zu lang ist. Bis 15 % Überlänge gleicht das Skript aus, darüber hinaus die Zeile neu erzeugen oder kürzen.
+
+Keine Musik, keinen Hall und keine Geräusche dazugeben: Der Hall des Raums wird aus den eigenen Spieldateien berechnet.

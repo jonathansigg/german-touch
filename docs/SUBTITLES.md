@@ -1,6 +1,6 @@
 # Subtitles
 
-Status: the lines of cutscene 1 are adapted to the dub in `scenes/ch01-cs01/subtitles.txt` and served by the DLL; tested in game.
+Status: the German lines of `ch01-cs02` are in `scenes/ch01-cs02/subtitles.txt`. The line codes are the same in every language of the game, so no capture in German is needed to replace them. Not tested in game yet.
 
 ## How the mod replaces them
 

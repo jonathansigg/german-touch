@@ -38,3 +38,6 @@ venv/
 .idea/
 Thumbs.db
 desktop.ini
+
+# Local tools (ffmpeg, libopus, Python environment)
+.tools/

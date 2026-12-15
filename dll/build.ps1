@@ -2,8 +2,8 @@
 #   powershell -ExecutionPolicy Bypass -File dll\build.ps1 [-Version 0.2.1] [-Test] [-Dist dir] [-Work dir] [-Scene ch01-cs01]
 # -Test needs <work>\<scene>\bank_original.awc and bank_dub.awc and <dist>\patches\<scene>-audio-*.ftp,
 # all produced by tools\build_scene.py.
-param([string]$Name = 'french-touch', [string]$Version = 'dev', [switch]$Test, [string]$Dist = '', [string]$Work = '',
-      [string]$Scene = 'ch01-cs01')
+param([string]$Name = 'german-touch', [string]$Version = 'dev', [switch]$Test, [string]$Dist = '', [string]$Work = '',
+      [string]$Scene = 'ch01-cs02')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $gcc = (Get-Command gcc -ErrorAction SilentlyContinue).Source
