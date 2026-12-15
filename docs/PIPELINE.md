@@ -33,6 +33,10 @@ Working files go to `work/<id>/` and the patches to `dist/patches/`, as `<id>-au
 | 9 | Compare the rebuilt tracks with the game's: bursts, echo level, lost effects (reports only) | `check_audio.py` | warnings |
 | 10 | Subtitles, if the scene has a `subtitles` entry ([SUBTITLES.md](SUBTITLES.md)) | `build_scene.py` | `dist/patches/<id>-text.ftt` |
 
+### Scenes without a usable echo
+
+`"echo": "none"` takes out what the echo tracks hold of the English voice, as predicted from the voice track, and adds no new echo; all other sounds stay. Use it where the echo tracks hold mostly other sounds (a TV, guests): the transfer function is then learnt from noise, and in `ch01-cs00` it gave the German voice a slap echo at 52 ms that the original does not have.
+
 ### Voices recorded or generated line by line
 
 Such files carry no game music, so step 4 cannot align them. The scene names a table of lines with their times instead (`"lines": "lines.tsv"`), and `assemble_lines.py` builds the recording and its segments before `build_scene.py` runs:

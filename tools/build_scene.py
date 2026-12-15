@@ -150,11 +150,17 @@ def main():
     import echo_transfer
     repl = {tr['voice']: voice_dub}
     replace = sc.get('echo', 'replace') == 'replace'
+    voice_new = voice_dub
+    if sc.get('echo') == 'none':    # only the echo predicted from the English voice goes out, everything else stays
+        from place_dub import load, save
+        voice_new = os.path.join(dub, 'no_voice.wav')
+        new_t0, alone = load(voice_dub), load(os.path.join(dub, 'dub_aligned.wav'))
+        save(voice_new, new_t0 - alone[:len(new_t0)])
     for k in tr['echo']:
         out = os.path.join(dub, f't{k}_dub.wav')
         if not os.path.exists(out):
             sep_k = os.path.join(demucs(T(k), sep), 'vocals.wav') if replace else None
-            echo_transfer.main(T(tr['voice']), voice_dub, T(k), out, replace=replace,
+            echo_transfer.main(T(tr['voice']), voice_new, T(k), out, replace=replace,
                                voicep=os.path.join(dub, 'dub_aligned.wav') if replace else None, track_voicep=sep_k)
         repl[k] = out
 
