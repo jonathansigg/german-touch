@@ -263,6 +263,8 @@ done:
 /* Each open file handle maps to the group of its archive (+1), or to 0 when no patch targets it. */
 #define TBL 16384
 #define KNOWN (1u << 31)
+#define LOGGED (1u << 30)      /* an archive whose reads go to the log (readlog.on) */
+static int readlog;
 static struct { ULONG_PTR h; DWORD v; } tbl[TBL];
 static SRWLOCK tbl_lock = SRWLOCK_INIT;
 
@@ -279,13 +281,19 @@ static DWORD classify(HANDLE h) {
     DWORD n = GetFinalPathNameByHandleW(h, path, 1024, FILE_NAME_NORMALIZED);
     if (n == 0 || n >= 1024) return KNOWN;
     const WCHAR *base = wcsrchr(path, L'\\'); base = base ? base + 1 : path;
+    const WCHAR *ext = wcsrchr(base, L'.');
+    DWORD known = KNOWN;
+    if (readlog && ext && _wcsicmp(ext, L".rpf") == 0) {
+        known |= LOGGED;
+        logf_("readlog file %llx %ls", (ULONGLONG)(ULONG_PTR)h, path);
+    }
     for (int g = 0; g < ngroups; g++) {
         if (_wcsicmp(base, groups[g].rpf) != 0) continue;
         for (int i = 0; i < npatches; i++)
             if (patches[i].group == g && patches[i].state == 0) prepare(&patches[i], path);
-        return KNOWN | (DWORD)(g + 1);
+        return known | (DWORD)(g + 1);
     }
-    return KNOWN;
+    return known;
 }
 
 static DWORD lookup(HANDLE h) {
@@ -341,16 +349,18 @@ static NTSTATUS NTAPI hook_read(HANDLE h, HANDLE ev, PVOID apc, PVOID ctx, PIO_S
                                 PVOID buffer, ULONG length, PLARGE_INTEGER off, PULONG key) {
     if (TlsGetValue(tls_guard)) return orig_read(h, ev, apc, ctx, iosb, buffer, length, off, key);
     TlsSetValue(tls_guard, (LPVOID)1);
-    int g = (int)(lookup(h) & ~KNOWN) - 1;
+    DWORD v = lookup(h);
+    int g = (int)(v & ~(KNOWN | LOGGED)) - 1;
     LONGLONG pos = -1;
-    if (g >= 0) {
+    if (g >= 0 || (v & LOGGED)) {
         if (off && !(off->HighPart == -1 && (off->LowPart == 0xFFFFFFFE || off->LowPart == 0xFFFFFFFF)))
             pos = off->QuadPart;
         else {
             IO_STATUS_BLOCK io; LARGE_INTEGER cur;
             if (qif && qif(h, &io, &cur, sizeof cur, 14 /* FilePositionInformation */) >= 0) pos = cur.QuadPart;
         }
-        if (pos < 0 || !overlaps(g, pos, length)) g = -1;
+        if (v & LOGGED) logf_("readlog %llx 0x%llx %lu", (ULONGLONG)(ULONG_PTR)h, pos, length);
+        if (g >= 0 && (pos < 0 || !overlaps(g, pos, length))) g = -1;
     }
     if (g < 0) {
         TlsSetValue(tls_guard, NULL);
@@ -435,6 +445,9 @@ static void start(HMODULE self) {
     logf_("%ls %s, %04d-%02d-%02d %02d:%02d:%02d, pid %lu", mod_name, FT_VERSION,
           st.wYear, st.wMonth, st.wDay, st.wHour, st.wMinute, st.wSecond, GetCurrentProcessId());
     load_patches(dir);
+    _snwprintf(path, MAX_PATH, L"%ls\\%ls\\readlog.on", dir, mod_name);
+    readlog = GetFileAttributesW(path) != INVALID_FILE_ATTRIBUTES;
+    if (readlog) logf_("readlog: every archive read logged (readlog.on)");
     start_texts(dir);
     if (!npatches) return;
     qif = (NtQueryInformationFile_t)GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtQueryInformationFile");

@@ -4,6 +4,15 @@
 
 > iospy and the mod DLL hook the same function: enable only one at a time.
 
+## Without iospy
+
+The mod DLL can log by itself while the dub plays. Create two empty files next to the patches, play the scene, read `mods\german-touch.log`, then delete them:
+
+- `mods\german-touch\readlog.on`: every read of an `.rpf` archive, as `readlog <handle> <offset> <length>` (`readlog file <handle> <path>` names the handle)
+- `mods\german-touch\textlog.on`: every text the game looks up, in order ([SUBTITLES.md](SUBTITLES.md))
+
+Both carry the same clock, so a line can be matched with the bank read just before it. Works only with at least one `.ftp` patch installed.
+
 ## Build
 
 ```powershell
