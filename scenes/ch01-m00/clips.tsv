@@ -2,6 +2,10 @@
 # id	archive	bank	clip	code	speaker	text	direction
 y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder raus?	bored, teasing
 y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausstarren, Girl. Ändert sich nix.	dry, worldly-wise
+n01	pack/story000/story000.rpf	0x31b269000	07b4e24c	fbabc121	Antonia	Ähm, sorry, tut mir leid.	embarrassed, half laughing
+l18	pack/story000/story000.rpf	0x31b269000	1ddd63d0	620b8e0f	Lucia	Echt jetzt?	annoyed, quick	1.5
+l19	pack/story000/story000.rpf	0x31b269000	0b70a100	705d2ab2	Lucia	Die sind spät.	impatient, quick
+y03	pack/story000/story000.rpf	0x31b269000	1b507082	c7885907	Yolanda	Ja? Mist.	dry	2.5
 l01	pack/story000/story000.rpf	0x31aae8000	06539370	58e16536	Lucia	Oh, du machst das immer noch? Lass hören.	amused, friendly
 z01	pack/story000/story000.rpf	0x31aae8000	0ca50837	4723c1bb	Zoey	Hinweis: „Planet der Liebe“. Dieser hier ist es jedenfalls nicht.	reading slowly, then dry
 l02	pack/story000/story000.rpf	0x31ab1c000	0fc1a746	9a0744b9	Lucia	Wie wär's mit Venus?	quick, helpful
@@ -12,14 +16,14 @@ l04	pack/story000/story000.rpf	0x31ae37000	12b8ff84	d5dbe982	Lucia	War klar.	dry
 a02	pack/story000/story000.rpf	0x31ae37000	04a61c2a	ef149bf3	Insassin	Pflichtverteidiger können mich mal.	grumbling
 l05	pack/story000/story000.rpf	0x31ae23000	1b4f6b26	09b8a34a	Lucia	Hättest vielleicht vor dem Knast Jura studieren sollen, hm?	teasing
 a03	pack/story000/story000.rpf	0x31ae23000	121392ab	f6887cea	Insassin	Fick dich, Lucia.	deadpan, not really angry
-l06	pack/story000/story000.rpf	0x31ae12000	120fe042	d6537a39	Lucia	Immer noch dran, hm?	amused
+l06	pack/story000/story000.rpf	0x31ae12000	120fe042	d6537a39	Lucia	Immer noch dran?	amused
 x01	pack/story000/story000.rpf	0x31ae12000	091ce589	a8dc9f4c	Lexa	Girl, wer nicht wirft, trifft auch nicht.	cheeky, out of breath, laughing
 w01	pack/story000/story000.rpf	0x31b1a1000	1101c866	58c5c3dd	Wilson	Caminos!	calling across the room
 w02	pack/story000/story000.rpf	0x31a929000	01d47135	ce14e853	Wilson	Zur Tür!	calling, firm
 l07	pack/story000/story000.rpf	0x31a387000	1e2a188d	e58e3687	Lucia	Na endlich, verdammt!	impatient, relieved
 l08	pack/story000/story000.rpf	0x31b5ba000	169ed7ef	0cca9062	Lucia	Yo, warum dauert das so lang?	impatient
 w03	pack/story000/story000.rpf	0x31b5ba000	0993b53c	47e5869b	Wilson	Shit, nicht gehört? Berater Reigns ist gefeuert.	quiet, gossiping
-l09	pack/story000/story000.rpf	0x31b5ba000	1def45dd	5a1bab07	Lucia	Oh, Shit. Und wen hab ich jetzt?	worried
+l09	pack/story000/story000.rpf	0x31b5ba000	1def45dd	5a1bab07	Lucia	Shit. Und wen hab ich jetzt?	worried
 w04	pack/story000/story000.rpf	0x31b5ba000	10429c18	4172f9b2	Wilson	Irgendeine Gates. Mehr weiß ich nicht.	low, shrugging
 l10	pack/story000/story000.rpf	0x31b5d9000	03c3e17b	355fcbe7	Lucia	Yo, doch nicht wegen ...	lowering her voice, alarmed
 w05	pack/story000/story000.rpf	0x31b5d9000	0d0ec7db	216da403	Wilson	Nee, nee, alles gut. Er soll 'ne Insassin „beraten“ haben, mit den Händen in ihrer Hose.	calming, then dry

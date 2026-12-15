@@ -57,7 +57,7 @@ Set `DEMUCS_REPO` to a folder with the `htdemucs` model to use a local copy of i
 
 ## Gameplay lines
 
-Lines spoken during play are single clips, not streamed banks: `replace_clips.py` codes a take into the pages of one clip, same size and same packet count per page, and writes one patch per clip. The take must fit in the length of the clip. The lips follow the English line.
+Lines spoken during play are single clips, not streamed banks: `replace_clips.py` codes a take into the pages of one clip, same size and packet count, renews its seek, peak and loudness tables ([FORMATS.md](FORMATS.md)), and writes one patch per clip. The take must fit in the length of the clip. The lips follow the English line.
 
 Nothing in the files links a clip to its text. `transcribe_clips.py` listens to the clips with a local Whisper model (GPU, separate environment with `faster-whisper`) and writes what each one says, to match against the text tables. The transcripts are the game's text and stay in `work/`.
 

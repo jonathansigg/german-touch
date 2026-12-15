@@ -21,10 +21,13 @@ Then `u32 info[n]` (stream id in the low 29 bits, chunk count in the high 3), th
 | `0x55` | data |
 | `0x76` | format: samples, rate at +8, codec at +28, channels at +29 |
 | `0x48` | streamed bank descriptor |
-| `0xa3` | start sample of each block |
+| `0xa3` | start sample of each block; on single clips, of each page, then of the last packet |
 | `0xbd` | markers (16 bytes each: name hash, sample position) |
-| `0x36` | peaks |
-| `0x5c`, `0xb2` | on dialogue lines (facial animation) |
+| `0x36` | on single clips: peak (`u16`, full scale 65535) of every 4096 samples, from the second window on; the first is in the format chunk at +26 |
+| `0x5c` | on dialogue lines: facial animation |
+| `0xb2` | on dialogue lines: pairs `u32` sample, `f32` loudness (400 ms window, every 4800 samples, K weighted, plus an offset per clip) |
+
+A dialogue clip with new sound and the old `0x36`/`0xb2` tables was heard chopped in game, as if muted in the pauses of the original line. `replace_clips.py` computes both again (confirmation in game pending).
 
 Codecs: `0x0B` Opus 48 kHz, `0x05` XMA2, `0x00`/`0x02` PCM.
 
