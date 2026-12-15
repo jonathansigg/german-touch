@@ -1,0 +1,3 @@
+# One subtitle per line, in order: <code> = <text>. ~n~ is a line break, ~n~~m~ a change of speaker.
+97a5f99f = Zum Tatort?~n~~m~Ja.
+698b1d6a = Nicht lange. Überall Polizei, ich hatte Schiss.

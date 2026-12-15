@@ -1,0 +1,5 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	cc3ee2d0	Lucia	0.67	1.63	2.95	So ziemlich.	dry
+02	9e010655	Lucia	3.06	3.97	4.8	Das Adrenalin ...	searching
+03	9e010655	Lucia	4.92	6.26	6.9	ich bin einfach weiter, wissen Sie?	honest

@@ -1,0 +1,19 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	8df7f0ca	Lucia	0.47	1.48	2.06	Ja, bin ich.	quiet, looking back
+02	8df7f0ca	Lucia	2.12	2.59	4.36	Ich meine ...	hesitant
+03	6b95ac06	Lucia	4.42	5.79	7.14	Keine Ahnung, das war so ...	searching for words
+04	6b061f34	Lucia	7.22	10.01	10.43	Hab's doch gesagt, das war verdammt dämlich.	ashamed, honest
+05	6d0e2344	Stefanie	10.49	12.12	12.46	Ich versuche nur, Sie zu verstehen.	sincere, gentle
+06	c43e51a3	Stefanie	12.52	13.93	15.38	Was ging Ihnen da durch den Kopf?	calm, curious
+07	d582f42c	Lucia	15.44	16.02	16.74	Das war alles ...	searching
+08	d582f42c	Lucia	16.8	17.98	18.16	Instinkt, oder so.	unsure
+09	d582f42c	Lucia	18.22	19	19.6	Mieser Instinkt.	dry, quiet
+10	a66915f9	Lucia	19.7	21.93	22.08	Ich wollte 'ne Sekunde zum Denken, und ...	quiet, honest
+11	b7c638b3	Lucia	24.95	26.41	26.86	ich weiß nicht mal mehr die Hälfte davon.	low, tired
+12	f1df2cf8	Stefanie	26.92	28.39	29.3	Woran erinnern Sie sich als Nächstes?	calm, gentle
+13	139f7078	Stefanie	31.8	34.5	34.66	Hier steht, Sie waren schon weg und kamen zurück?	reading, then puzzled
+15	2bd43685	Lucia	34.68	35.02	35.4	Ja,	quiet
+16	2bd43685	Lucia	35.49	36.04	36.42	ich meine,	hesitant
+17	2bd43685	Lucia	36.47	37.04	37.16	ich musste.	low, quiet
+18	520a02e8	Lucia	37.8	38.7	39.25	Alles voller Cops.	quiet, tense

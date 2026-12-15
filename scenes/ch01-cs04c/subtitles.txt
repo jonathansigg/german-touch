@@ -1,0 +1,2 @@
+# One subtitle per line, in order: <code> = <text>. ~n~ is a line break, ~n~~m~ a change of speaker.
+1b9c0c20 = das ist Vice City, da ist überall Wasser.

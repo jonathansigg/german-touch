@@ -1,0 +1,86 @@
+{
+ "id": "ch01-cs04",
+ "description": "Interview voice-over during the chase after ch01-cs02, base (story000)",
+ "game_version": "Xbox Series v1.0.2.1",
+ "rpf": "pack/story000/story000.rpf",
+ "bank_offset": "0x16f1d6000",
+ "bank_size": 1913104,
+ "bank_crc32": "17502970",
+ "tracks": {
+  "voice": 0,
+  "echo": [
+   1,
+   2
+  ],
+  "music": [],
+  "sfx": [],
+  "audio_description": 3
+ },
+ "dubs": [
+  {
+   "file": "input/ch01-cs04/voice_over_de.wav",
+   "segments": "segments_voice_over_de.json",
+   "clean": true
+  }
+ ],
+ "echo": "replace",
+ "preview": [
+  0,
+  57.2
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0,
+ "line_repeats": [
+  {
+   "from": 31.7,
+   "to": 37.16,
+   "shift": 7.9333
+  },
+  {
+   "from": 37.74,
+   "to": 39.3,
+   "shift": 7.9333
+  },
+  {
+   "from": 31.7,
+   "to": 34.665,
+   "shift": 15.8
+  },
+  {
+   "from": 34.67,
+   "to": 36.44,
+   "shift": 16.1333
+  },
+  {
+   "from": 36.45,
+   "to": 37.16,
+   "shift": 16.4
+  },
+  {
+   "from": 37.74,
+   "to": 39.3,
+   "shift": 16.84
+  }
+ ],
+ "dub_spans": [
+  [
+   0.3,
+   22.1
+  ],
+  [
+   24.9,
+   29.4
+  ],
+  [
+   31.7,
+   37.16
+  ],
+  [
+   37.74,
+   39.3
+  ]
+ ]
+}

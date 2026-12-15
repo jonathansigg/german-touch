@@ -45,7 +45,7 @@ def main(bank, targets, dump=None):
         edge = [float(np.abs(ref[a:a + 240] - x[a:a + 240]).max()) / 32768 for a in bounds[1:]]
         worst = min(per_block) if per_block else (float('nan'), -1)
         print(f'track {k}: SNR {snr(ref, x):.1f} dB; worst block {worst[1]} at {worst[0]:.1f} dB; '
-              f'max error at block joins {20 * np.log10(max(edge) + 1e-9):.1f} dBFS')
+              f'max error at block joins {20 * np.log10(max(edge, default=0) + 1e-9):.1f} dBFS')
         if dump:
             os.makedirs(dump, exist_ok=True)
             write_wav(os.path.join(dump, f't{k}_decoded.wav'), x.astype(np.int16))

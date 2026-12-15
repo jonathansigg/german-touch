@@ -1,0 +1,50 @@
+{
+ "id": "ch01-cs05",
+ "description": "Lucia is caught in the shop: two men pin her down, a woman calls the police (story000)",
+ "game_version": "Xbox Series v1.0.2.1",
+ "rpf": "pack/story000/story000.rpf",
+ "bank_offset": "0x16fa67000",
+ "bank_size": 463104,
+ "bank_crc32": "67d31df8",
+ "tracks": {
+  "voice": 0,
+  "echo": [
+   1,
+   2
+  ],
+  "music": [],
+  "sfx": [],
+  "audio_description": 3
+ },
+ "dubs": [
+  {
+   "file": "input/ch01-cs05/caught_de.wav",
+   "segments": "segments_caught_de.json",
+   "clean": true
+  }
+ ],
+ "echo": "replace",
+ "preview": [
+  0,
+  13.7
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0,
+ "dub_spans": [
+  [
+   1.25,
+   2.25
+  ],
+  [
+   3.0,
+   5.03
+  ],
+  [
+   9.1,
+   12.2
+  ]
+ ]
+}

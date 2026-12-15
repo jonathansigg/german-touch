@@ -1,0 +1,5 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	866de1c2	Lucia	1.11	1.71	3.3	Ein Seashark.	dry
+02	12cafa7a	Lucia	3.4	3.74	4.5	Ich meine,	hesitant
+03	12cafa7a	Lucia	4.57	6.18	6.75	das ist Vice City, da hat jeder einen.	dry, shrugging

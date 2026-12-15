@@ -1,0 +1,36 @@
+{
+ "id": "ch01-cs04d",
+ "description": "Interview voice-over during the chase, variant of the opening of ch01-cs04: Lucia fell from too high (story000)",
+ "game_version": "Xbox Series v1.0.2.1",
+ "rpf": "pack/story000/story000.rpf",
+ "bank_offset": "0x16f5b2000",
+ "bank_size": 698624,
+ "bank_crc32": "5ee4baa3",
+ "tracks": {
+  "voice": 0,
+  "echo": [
+   1,
+   2
+  ],
+  "music": [],
+  "sfx": [],
+  "audio_description": 3
+ },
+ "dubs": [
+  {
+   "file": "input/ch01-cs04d/voice_over_de.wav",
+   "segments": "segments_voice_over_de.json",
+   "clean": true
+  }
+ ],
+ "echo": "replace",
+ "preview": [
+  0,
+  8
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0
+}

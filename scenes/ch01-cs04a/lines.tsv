@@ -1,0 +1,7 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	97a5f99f	Stefanie	0.18	1.16	1.55	Zum Tatort?	surprised, careful
+02	97a5f99f	Lucia	1.62	1.95	3.1	Ja.	quiet
+03	698b1d6a	Lucia	3.19	4.11	4.4	Nicht lange.	quiet
+04	698b1d6a	Lucia	4.45	5.56	5.72	Überall Polizei,	tense
+05	698b1d6a	Lucia	5.77	6.68	6.95	ich hatte Schiss.	ashamed

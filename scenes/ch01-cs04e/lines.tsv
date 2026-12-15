@@ -1,0 +1,5 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	7d52c3cd	Stefanie	0.44	1.24	1.75	Aber Ihnen ging's gut?	concerned
+02	7d52c3cd	Lucia	1.83	2.21	3.5	Ja.	quiet
+03	8f056732	Lucia	3.62	5.82	6.6	Das Adrenalin kam, und ich bin einfach weiter.	looking back

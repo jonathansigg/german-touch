@@ -1,0 +1,13 @@
+# One subtitle per line, in order: <code> = <text>. ~n~ is a line break, ~n~~m~ a change of speaker.
+8df7f0ca = Ja, bin ich. Ich meine ...
+6b95ac06 = Keine Ahnung, das war so ...
+6b061f34 = Hab's doch gesagt, das war verdammt dämlich.
+6d0e2344 = Ich versuche nur, Sie zu verstehen.
+c43e51a3 = Was ging Ihnen da durch den Kopf?
+d582f42c = Das war alles ... Instinkt, oder so. Mieser Instinkt.
+a66915f9 = Ich wollte 'ne Sekunde zum Denken, und ...
+b7c638b3 = ich weiß nicht mal mehr die Hälfte davon.
+f1df2cf8 = Woran erinnern Sie sich als Nächstes?
+139f7078 = Hier steht, Sie waren schon weg und kamen zurück?
+2bd43685 = Ja, ich meine, ich musste.
+520a02e8 = Alles voller Cops.

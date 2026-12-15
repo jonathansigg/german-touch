@@ -12,7 +12,7 @@ No release yet. In the repository (state 2026-12-15):
 | `ch01-cs01` | Jason and Lucia meet, life together, call from prison | 106 takes |
 | `ch01-m01` | boat ride with Cal, Donnie on the radio | 74 takes |
 | `ch01-m02` | Jason takes the gun | 15 takes |
+| `ch01-cs04`, `ch01-cs04a` to `ch01-cs04j` | interview during the chase, ten openings depending on the escape route | 51 takes |
+| `ch01-cs05` | caught in the shop | 3 takes |
 
-In progress: `ch01-cs04` (interview during the chase, with one variant per escape route), `ch01-cs05` (caught in the shop).
-
-Coverage: 575 of the 759 subtitle entries with words in the game's first text table (76 %); well under 1 % of the whole game.
+Coverage: 607 of the 759 subtitle entries with words in the game's first text table (80 %); well under 1 % of the whole game.

@@ -1,0 +1,6 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	e33710c0	Lucia	0.87	1.15	1.88	Ja.	quiet
+02	e33710c0	Lucia	1.96	2.71	4.2	Die sind elektrisch.	dry
+03	f505b45d	Lucia	4.32	4.69	4.925	Hey,	defensive
+04	f505b45d	Lucia	4.93	6	6.75	ich hab genommen, was da war.	defensive, dry

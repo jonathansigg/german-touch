@@ -1,0 +1,5 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	1ca6520c	Verkäufer	1.30	2.06	2.20	Hab dich!	shouting, straining
+02	12743da8	Mann A	3.05	4.96	5.02	Yo, fuck, wir sind in den News, Bro!	shouting, thrilled
+03	2e2ff51f	Frau	9.16	12.10	12.80	Ja, hallo? Wir brauchen hier die Cops.	on the phone, nervous

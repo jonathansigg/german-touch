@@ -1,0 +1,5 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	29d2a88d	Lucia	0.42	0.64	1.68	Ja.	quiet
+02	29d2a88d	Lucia	1.76	3.68	4.44	In dem Moment klang das nach 'ner guten Idee.	rueful, dry
+03	7844456f	Lucia	4.52	6.26	6.9	Ich wusste nur, ich muss da weg.	tense, honest

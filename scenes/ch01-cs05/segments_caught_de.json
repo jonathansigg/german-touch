@@ -1,0 +1,23 @@
+[
+ {
+  "rec_start": 0.15,
+  "rec_end": 1.15,
+  "offset": 1.1,
+  "game_start": 1.25,
+  "game_end": 2.25
+ },
+ {
+  "rec_start": 1.9,
+  "rec_end": 3.93,
+  "offset": 1.1,
+  "game_start": 3.0,
+  "game_end": 5.03
+ },
+ {
+  "rec_start": 8.0,
+  "rec_end": 11.1,
+  "offset": 1.1,
+  "game_start": 9.1,
+  "game_end": 12.2
+ }
+]

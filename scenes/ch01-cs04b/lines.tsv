@@ -1,0 +1,6 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	4c3062b1	Lucia	0.55	0.96	1.55	Ja,	quiet
+02	4c3062b1	Lucia	1.62	1.98	3.1	äh ...	hesitant
+03	4c3062b1	Lucia	3.18	4.59	5.28	ich wusste nicht, was ich tu,	honest
+04	4c3062b1	Lucia	5.34	5.79	6.6	okay?	defensive

@@ -22,10 +22,10 @@ Was er nicht kann: Die Lippenbewegungen bleiben englisch. Radio, Fernseher und P
 
 | Bereich | Deutsch vertont |
 |---|---|
-| Anfang der Geschichte (Café bis Ende des Gesprächs mit Stefanie) | **rund 76 %** der Textzeilen (575 von 759) |
+| Anfang der Geschichte (Café bis Ende des Gesprächs mit Stefanie) | **rund 80 %** der Textzeilen (607 von 759) |
 | Ganzes Spiel | **deutlich unter 1 %** |
 
-Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabschnitt des Spiels. Es fehlen vor allem das Gespräch, das während der Flucht läuft, einige Polizeirufe und kurze Laute.
+Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabschnitt des Spiels. Es fehlen vor allem einige Polizeirufe, kurze Laute und Texte, zu denen im Spiel keine Aufnahme gefunden wurde.
 
 | Szene | Inhalt | Stand |
 |---|---|---|
@@ -35,7 +35,7 @@ Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabsch
 | `ch01-cs03` | Festnahme, Krankenwagen, Gespräch mit Stefanie, Teil 2 | vertont, noch nicht im Spiel geprüft |
 | `ch01-m03` | Überfall im Laden und Flucht (211 Sätze) | vertont, noch nicht im Spiel geprüft |
 | `ch01-cs01` | Jason und Lucia lernen sich kennen, Anruf aus dem Gefängnis | vertont, noch nicht im Spiel geprüft |
-| `ch01-cs04`, `ch01-cs05` | Gespräch während der Flucht, Festnahme im Laden | in Arbeit |
+| `ch01-cs04` bis `ch01-cs04j`, `ch01-cs05` | Gespräch während der Flucht (mit zehn Anfängen je nach Fluchtweg), Festnahme im Laden | vertont, noch nicht im Spiel geprüft |
 | `ch01-m01`, `ch01-m02` | Bootsfahrt mit Cal und Donnie, Jason holt die Waffe | vertont, noch nicht im Spiel geprüft |
 
 ## Voraussetzungen

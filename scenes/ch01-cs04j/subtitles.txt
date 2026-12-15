@@ -1,0 +1,3 @@
+# One subtitle per line, in order: <code> = <text>. ~n~ is a line break, ~n~~m~ a change of speaker.
+29d2a88d = Ja. In dem Moment klang das nach 'ner guten Idee.
+7844456f = Ich wusste nur, ich muss da weg.

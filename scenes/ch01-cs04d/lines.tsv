@@ -1,0 +1,4 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	1c4e82ee	Lucia	0.89	1.63	3.05	Viel zu tief.	dry, rueful
+02	2e092663	Lucia	3.16	5.57	6.4	Ich war ganz schön kaputt, aber ich bin weiter.	honest, matter-of-fact
