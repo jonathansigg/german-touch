@@ -16,11 +16,48 @@
   "sfx": [],
   "audio_description": 3
  },
- "dubs": [],
+ "dubs": [
+  {
+   "file": "input/ch01-m02/gun_de.wav",
+   "segments": "segments_gun_de.json",
+   "clean": true
+  }
+ ],
  "echo": "replace",
  "match_tone": true,
  "preview": [
   0,
   28
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0,
+ "dub_spans": [
+  [
+   1.91,
+   7.2
+  ],
+  [
+   7.78,
+   9.0
+  ],
+  [
+   9.36,
+   10.8
+  ],
+  [
+   11.01,
+   11.83
+  ],
+  [
+   12.12,
+   13.15
+  ],
+  [
+   14.01,
+   25.27
+  ]
  ]
 }

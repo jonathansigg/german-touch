@@ -36,7 +36,7 @@ Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabsch
 | `ch01-m03` | Überfall im Laden und Flucht (211 Sätze) | vertont, noch nicht im Spiel geprüft |
 | `ch01-cs01` | Jason und Lucia lernen sich kennen, Anruf aus dem Gefängnis | vertont, noch nicht im Spiel geprüft |
 | `ch01-cs04`, `ch01-cs05` | Gespräch während der Flucht, Festnahme im Laden | in Arbeit |
-| `ch01-m01`, `ch01-m02` | Bootsfahrt mit Cal und Donnie, Jason holt die Waffe | in Arbeit |
+| `ch01-m01`, `ch01-m02` | Bootsfahrt mit Cal und Donnie, Jason holt die Waffe | vertont, noch nicht im Spiel geprüft |
 
 ## Voraussetzungen
 
