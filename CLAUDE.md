@@ -17,7 +17,7 @@ German Touch is the German fork of French Touch, a dub mod: a DLL (`dll/`) loade
 
 ## State
 
-`ch01-cs02` is the trial scene: text and times in `lines.tsv` (subtitle lines 1-3 have no speech in the bank), takes go to `input/ch01-cs02/lines/`. Voices (ElevenLabs v4): Stefanie = library voice "Sabine" (`X3pPkRqi74RbpbXMpacI`), Lucia = "Kimi" (`oZ93adalcGPeqhpETMt5`); keep them. The patch is built and passes the offline checks; not tested in game yet. CI uploads the DLL and `test_ft.exe`, so no local gcc is needed.
+`ch01-cs02` is the trial scene: text and times in `lines.tsv` (subtitle lines 1-3 have no speech in the bank), takes go to `input/ch01-cs02/lines/`. Voices (ElevenLabs v4): Stefanie = library voice "Sabine" (`X3pPkRqi74RbpbXMpacI`), Lucia = "Kimi" (`oZ93adalcGPeqhpETMt5`); keep them. The patch passes the offline checks and plays in game (LarpCity, 2026-12-15: audio replaced, all 23 subtitles served). CI uploads the DLL and `test_ft.exe`, so no local gcc is needed.
 
 ## Commands
 

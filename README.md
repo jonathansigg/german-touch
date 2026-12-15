@@ -2,15 +2,15 @@
 
 Inoffizieller deutscher Fan-Dub für GTA VI auf PC-Runnern, gebaut auf [French Touch](https://github.com/frenchievi/french-touch). Ein kleiner Mod tauscht Sprache und Untertitel aus, während das Spiel die Dateien liest. **Auf der Festplatte wird keine Spieldatei verändert, und dieses Repo enthält keine Spieldateien, keine Tonaufnahmen und keinen Originaltext.**
 
-> **Stand: Versuch mit einer Szene, noch nicht im Spiel getestet.** Es gibt noch keinen Download.
+> **Stand: Versuch mit einer Szene, im Spiel getestet.** Es gibt noch keinen Download.
 
-Unofficial German fan dub, a fork of French Touch. Work in progress: one trial scene, not tested in game yet. The technical documentation is in English in [`docs/`](docs/).
+Unofficial German fan dub, a fork of French Touch. Work in progress: one trial scene, tested in game. The technical documentation is in English in [`docs/`](docs/).
 
 ## Was es gibt
 
 | Szene | Inhalt | Stand |
 |---|---|---|
-| `ch01-cs02` | Gespräch mit der Bewährungshelferin, erster Teil | Stimmen, Ton-Patch und Untertitel gebaut, Test im Spiel steht aus |
+| `ch01-cs02` | Gespräch mit der Bewährungshelferin, erster Teil | Deutsch vertont, im Spiel getestet (LarpCity) |
 
 ## Stimmen
 

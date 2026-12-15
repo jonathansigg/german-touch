@@ -1,6 +1,6 @@
 # Subtitles
 
-Status: the German lines of `ch01-cs02` are in `scenes/ch01-cs02/subtitles.txt`. The line codes are the same in every language of the game, so no capture in German is needed to replace them. Not tested in game yet.
+Status: the German lines of `ch01-cs02` are in `scenes/ch01-cs02/subtitles.txt`. The line codes are the same in every language of the game, so no capture in German is needed to replace them..
 
 ## How the mod replaces them
 
