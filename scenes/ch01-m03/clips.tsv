@@ -1,0 +1,213 @@
+# Hold-up in the shop, chase and interview voice-over after ch01-cs02 (gameplay). One clip per row, see tools/replace_clips.py.
+# id	archive	bank	clip	code	speaker	text	direction
+s001	pack/story000/story000.rpf	0x31a3c3000	17571a39	9fc3c4a4	Lucia	Spiel nicht mit mir, ich mein's ernst!	threatening, voice cracking; shouting
+s002	pack/story000/story000.rpf	0x31a482000	193fbce0	7b2bc1d6	Lucia	Argh! Was soll der Scheiß?	shocked, in pain; shouting
+s003	pack/story000/story000.rpf	0x31a489000	05fc6a88	8e5706e9	Lucia	Runter von mir!	struggling, furious; shouting
+s004	pack/story000/story000.rpf	0x31a489000	0971679a	bac9ff84	Lucia	Ah, Scheiße!	in pain; raised voice
+s005	pack/story000/story000.rpf	0x31a489000	13ec0a5b	78a25b80	Lucia	Hör auf!	struggling, furious; shouting
+s006	pack/story000/story000.rpf	0x31a489000	1d3c7953	60fbac33	Lucia	Yo, hör auf!	alarmed; shouting
+s007	pack/story000/story000.rpf	0x31a4a8000	011c0d9f	d2cc99de	Lucia	Runter! Los, runter, verdammt!	ordering, over-excited; shouting
+s008	pack/story000/story000.rpf	0x31a4a8000	03909289	9a03a84d	Lucia	Versucht's gar nicht!	threatening, nervous; shouting
+s009	pack/story000/story000.rpf	0x31a4a8000	0bfd2316	86e58211	Lucia	Ich mein's ernst!	aggressive, over the top; shouting, quick
+s010	pack/story000/story000.rpf	0x31a4a8000	0ee0e928	04d07de5	Lucia	Guck mich nicht an!	snapping; shouting, quick
+s011	pack/story000/story000.rpf	0x31a4a8000	1085ac72	2912466c	Lucia	Keine dummen Ideen, klar?	threatening, nervous; shouting
+s012	pack/story000/story000.rpf	0x31a4a8000	11092e8c	a47e3c1a	Lucia	Ist gleich vorbei! Versprochen!	trying to calm them, guilty; shouting, with a pause inside
+s013	pack/story000/story000.rpf	0x31a4a8000	15b936da	ebcacbda	Lucia	Keiner bewegt sich!	ordering everybody; shouting
+s014	pack/story000/story000.rpf	0x31a4a8000	18b27c7e	074702d6	Lucia	Tut mir leid, das ... Das dauert nicht lang!	guilty, stumbling over her words; shouting, with a pause inside
+s015	pack/story000/story000.rpf	0x31a4a8000	1ddb46d0	3745e2d3	Lucia	In 'ner Minute ist alles vorbei! Macht einfach, was ich sag!	ordering, then hurried; shouting, quick
+s016	pack/story000/story000.rpf	0x31a4a8000	1e3e8799	3e4f4318	Lucia	Versucht's gar nicht erst!	threatening; shouting
+s017	pack/story000/story000.rpf	0x31a4eb000	16e2bfe1	b9ff4d72	Mann A	Yo, nimm deinen Kram und verpiss dich einfach, klar?	annoyed, urging her to leave; shouting, quick
+s018	pack/story000/story000.rpf	0x31a4f4000	15e3650d	9b0f1e1f	Mann B	Hör auf zu zappeln!	straining, holding her down; shouting
+s019	pack/story000/story000.rpf	0x31a4f4000	173acaab	adce439d	Mann B	Ganz ruhig!	straining, trying to calm her; shouting
+s020	pack/story000/story000.rpf	0x31a4f4000	1db0c470	f6c25588	Mann B	Yo, chill mal!	alarmed; shouting
+s021	pack/story000/story000.rpf	0x31a4f4000	1f0b3e0a	08887914	Mann B	Ist vorbei! Ist vorbei! Krieg dich ein, verdammt!	straining, out of breath; shouting
+s022	pack/story000/story000.rpf	0x31a7b8000	19113ca9	f4c790d6	Lucia	Argh ... Scheiße.	in pain, getting up; raised voice, with a pause inside
+s023	pack/story000/story000.rpf	0x31a7ed000	1b0bc96e		Frau A	Nein, nein!	panicked; raised voice
+s024	pack/story000/story000.rpf	0x31a7f2000	07fc4e44	ec0d69e8	Mann A	Nimm das Geld!	nervous, pleading; raised voice, quick
+s025	pack/story000/story000.rpf	0x31a7f2000	0ca357c5		Mann A	Ey, yo!	startled; raised voice, quick
+s026	pack/story000/story000.rpf	0x31a7f2000	101d9eba	46e91fa2	Mann A	Wir machen kein' Stress!	nervous, placating; speaking voice
+s027	pack/story000/story000.rpf	0x31a7f2000	1a6bb356	708372d6	Mann A	Alles cool! Wie du willst!	nervous, placating; raised voice
+s028	pack/story000/story000.rpf	0x31a7f2000	1dcefa1d	512e342c	Mann A	Ich mach ja!	nervous, stammering; speaking voice
+s029	pack/story000/story000.rpf	0x31a810000	11f828ce	e3502ce8	Mann A	Niemals, Alter!	amazed, half laughing; raised voice
+s030	pack/story000/story000.rpf	0x31a810000	1498d77f		Frau A	Verdammt!	shocked; raised voice
+s031	pack/story000/story000.rpf	0x31a81d000	00635a1b	34227665	Frau A	Siehst du, was passiert? Siehst du das, Bitch? Selber schuld!	gloating, furious; raised voice
+s032	pack/story000/story000.rpf	0x31a81d000	0474f674	e95e60de	Mann A	Du hast sie, Mann. Halt sie unten! Halt sie unten!	egging him on, excited; raised voice, quick
+s033	pack/story000/story000.rpf	0x31a831000	053f54c7	f970d1e6	Frau A	Die Alte dreht durch!	frightened, incredulous; raised voice, with a pause inside
+s034	pack/story000/story000.rpf	0x31a831000	147c9d81	19441184	Mann B	Atmen, Baby. Alles gut.	soothing, quiet; speaking voice
+s035	pack/story000/story000.rpf	0x31a842000	02b21d6a	f9c6aaeb	Mann B	Bleib bei mir, Girl. Alles gut.	soothing, protective; low voice
+s036	pack/story000/story000.rpf	0x31a852000	10fe3afc	ff9c9309	Frau A	Oh, Baby ...	frightened, whimpering; shouting
+s037	pack/story000/story000.rpf	0x31a852000	13f794ea	f5637e93	Mann B	Alles cool, Baby. Alles cool.	soothing; raised voice
+s038	pack/story000/story000.rpf	0x31a861000	064a7310	10ff4f0d	Verkäufer	Nimm ... nimm einfach das Geld!	scared, stammering; shouting, with a pause inside
+s039	pack/story000/story000.rpf	0x31a868000	0f04f283	e849611d	Mann A	Die Knarre liegt da. Schnapp sie dir!	urgent, hushed; speaking voice, quick
+s040	pack/story000/story000.rpf	0x31a868000	14b86b6f	de7b4d81	Frau B	Bitte, beschütz uns. Bitte!	praying, desperate; raised voice, slow
+s041	pack/story000/story000.rpf	0x31a868000	1849c9b3	f8f2026a	Mann A	Er hat sie!	excited, impressed; raised voice
+s042	pack/story000/story000.rpf	0x31a87d000	173b5a0e	4af0bc8c	Mann B	Hinter mich, Baby. Bleib hinter mir.	protective, hushed; shouting
+s043	pack/story000/story000.rpf	0x31a8f0000	028a72c9	d385ca5a	Lucia	Das ist alles? Guck, dass du auch alles hast!	aggressive, distrustful; shouting, quick, with a pause inside
+s044	pack/story000/story000.rpf	0x31a8f0000	02f8d70d	8867341e	Lucia	Schneller!	barking; speaking voice
+s045	pack/story000/story000.rpf	0x31a8f0000	0ed84318	e5f46f37	Lucia	Bitte! Beeil dich!	begging and ordering at once; shouting
+s046	pack/story000/story000.rpf	0x31a8f0000	17e70b99	76b190b3	Lucia	Schneller, schneller!	barking; shouting
+s047	pack/story000/story000.rpf	0x31aa9b000	0afb17a4		Verkäufer	Verdammt!	cursing, deep voice; raised voice
+s048	pack/story000/story000.rpf	0x31aa9b000	0c7f9aa0		Verkäufer	Ah, Scheiße.	grumbling, resigned; speaking voice
+s049	pack/story000/story000.rpf	0x31aa9b000	10c1e331		Verkäufer	¡Mana pinga!	cursing in Spanish; low voice
+s050	pack/story000/story000.rpf	0x31aa9b000	138e28ca		Verkäufer	¡Cálmate, mija!	soothing, in Spanish; low voice, slow
+s051	pack/story000/story000.rpf	0x31aa9b000	1bb1f905		Verkäufer	Okay.	giving in; speaking voice
+s052	pack/story000/story000.rpf	0x31aca5000	14f106ff	05462e04	Mann B	Bro, was?	taken aback; whispery, no pitch
+s053	pack/story000/story000.rpf	0x31aca5000	1b9f57be	288e7494	Mann B	Hey ... Hey, hey, hey, wow!	startled, backing off; speaking voice
+s054	pack/story000/story000.rpf	0x31acb0000	0efe8319	0d5573be	Mann B	Hey ... Hey, hey, hey, wow!	startled, backing off; speaking voice
+s055	pack/story000/story000.rpf	0x31acb0000	1bf11ce6	8e0af527	Mann B	Bro, was?	taken aback; whispery, no pitch
+s056	pack/story000/story000.rpf	0x31acba000	015b48c8	c65fa946	Verkäufer	Ich geh ja schon.	harried, good-natured; speaking voice
+s057	pack/story000/story000.rpf	0x31acba000	060c949f	93ffd0d6	Mann A	Jaja. Da hatt ich grad hohe Sohlen an, okay?	a little embarrassed, defensive; raised voice
+s058	pack/story000/story000.rpf	0x31acba000	0960ed1c	787b19cd	Verkäufer	Moment. Un momento.	busy, friendly; speaking voice
+s059	pack/story000/story000.rpf	0x31acba000	0d4207f2	a8c26e0c	Frau A	Sorry.	small, embarrassed; low voice
+s060	pack/story000/story000.rpf	0x31acba000	130da57a	41efacb7	Mann A	Yo, Bro, mira, mira, da bin ich!	proud, showing his phone; low voice
+s061	pack/story000/story000.rpf	0x31acba000	1321cad0	bed1a675	Frau A	Nicht. Hör auf!	frightened, whimpering; raised voice, slow, with a pause inside
+s062	pack/story000/story000.rpf	0x31acba000	174a112e	96fcca81	Frau A	Was dauert das so lang? Ich hab noch was vor.	impatient, annoyed; speaking voice
+s063	pack/story000/story000.rpf	0x31acba000	1b108065	85c63463	Mann B	Das bist du? Eins fünfundneunzig?	teasing, doubtful; speaking voice
+s064	pack/story000/story000.rpf	0x31acba000	1b5065d7	2326ef1e	Mann B	Alter, was stimmt nicht mit dir?	indignant; shouting
+s065	pack/story000/story000.rpf	0x31acba000	1ed79369		Frau A	Bitte!	screaming, begging; shouting
+s066	pack/story000/story000.rpf	0x31ad06000	01434476	e2b4b986	Verkäufer	Verdammt. Verdammt noch mal!	resigned, under his breath; raised voice
+s067	pack/story000/story000.rpf	0x31ad06000	015e084f	566220eb	Lucia	Ich will keinem wehtun. Ich brauch nur Geld, schnell!	desperate, pleading; shouting, quick
+s068	pack/story000/story000.rpf	0x31ad06000	102c4abd	ed3c4e95	Lucia	Hände hoch! Das ist ein Überfall!	hold-up, adrenaline; shouting, quick
+s069	pack/story000/story000.rpf	0x31ad06000	10fa3746		Mann A	Oh, nee, Mann, no jodas.	incredulous, Spanish accent; speaking voice
+s070	pack/story000/story000.rpf	0x31ad06000	191fbd80	8cad8d85	Mann A	Scheiße, dieses Viertel, Mann. Hier kannst du echt nichts machen.	fed up, grumbling; speaking voice, with a pause inside
+s071	pack/story000/story000.rpf	0x31ad48000	1bc37dc8	2357eaff	Lucia	Mach schon!	screaming at the clerk; shouting, quick
+s072	pack/story000/story000.rpf	0x31ad48000	1c4d1fef	e33deac8	Lucia	Du! Kohle auf den Tresen, sofort, verdammt!	threatening, controlled; speaking voice, quick, with a pause inside
+s073	pack/story000/story000.rpf	0x31ad48000	1c8b6d75	24c279f0	Lucia	Fuck!	spat out; raised voice
+s074	pack/story000/story000.rpf	0x31ad56000	03db5d9a	b4a36119	Frau A	Shit, was soll das, Mann?	shocked, breathless; raised voice, with a pause inside
+s075	pack/story000/story000.rpf	0x31ad56000	171e39e0	470c05ec	Mann B	Okay, okay. Ganz ruhig, ruhig.	calming, careful; raised voice
+s076	pack/story000/story000.rpf	0x31ad67000	03c477ca	02226ced	Mann A	W-wir sind cool. Alles, alles cool.	stammering, placating; speaking voice
+s077	pack/story000/story000.rpf	0x31ad67000	14cff27a	8bf68097	Frau A	Ja, ja, klar doch!	frightened, eager to please; raised voice
+s078	pack/story000/story000.rpf	0x31ad81000	075b8e27	0e154f24	Mann B	Was du willst. Was du willst.	calm, placating; speaking voice, quick
+s079	pack/story000/story000.rpf	0x31ad81000	1710d594	57dfe2b8	Frau A	Okay ... okay ...	whimpering, scared; raised voice, with a pause inside
+s080	pack/story000/story000.rpf	0x31ad8f000	14e0326e	2a096a60	Lucia	Unten bleiben und Fresse halten!	screaming, threatening; shouting
+s081	pack/story000/story000.rpf	0x31ad8f000	169cfa29	20c757dc	Verkäufer	Ja! Äh ... ja.	nervous, stammering; raised voice, with a pause inside
+s082	pack/story000/story000.rpf	0x31ad9b000	091c672e	c789da01	Lucia	Hände auf den Kopf!	ordering; shouting, quick
+s083	pack/story000/story000.rpf	0x31ad9b000	10526e31	b487b3f5	Verkäufer	Mach ich doch! Guck!	scared, protesting; shouting
+s084	pack/story000/story000.rpf	0x31ada4000	0374f9ef	b424cd81	Mann B	Ich hab sie, verdammt!	triumphant, straining; raised voice, with a pause inside
+s085	pack/story000/story000.rpf	0x31ada4000	13ef70a6	4d9c806a	Lucia	Geh runter von mir, verdammt!	struggling, furious; shouting
+s086	pack/story000/story000.rpf	0x31adc0000	0d71528e	6c0e7f62	Lucia	Unten ... unten bleiben!	threatening, out of breath; shouting, with a pause inside
+s087	pack/story000/story000.rpf	0x31adc0000	0d8079e7		Lucia	Ah, Scheiße.	in pain; raised voice
+s088	pack/story000/story000.rpf	0x31adc0000	19e19d2c	10bfc8c6	Lucia	Und jetzt zurück! Sonst fang ich an zu schießen!	threatening, close to losing it; shouting, with a pause inside
+s089	pack/story000/story000.rpf	0x31ade7000	18aa29eb		Frau B	Bitte!	whimpering; speaking voice
+s090	pack/story000/story000.rpf	0x31adef000	13a504a8		Frau B	¡Ay, Dios mío!	frightened, in Spanish; speaking voice
+s091	pack/story000/story000.rpf	0x31adf5000	063134df		Frau B	Okay, okay! Tranquila, mamita ...	frightened, soothing; raised voice, slow
+s092	pack/story000/story000.rpf	0x31b31c000	0c988f7f		Frau B	¡No dispares! ¡No dispares!	begging, in Spanish; raised voice
+s093	pack/story000/story000.rpf	0x31b31c000	0d46d0da		Frau B	Sí, sí, sí, okay.	scared, obeying, in Spanish; speaking voice
+s094	pack/story000/story000.rpf	0x31b31c000	0f2c14a7		Frau B	¡Por favor! ¡Por favor!	begging, in Spanish; speaking voice
+s095	pack/story000/story000.rpf	0x31b31c000	131d5c8c		Frau B	¡No, no, no, no, no!	panicked, in Spanish; raised voice, quick
+s096	pack/story000/story000.rpf	0x31b31c000	167fa34d		Frau B	Yo no he hecho nada.	sobbing, in Spanish; raised voice, slow
+s097	pack/story000/story000.rpf	0x31b347000	01f10286		Frau B	¡Ay, dame fuerza, por favor, dame fuerza! ¡Ay!	praying, in Spanish; raised voice
+s098	pack/story000/story000.rpf	0x31b347000	0d575953		Frau B	¡Santa Bárbara bendita, protégeme! ¡Protégeme!	praying, in Spanish; speaking voice, slow
+s099	pack/story000/story000.rpf	0x31b347000	13df6663		Frau B	¡El demonio está aquí!	horrified, in Spanish; speaking voice
+s100	pack/story000/story000.rpf	0x31b363000	05951f6c		Frau B	¡Ay, Santa Bárbara, protégeme! ¡Por favor, esto es demasiado!	praying loudly, in Spanish; speaking voice
+s101	pack/story000/story000.rpf	0x31b3c2000	0ec67f55	311ce6ea	Lucia	Das ist ein Überfall! Ich will keinem wehtun. Ich brauch nur Geld, und zwar schnell!	hold-up, adrenaline, then pleading; shouting
+s102	pack/story000/story000.rpf	0x31b3d2000	084d4d66	289028a0	Mann A	Wer zum Teufel ...?	shaken; speaking voice, quick
+s103	pack/story000/story000.rpf	0x31b3d2000	15ca554e	8e4af414	Verkäufer	O Gott.	shaken, breathing out; low voice
+s104	pack/story000/story000.rpf	0x31b3db000	08ce3f07	d226827c	Verkäufer	Alles okay?	concerned; raised voice
+s105	pack/story000/story000.rpf	0x31b3db000	1a6c8ae2		Frau A	Mhm.	shaky; speaking voice
+s106	pack/story000/story000.rpf	0x31b3e3000	051ec678	fc2e17cd	Lucia	Du hast nichts gesehen!	threatening, hushed; raised voice
+s107	pack/story000/story000.rpf	0x31b3e3000	0e07ba33	169f4caf	Verkäufer	Alles klar.	submissive; speaking voice
+s108	pack/story000/story000.rpf	0x31b3e3000	127d2eb5	69c5f303	Verkäufer	Wie du willst.	submissive; speaking voice
+s109	pack/story000/story000.rpf	0x31b402000	00373060	90f775a1	Lucia	Hörst du mich?	sharp, controlled; speaking voice, quick
+s110	pack/story000/story000.rpf	0x31b402000	1298d523	43635a7a	Lucia	Komm, los jetzt!	pressing; low voice
+s111	pack/story000/story000.rpf	0x31b40a000	12f0c84b	edc02ca2	Lucia	Yo, wo zum Teufel sind die?	looking around, tense; shouting
+s112	pack/story000/story000.rpf	0x31b43b000	138f099b	b44a235a	Lucia	Wehe, da fehlt was.	distrustful, threatening; shouting, quick
+s113	pack/story000/story000.rpf	0x31b460000	17aef04c		Mann A	Was für 'n Scheiß. Ich hab noch was vor. ¡Coño!	impatient, grumbling, ends in a Spanish curse; speaking voice
+s114	pack/story000/story000.rpf	0x31b46e000	0353856e	c3b0f1d6	Lucia	Auf den Boden, sofort! Ich mach hier keinen Spaß!	threatening, shaking; shouting, with a pause inside
+s115	pack/story000/story000.rpf	0x31b478000	163e14fa	1c8c0443	Lucia	Ich will nur das Geld. Und ich will keinem wehtun.	nervous, trying to sound calm; shouting, quick
+s116	pack/story000/story000.rpf	0x31b481000	19077823	4c82810d	Lucia	Macht, was ich sag, dann passiert auch nichts!	threatening, controlled; raised voice
+s117	pack/story000/story000.rpf	0x31b4d6000	04ee6ba3	3615afeb	Verkäufer	Nimm's, mehr ist nicht da.	resigned, scared; speaking voice, quick, with a pause inside
+s118	pack/story000/story000.rpf	0x31b4dc000	0409ba7e	ac2d7369	Verkäufer	Bitte, nimm's einfach und geh.	low, pleading; low voice, with a pause inside
+s119	pack/story000/story000.rpf	0x31b4dc000	0a9e47a7	4f793a02	Verkäufer	Nimm's, gehört dir ... Geh einfach.	low, placating; raised voice, with a pause inside
+s120	pack/story000/story000.rpf	0x31b4dc000	1a17e69a	89be2e8b	Verkäufer	Da ... das ist alles.	low, trembling; speaking voice, quick, with a pause inside
+s121	pack/story000/story000.rpf	0x31b4f1000	1a47b7a1	5c0a4f96	Lucia	Mach bloß keinen Scheiß!	screaming a warning; shouting
+s122	pack/story000/story000.rpf	0x31b4f7000	0fd7bfeb	b947f9c7	Lucia	Hey! Kein Scheiß jetzt! Halt die Klappe, sonst stopf ich sie dir!	threatening, low, then rising; speaking voice, quick
+s123	pack/story000/story000.rpf	0x31b502000	0693a1c3	6906f66e	Lucia	Macht, was ich sag, dann passiert auch nichts!	threatening; shouting
+s124	pack/story000/story000.rpf	0x31b50a000	1871e399	d2c6997c	Lucia	Zurück!	ordering, short; speaking voice
+s125	pack/story000/story000.rpf	0x31b50e000	0e35a8bc	b9866752	Lucia	Versucht's gar nicht!	threatening, low; raised voice
+s126	pack/story000/story000.rpf	0x31b513000	1ec38aaa	fe52c63a	Lucia	Ich will keinem wehtun.	pleading, quiet; raised voice
+s127	pack/story000/story000.rpf	0x31b518000	063e078d	af588568	Verkäufer	Nicht schießen! Ich mach ja mit!	scared, obeying; shouting
+s128	pack/story000/story000.rpf	0x31b518000	112cdd6b	088eb7d3	Verkäufer	So 'n Scheiß.	taken aback; raised voice
+s129	pack/story000/story000.rpf	0x31b518000	11305d80	15b75224	Verkäufer	Ah! Okay, okay, ganz ruhig bleiben.	calming her and himself; speaking voice
+s130	pack/story000/story000.rpf	0x31b518000	137aa206	2c097ec8	Verkäufer	Ich mach alles, was du sagst.	placating; raised voice
+s131	pack/story000/story000.rpf	0x31b518000	18046b19		Verkäufer	¡Ay, Dios mío! ¡Coño!	cursing, in Spanish; raised voice, with a pause inside
+s132	pack/story000/story000.rpf	0x31b518000	1869ebf2	1e7463c6	Verkäufer	Ich mach's ja, siehst du?	nervous, hands shaking; raised voice, quick, with a pause inside
+s133	pack/story000/story000.rpf	0x31a7f2000	1673ab33	fa58867e	Mann A	Alles cool! Alles cool!	nervous, placating; shouting
+p001	pack/story000/story000.rpf	0x31a398000	0a96b02a	0ab13072	Polizistin	Hey, Sie da! Stehen bleiben!	police order; raised voice
+p002	pack/story000/story000.rpf	0x31a39e000	097feb01	a5170d13	Polizist	Flüchtig!	into the radio, matter-of-fact; raised voice
+p003	pack/story000/story000.rpf	0x31a39e000	170f908e	40b64453	Polizist	Sie läuft übers Dach!	into the radio, excited; shouting
+p004	pack/story000/story000.rpf	0x31a3a8000	1e13bdad	fa8ba4e0	Lucia	Scheiße!	startled, spotted by the police; whispery, no pitch
+p005	pack/story000/story000.rpf	0x31a3c3000	0b52c25b	e929d76f	Lucia	Raus aus dem Wagen!	threatening a driver; shouting, quick
+p006	pack/story000/story000.rpf	0x31a44d000	0976b6ea		Polizist	Hände auf den Rücken! Stehen bleiben!	police order; shouting, quick
+p007	pack/story000/story000.rpf	0x31a44d000	09d77fe9	675a20b7	Lucia	Ich mach doch mit! Fuck, ich seh 'n Scheiß!	in pain, blinded, panicked; shouting
+p008	pack/story000/story000.rpf	0x31a44d000	11c97f22	592b845a	Polizist	Los ... hoch mit dir.	rough, pulling her up; shouting, with a pause inside
+p009	pack/story000/story000.rpf	0x31a44d000	1f232c68	23e919d6	Lucia	Argh! Ihr habt mich, okay? Ich mach doch mit!	giving up, out of breath; shouting, with a pause inside
+p010	pack/story000/story000.rpf	0x31a46a000	08267c5f	6190d507	Lucia	Ich muss zurück ins Café, das ist gleich da. Ich muss ... ich muss zurück.	desperate, pleading; shouting
+p011	pack/story000/story000.rpf	0x31a46a000	1b84b26d		Polizist	Gefasst.	into the radio, calm; low voice
+p012	pack/story000/story000.rpf	0x31a46a000	1bdc58e8		Polizist	Komm.	curt; speaking voice
+p013	pack/story000/story000.rpf	0x31a46a000	1c31c69e	7e828eea	Lucia	Okay, okay.	giving in, scared; shouting
+p014	pack/story000/story000.rpf	0x31a889000	04ee92bd	372c4139	Passantin	Was?	startled; speaking voice, quick
+p015	pack/story000/story000.rpf	0x31a88d000	0937d23d	db7a7edf	Lucia	Oh, Scheiße! Argh!	frightened, falling; shouting
+p016	pack/story000/story000.rpf	0x31a894000	002c2330	ef7952fa	Lucia	Scheiße ... Scheiße! Ich krieg keine Luft, verdammt!	gasping for air, panicked; shouting, slow, with a pause inside
+p017	pack/story000/story000.rpf	0x31a894000	18c90bcd		Lucia	Los, komm!	straining, urging herself on; shouting, with a pause inside
+p018	pack/story000/story000.rpf	0x31a894000	1a681384	0137f677	Lucia	Scheiße, Scheiße ...	under her breath, exhausted; raised voice, with a pause inside
+p019	pack/story000/story000.rpf	0x31a8bf000	10f9c4da	3f99e488	Lucia	Wieso sind die schon da? Scheiße.	out of breath, frightened; shouting
+p020	pack/story000/story000.rpf	0x31a8bf000	1d8bdde6	a171a83a	Lucia	Scheiße, das ist übel.	worried, under her breath; raised voice
+p021	pack/story000/story000.rpf	0x31a8bf000	1ec4a06f	0e4c01ed	Lucia	Super Timing. Echt perfekt. Verdammt!	bitterly sarcastic, quiet; low voice, with a pause inside
+p022	pack/story000/story000.rpf	0x31a8d6000	057a70bb	f309a488	Lucia	Verdammt, die sind überall.	out of breath, alarmed; raised voice
+p023	pack/story000/story000.rpf	0x31a8d6000	0b063bd4	d788ed87	Lucia	Abhängen. Verdammt, ich muss die abhängen.	muttering to herself, driven; speaking voice
+p024	pack/story000/story000.rpf	0x31a8d6000	14bb0f3d	1d49f908	Lucia	Shit, die kleben an mir dran.	alarmed; shouting
+p025	pack/story000/story000.rpf	0x31a8d6000	183cd640	e1f00255	Lucia	Komm, du musst sie abhängen.	muttering to herself; speaking voice, quick
+p026	pack/story000/story000.rpf	0x31a908000	031dd0f0	c67434f9	Polizistin	Polizei! Stehen bleiben!	police order; raised voice
+p027	pack/story000/story000.rpf	0x31a908000	07027720	58c3d99a	Polizist	Renn bloß nicht weg!	police order, running; shouting
+p028	pack/story000/story000.rpf	0x31a908000	194c696e	ed110236	Polizist	Hände hoch! Bleiben Sie stehen!	police order; shouting, quick
+p029	pack/story000/story000.rpf	0x31a922000	0d81c286	1602a456	Lucia	Yo, wo zum Teufel sind die?	looking around, tense; shouting
+p030	pack/story000/story000.rpf	0x31a94e000	1669369b	5eaae4dc	Lucia	Komm, was machen wir jetzt?	urging, nervous; shouting
+p031	pack/story000/story000.rpf	0x31b3ef000	08e73131	a93ef364	Lucia	Meine Augen! Aah, meine scheiß Augen!	screaming in pain, blinded by pepper spray; shouting, slow, with a pause inside
+p032	pack/story000/story000.rpf	0x31b3ef000	1229d539	9b8957f9	Lucia	Argh, ich seh nichts!	in pain, blinded; raised voice, with a pause inside
+p033	pack/story000/story000.rpf	0x31b411000	02051a60	302b9b39	Polizist	Hey! Da haut eine ab!	calling to colleagues, running; shouting, quick
+p034	pack/story000/story000.rpf	0x31b411000	0e230c49	410f3d04	Polizist	Hey, Sie da auf dem Dach! Stehen bleiben!	police order, calling up; shouting
+p035	pack/story000/story000.rpf	0x31b411000	0e46fd61	3eea38b6	Polizist	Stehen bleiben!	police order; shouting
+p036	pack/story000/story000.rpf	0x31b425000	00b7ee0f	280cd13d	Polizist	Geben Sie auf! Runter auf den Boden!	police order; shouting, quick, with a pause inside
+p037	pack/story000/story000.rpf	0x31b425000	0609f7d8	5e333d89	Polizistin	Sie sind verhaftet!	police order; raised voice
+p038	pack/story000/story000.rpf	0x31b425000	0cea40b8	398f7442	Polizist	Hände hinter den Kopf!	police order; shouting
+p039	pack/story000/story000.rpf	0x31b425000	1ee7b5a0	4c5b99da	Polizistin	Keinen Quatsch!	police warning; shouting
+p040	pack/story000/story000.rpf	0x31b48a000	1bf084cc	6a9ae5e0	Lucia	Oh, Shit. Guck da nicht rüber ...	hushed, to herself, hiding; low voice, with a pause inside
+p041	pack/story000/story000.rpf	0x31b492000	064c677d	f0f9e573	Lucia	Schon wieder so einer?	annoyed, to herself; speaking voice, slow
+p042	pack/story000/story000.rpf	0x31b49a000	12fb34fc	5144861a	Lucia	Ernsthaft? Die sind ja überall.	exasperated, out of breath; shouting
+p043	pack/story000/story000.rpf	0x31b53c000	011dbd11		Lucia	Los, komm, los.	urging herself on, hushed; shouting
+p044	pack/story000/story000.rpf	0x31b53c000	04374343	91fd8e07	Lucia	Oh bitte, bitte.	begging the engine, desperate; raised voice
+p045	pack/story000/story000.rpf	0x31b53c000	04c20459		Lucia	Fuck!	cursing, short; shouting
+p046	pack/story000/story000.rpf	0x31b53c000	05f146bf	e9353c75	Lucia	Komm schon, bitte!	begging, desperate; raised voice
+p047	pack/story000/story000.rpf	0x31b53c000	0c6c53b4		Lucia	Shit!	hissed; whispery, no pitch
+p048	pack/story000/story000.rpf	0x31b53c000	15a1e618		Lucia	Fuck!	cursing; shouting
+p049	pack/story000/story000.rpf	0x31b53c000	1750697d	370e5822	Lucia	Scheiße, Scheiße!	hissed, panicked; whispery, no pitch
+p050	pack/story000/story000.rpf	0x31b53c000	1a892fe7		Lucia	Bitte.	begging, loud; raised voice
+p051	pack/story000/story000.rpf	0x31b567000	05bdb132	8c895414	Lucia	Ach, fuck!	exasperated, low; speaking voice
+p052	pack/story000/story000.rpf	0x31b567000	0d3fc031	80e09bed	Lucia	Oh, fuck!	cursing, startled; speaking voice
+p053	pack/story000/story000.rpf	0x31b567000	110c87cb		Lucia	Los, komm!	urging the engine on; raised voice
+p054	pack/story000/story000.rpf	0x31b567000	1a5c5a69		Lucia	Fuck.	under her breath; whispery, no pitch
+p055	pack/story000/story000.rpf	0x31b567000	1c7b9eae	b847ab90	Lucia	Komm, komm, komm!	panicked, rushed; shouting, quick
+p056	pack/story000/story000.rpf	0x31b567000	1f7d64ac		Lucia	Shit!	hissed; whispery, no pitch
+p057	pack/story000/story000.rpf	0x31b593000	029ac5df		Lucia	Weg da!	screaming at people in the way; shouting
+p058	pack/story000/story000.rpf	0x31b593000	032046e8	8e13b653	Lucia	Aus dem Weg!	shouting at people in the way; raised voice, quick
+p059	pack/story000/story000.rpf	0x31b593000	14eeea86		Lucia	Fuck!	shouting; raised voice
+p060	pack/story000/story000.rpf	0x31b593000	16522d4c	4401a228	Lucia	Weg da!	shouting at people in the way, furious; shouting
+p061	pack/story000/story000.rpf	0x31b593000	1970b38a	332e0081	Lucia	Los, komm! Shit, Shit, Shit!	panicked, rushed; raised voice
+p062	pack/story000/story000.rpf	0x31b593000	1c4bf941		Lucia	Komm!	shouting, urging; raised voice
+v001	pack/story000/story000.rpf	0x31a7c8000	075ef755	f64e9b62	Stefanie	Aber da war doch alles voller Polizei. Man suchte Sie noch.	calm, probing; speaking voice, quick
+v002	pack/story000/story000.rpf	0x31a7c8000	098ff9dc	88b2c040	Lucia	Ja, ich musste denen ausweichen.	quiet, looking back; speaking voice, quick, with a pause inside
+v003	pack/story000/story000.rpf	0x31a7da000	011397f1	4181abd9	Stefanie	Und da hat man Sie dann gefasst?	calm, probing; low voice
+v004	pack/story000/story000.rpf	0x31a7da000	0666e40c	f8231939	Stefanie	Und was war dann?	calm, curious; speaking voice
+v005	pack/story000/story000.rpf	0x31a7da000	14fba129	4fcb486c	Lucia	Nein. Ich hätt entkommen können.	quiet, sure of herself; speaking voice, with a pause inside
+v006	pack/story000/story000.rpf	0x31b388000	1c350920	4e8aca6e	Stefanie	Sie sind also weggerannt?	calm, probing; speaking voice
+v007	pack/story000/story000.rpf	0x31b38f000	1270d71c	5be12d34	Stefanie	Angefahren?	surprised; low voice, quick
+v008	pack/story000/story000.rpf	0x31b394000	1bcc3a3b	123f2864	Stefanie	Wow.	quietly impressed; speaking voice
+v009	pack/story000/story000.rpf	0x31b398000	1a59311c	8cfe65fc	Stefanie	In einem Boot?	surprised, disbelieving; raised voice, quick
+v010	pack/story000/story000.rpf	0x31b39d000	08e6d8fe	1e45ec4a	Stefanie	Sie sind geschwommen?	surprised, disbelieving; shouting
+v011	pack/story000/story000.rpf	0x31b3a2000	1b0a1960	5f92607d	Stefanie	Auf einem ... was?	disbelieving; raised voice, quick
+v012	pack/story000/story000.rpf	0x31b3a8000	0cad7fa7	6973e8a1	Stefanie	Ein geklautes Motorrad?	matter-of-fact, raised eyebrow; speaking voice
+v013	pack/story000/story000.rpf	0x31b3ae000	1c84ad26	ce345301	Stefanie	Fahrrad?	quietly disbelieving; low voice
+v014	pack/story000/story000.rpf	0x31b3b2000	0c1e94e6	909e56c3	Stefanie	Ein Moped?	dry; low voice
+v015	pack/story000/story000.rpf	0x31b3b6000	0351d3e7	c13d258f	Stefanie	Sie sind umgekehrt?	surprised, careful; speaking voice
+v016	pack/story000/story000.rpf	0x31b3bc000	09eaeca4	bf4b06c5	Stefanie	Wie tief sind Sie da gefallen?	concerned; speaking voice

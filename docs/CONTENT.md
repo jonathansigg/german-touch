@@ -8,7 +8,9 @@ No release yet. In the repository (state 2026-12-15):
 | `ch01-m00` | prison walk, single clips in play | 361 clips |
 | `ch01-cs02` | interview, first part (15.5 to 81.4 s), then Lucia leaves the cafe for the shop (85.6 to 111.3 s) | 46 takes |
 | `ch01-cs03` | arrest, ambulance, cafe, interview, second part | 55 takes |
+| `ch01-m03` | hold-up in the shop and chase, single clips in play | 211 clips |
+| `ch01-cs01` | Jason and Lucia meet, life together, call from prison | 106 takes |
 
-Missing up to the first scene with Jason and Cal: the hold-up in the shop and the chase (single clips in play).
+In progress: `ch01-cs04` (interview during the chase, with one variant per escape route), `ch01-cs05` (caught in the shop), `ch01-m01` and `ch01-m02` (boat with Cal and Donnie).
 
-Coverage: 405 of the 759 subtitle entries with words in the game's first text table (53 %); well under 1 % of the whole game.
+Coverage: 575 of the 759 subtitle entries with words in the game's first text table (76 %); well under 1 % of the whole game.

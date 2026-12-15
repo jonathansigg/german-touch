@@ -32,7 +32,7 @@ Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 | Figur | Stimme | Voice-ID | Beschreibung |
 |---|---|---|---|
 | Antonia | GT Antonia | `1sAJKTs9DdugHXlxMjqa` | jung, leicht kratzig, locker, leichter Akzent |
-| Shayna | GT Shayna | `iRE2g12Ci67G59NcqqPE` | laut, hell, selbstbewusst |
+| Shayna, Überfall: Kundin | GT Shayna | `iRE2g12Ci67G59NcqqPE` | laut, hell, selbstbewusst |
 | Isabelle | GT Isabelle | `M0WOPOGV341pNhLR5es4` | laut, ausdrucksstark |
 | Tera, rufende Insassinnen | GT Tera | `gSOhPRhlvdpNY6JlMxA9` | scharf, laut, aufbrausend |
 | Connie | GT Connie | `nChHQeMXDWcdU0KcKBfs` | tief, heiser, gelassen, trocken |
@@ -40,11 +40,12 @@ Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 | Insassin, die über Denese spricht | GT Insassin Denese | `KKsrXG3fn5sfw1rpn3gV` | tief, heiser, kühl |
 | Insassin am Telefon | Hannah - Warm, lively, conversational (Bibliothek) | `zvyy63RNSf5TkjmNRMDJ` | hell, lebhaft, klares Hochdeutsch |
 | Wärterin, Beamtin im Krankenwagen | GT Waerterin | `RpWBJOkfn1TW6tU4NFue` | hart, streng, knappe Befehle |
-| Johnson, Beamter in `ch01-cs03` | GT Johnson | `9K1Fg1ZzWnNtu8bGnZyX` | klar, locker, etwas gelangweilt |
-| Sanitäter | GT Sanitaeter | `VzscUeSVH9xVsGu878ZY` | etwa 35, tief, ruhig, sachlich |
-| Café: Chefin | GT Cafe Chefin | `o8UY4PLXWHtX4MlS2zdd` | über fünfzig, rau, ungeduldig, schnell |
+| Johnson, Beamter in `ch01-cs03`, Überfall: Kunde B, erster Polizist in `ch01-cs01` | GT Johnson | `9K1Fg1ZzWnNtu8bGnZyX` | klar, locker, etwas gelangweilt |
+| Sanitäter, Überfall: Polizist, zweiter Polizist in `ch01-cs01` | GT Sanitaeter | `VzscUeSVH9xVsGu878ZY` | etwa 35, tief, ruhig, sachlich |
+| Café: Chefin, Überfall: ältere Kundin | GT Cafe Chefin | `o8UY4PLXWHtX4MlS2zdd` | über fünfzig, rau, ungeduldig, schnell |
 | Café: Polizistin | GT Polizistin | `isTpq7qQsJnZFDNXIjxD` | etwa 35, klar, ruhig, Routine |
-| Café: erster Mann | GT Cafe Typ 1 | `pkO6PmmRrXK6nhvNDegI` | jung, frech, warm, schnell |
+| Überfall: Verkäufer | GT Verkaeufer | `C8WP7XWrtuWTuKeMYzMz` | etwa fünfzig, warm, abgenutzt, leichter Akzent |
+| Café: erster Mann, Überfall: Kunde A | GT Cafe Typ 1 | `pkO6PmmRrXK6nhvNDegI` | jung, frech, warm, schnell |
 | Café: zweiter Mann | GT Cafe Typ 2 | `6mzq6j2XVn95XI7rIbqO` | jung, entspannt, amüsiert |
 
 ## Einstellungen

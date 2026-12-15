@@ -1,35 +1,35 @@
 # Prison walk before ch01-cs02 (gameplay). One clip per row, see tools/replace_clips.py.
 # id	archive	bank	clip	code	speaker	text	direction
-y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder raus?	bored, teasing
-y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausstarren, Girl. Ändert sich nix.	dry, worldly-wise
+y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder aus dem Fenster?	bored, teasing
+y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausgucken, Girl! Ändert nix!	dry, worldly-wise
 n01	pack/story000/story000.rpf	0x31b269000	07b4e24c	fbabc121	Antonia	Ähm, sorry, tut mir leid.	embarrassed, half laughing
 l18	pack/story000/story000.rpf	0x31b269000	1ddd63d0	620b8e0f	Lucia	Echt jetzt?	annoyed, quick	1.5
 l19	pack/story000/story000.rpf	0x31b269000	0b70a100	705d2ab2	Lucia	Die sind spät.	impatient, quick
 y03	pack/story000/story000.rpf	0x31b269000	1b507082	c7885907	Yolanda	Ja? Mist.	dry	2.5
 l01	pack/story000/story000.rpf	0x31aae8000	06539370	58e16536	Lucia	Oh, du machst das immer noch? Lass hören.	amused, friendly
-z01	pack/story000/story000.rpf	0x31aae8000	0ca50837	4723c1bb	Zoey	Hinweis: „Planet der Liebe“. Dieser hier ist es jedenfalls nicht.	reading slowly, then dry
+z01	pack/story000/story000.rpf	0x31aae8000	0ca50837	4723c1bb	Zoey	Hinweis: „Planet der Liebe“. Der hier ist es jedenfalls nicht.	reading slowly, then dry
 l02	pack/story000/story000.rpf	0x31ab1c000	0fc1a746	9a0744b9	Lucia	Wie wär's mit Venus?	quick, helpful
 z02	pack/story000/story000.rpf	0x31ab1c000	1d314a73	b55e7b67	Zoey	Yo, das ... das passt. Nice. Oh ja, ich kannte mal 'ne Venus. Völlig irre, die Frau.	delighted, then laughing at a memory
 l03	pack/story000/story000.rpf	0x31ae37000	13a61ce5	218a00dd	Lucia	Was Gutes dabei?	casual
 a01	pack/story000/story000.rpf	0x31ae37000	159c2122	c7ba4d3f	Insassin	Ja, lauter Zeug, das mein Anwalt verpennt hat.	sarcastic, annoyed
-l04	pack/story000/story000.rpf	0x31ae37000	12b8ff84	d5dbe982	Lucia	War klar.	dry
+l04	pack/story000/story000.rpf	0x31ae37000	12b8ff84	d5dbe982	Lucia	War ja klar.	dry
 a02	pack/story000/story000.rpf	0x31ae37000	04a61c2a	ef149bf3	Insassin	Pflichtverteidiger können mich mal.	grumbling
-l05	pack/story000/story000.rpf	0x31ae23000	1b4f6b26	09b8a34a	Lucia	Hättest vielleicht vor dem Knast Jura studieren sollen, hm?	teasing
+l05	pack/story000/story000.rpf	0x31ae23000	1b4f6b26	09b8a34a	Lucia	Vielleicht hättest du Jura studieren sollen, bevor du eingefahren bist, hm?	teasing
 a03	pack/story000/story000.rpf	0x31ae23000	121392ab	f6887cea	Insassin	Fick dich, Lucia.	deadpan, not really angry
 l06	pack/story000/story000.rpf	0x31ae12000	120fe042	d6537a39	Lucia	Immer noch dran?	amused
-x01	pack/story000/story000.rpf	0x31ae12000	091ce589	a8dc9f4c	Lexa	Girl, wer nicht wirft, trifft auch nicht.	cheeky, out of breath, laughing
+x01	pack/story000/story000.rpf	0x31ae12000	091ce589	a8dc9f4c	Lexa	Girl, wer nicht wirft, der trifft auch nicht.	cheeky, out of breath, laughing
 w01	pack/story000/story000.rpf	0x31b1a1000	1101c866	58c5c3dd	Wilson	Caminos!	calling across the room
 w02	pack/story000/story000.rpf	0x31a929000	01d47135	ce14e853	Wilson	Zur Tür!	calling, firm
-l07	pack/story000/story000.rpf	0x31a387000	1e2a188d	e58e3687	Lucia	Na endlich, verdammt!	impatient, relieved
+l07	pack/story000/story000.rpf	0x31a387000	1e2a188d	e58e3687	Lucia	Na endlich, verdammt noch mal!	impatient, relieved
 l08	pack/story000/story000.rpf	0x31b5ba000	169ed7ef	0cca9062	Lucia	Yo, warum dauert das so lang?	impatient
 w03	pack/story000/story000.rpf	0x31b5ba000	0993b53c	47e5869b	Wilson	Shit, nicht gehört? Berater Reigns ist gefeuert.	quiet, gossiping
-l09	pack/story000/story000.rpf	0x31b5ba000	1def45dd	5a1bab07	Lucia	Shit. Und wen hab ich jetzt?	worried
+l09	pack/story000/story000.rpf	0x31b5ba000	1def45dd	5a1bab07	Lucia	Shit, und wen krieg ich jetzt?	worried
 w04	pack/story000/story000.rpf	0x31b5ba000	10429c18	4172f9b2	Wilson	Irgendeine Gates. Mehr weiß ich nicht.	low, shrugging
 l10	pack/story000/story000.rpf	0x31b5d9000	03c3e17b	355fcbe7	Lucia	Yo, doch nicht wegen ...	lowering her voice, alarmed
 w05	pack/story000/story000.rpf	0x31b5d9000	0d0ec7db	216da403	Wilson	Nee, nee, alles gut. Er soll 'ne Insassin „beraten“ haben, mit den Händen in ihrer Hose.	calming, then dry
 l11	pack/story000/story000.rpf	0x31b5d9000	17300360	6b11b74a	Lucia	Bäh. Dreckskerl.	disgusted
 w06	pack/story000/story000.rpf	0x31a93c000	1b3b40d4	a1b5cafa	Wilson	Ich hab mich umgehört wegen Gates. Du bist nicht die Einzige, die fragt.	quiet, conspiratorial
-l12	pack/story000/story000.rpf	0x31b196000	0f6499ca	30890f59	Lucia	Und?	quick
+l12	pack/story000/story000.rpf	0x31b196000	0f6499ca	30890f59	Lucia	Was gibt's?	quick
 w07	pack/story000/story000.rpf	0x31b196000	02f67a86	3a4f22e5	Wilson	Stefanie Gates. Kommt vom County.	matter-of-fact
 w08	pack/story000/story000.rpf	0x31b1a1000	15cd7f4a	1335c3c8	Wilson	Zehn Jahre im Job, streng nach Vorschrift. Mehr hab ich nicht.	matter-of-fact
 l13	pack/story000/story000.rpf	0x31b1a1000	1b397ddb	44c5a6cf	Lucia	Super.	sarcastic
@@ -53,17 +53,17 @@ r01	pack/story000/story000.rpf	0x31a57f000	17465aaf	8eb12fa0	Ronda	Ja, gehört. 
 u04	pack/story000/story000.rpf	0x31aac9000	12006872	de656610	Lucia	Yo, machst du das immer noch?	
 z03	pack/story000/story000.rpf	0x31aac9000	02d9f0ce	9098ca8c	Yolanda/Zoey	Ich häng fest. „Planet der Liebe“, fünf Buchstaben.	
 u05	pack/story000/story000.rpf	0x31aafd000	1d74950a		Lucia	Mars.	
-z04	pack/story000/story000.rpf	0x31aafd000	1e2afd7f	3a256d6a	Yolanda/Zoey	Nee, nee, fünf Buchstaben.	
+z04	pack/story000/story000.rpf	0x31aafd000	1e2afd7f	3a256d6a	Yolanda/Zoey	Nee, nee, es sind fünf Buchstaben.	
 u06	pack/story000/story000.rpf	0x31ab0a000	026d32fe	ce409319	Lucia	Wie wär's mit Uranus?	
 z05	pack/story000/story000.rpf	0x31ab0a000	1c7af8a2	e3f6be85	Yolanda/Zoey	Wie wär's mit deinem Anus? Girl, das sind zu viele.	
-z06	pack/story000/story000.rpf	0x31aadd000	150f921c	0a573560	Yolanda/Zoey	Ich glaub, mit V.	
-u07	pack/story000/story000.rpf	0x31aadd000	1d99be52	26ef6e90	Lucia	Yo, keine Ahnung.	
+z06	pack/story000/story000.rpf	0x31aadd000	150f921c	0a573560	Yolanda/Zoey	Ich glaub, mit V am Anfang.	
+u07	pack/story000/story000.rpf	0x31aadd000	1d99be52	26ef6e90	Lucia	Yo, weiß nicht.	
 u08	pack/story000/story000.rpf	0x31ac9c000	1c03c43a	26331c6a	Lucia	Was läuft da?	
 a04	pack/story000/story000.rpf	0x31ac9c000	040c4f7c	3789bf17	Insassin	Derselbe Scheiß.	
 y04	pack/story000/story000.rpf	0x31b5f3000	1ba1ef95	f46e2d8b	Yolanda/Zoey	Vom Türanstarren kommen die auch nicht schneller.	
 y05	pack/story000/story000.rpf	0x31b5fc000	0a66a88e	eb737888	Yolanda/Zoey	Geh weg von mir, Lu.	
 u09	pack/story000/story000.rpf	0x31b60a000	1ab9b7eb	6d1c1da8	Lucia	Yolanda, wie spät ist es?	
-y06	pack/story000/story000.rpf	0x31b60a000	0362da22	047ccc5b	Yolanda/Zoey	Zehn Minuten später als eben.	
+y06	pack/story000/story000.rpf	0x31b60a000	0362da22	047ccc5b	Yolanda/Zoey	Zehn Minuten später als beim letzten Mal.	
 y07	pack/story000/story000.rpf	0x31b441000	180580ae	6ad1e900	Yolanda/Zoey	Yo Lu, du bist dran.	
 y08	pack/story000/story000.rpf	0x31b446000	0818fd42	e6f7ac3f	Yolanda/Zoey	Dein Typ ist da.	
 y09	pack/story000/story000.rpf	0x31b44a000	029a9284	1fd03644	Yolanda/Zoey	An der Tür, Dummi.	
@@ -114,16 +114,16 @@ u13	pack/story000/story000.rpf	0x31a966000	06c47c50	d92cefad	Lucia	Yo, Wärter. 
 w59	pack/story000/story000.rpf	0x31a966000	113a1e19	c26dc22f	Wilson	Vorsicht, Caminos.	
 u14	pack/story000/story000.rpf	0x31a974000	0372e838	ec5897c8	Lucia	Hey, Boss.	
 w60	pack/story000/story000.rpf	0x31a974000	05a7d005	daa3f45f	Wilson	Caminos. Siehst du die Linie? Bleib dahinter.	
-u15	pack/story000/story000.rpf	0x31a982000	0976fc05	a5c83073	Lucia	Große Klappe?	
+u15	pack/story000/story000.rpf	0x31a982000	0976fc05	a5c83073	Lucia	Klugscheißer.	
 w61	pack/story000/story000.rpf	0x31a982000	12f170d7	971d931e	Wilson	Deine Klappe hält dich noch hier drin.	
 u16	pack/story000/story000.rpf	0x31a98f000	05c9b729	27ac0d9d	Lucia	Du siehst scheiße aus.	
 w62	pack/story000/story000.rpf	0x31a98f000	0794bdce	32c723d3	Wilson	Jepp. Ist die Hölle los hier. Wieder 'n ganzer Bus voll. Bald schlafen zwei in einem Bett.	
 u17	pack/story000/story000.rpf	0x31a98f000	10970732		Lucia	Wilson.	
 u18	pack/story000/story000.rpf	0x31a9b1000	0434cff3		Lucia	Wie geht's?	
 w63	pack/story000/story000.rpf	0x31a9b1000	01441618	1c1fce02	Wilson	Äh, ist die Hölle los hier. Wieder 'n Bus voll. Keine Ahnung, wohin mit denen.	
-u19	pack/story000/story000.rpf	0x31a9c4000	0753c78c	a31853d6	Lucia	Scheißsystem, Mann.	
+u19	pack/story000/story000.rpf	0x31a9c4000	0753c78c	a31853d6	Lucia	Völlig kaputtes System, Mann.	
 w64	pack/story000/story000.rpf	0x31a9c4000	19689dca		Wilson	Punkt.	
-u20	pack/story000/story000.rpf	0x31a9cf000	16bf00b2	f1276fa5	Lucia	Hol dir 'n Kaffee oder so. Das wird schon.	
+u20	pack/story000/story000.rpf	0x31a9cf000	16bf00b2	f1276fa5	Lucia	Hol dir erst mal 'n Kaffee oder so. Das wird schon.	
 w65	pack/story000/story000.rpf	0x31a9dc000	19dd8e7a	130c84c4	Wilson	Moment, Mann!	
 u21	pack/story000/story000.rpf	0x31a9dc000	1b3dea8d	eba6b5f9	Lucia	Sag schon.	
 u22	pack/story000/story000.rpf	0x31a9e5000	0b9d1be3		Lucia	Danke.	
@@ -139,16 +139,16 @@ w70	pack/story000/story000.rpf	0x31aa1a000	0b6c7b3c	e47d16da	Wilson	Pff, nicht s
 u27	pack/story000/story000.rpf	0x31aa2b000	05b222a6	0446cba2	Lucia	Gefällt mir nicht.	
 w71	pack/story000/story000.rpf	0x31aa2b000	01812152	48a15456	Wilson	Muss es auch nicht. Geh schon.	
 u28	pack/story000/story000.rpf	0x31aa36000	001087d9	d3aff13a	Lucia	Wünsch mir Glück.	
-u29	pack/story000/story000.rpf	0x31b4a7000	183a2188	3fb655e9	Lucia	Mit 'ner Neuen hab ich gar nicht gerechnet.	
+u29	pack/story000/story000.rpf	0x31b4a7000	183a2188	3fb655e9	Lucia	Mit 'ner neuen Beraterin hab ich gar nicht gerechnet.	
 s04	pack/story000/story000.rpf	0x31b4a7000	0dbbc812	48fd6877	Stefanie	Da sind wir schon zwei.	
 u30	pack/story000/story000.rpf	0x31b4b8000	1bbbcd1d		Lucia	Wie geht's Ihnen?	
-s05	pack/story000/story000.rpf	0x31b4b8000	1034075b	1189f7ac	Stefanie	Gut, danke.	
-s06	pack/story000/story000.rpf	0x31b4c2000	07d20f1a	dc259e6d	Stefanie	Erst mal hinsetzen.	
+s05	pack/story000/story000.rpf	0x31b4b8000	1034075b	1189f7ac	Stefanie	Sehr gut. Danke.	
+s06	pack/story000/story000.rpf	0x31b4c2000	07d20f1a	dc259e6d	Stefanie	Anfangen? Dann hinsetzen.	
 s07	pack/story000/story000.rpf	0x31b4c2000	0afd556f		Stefanie	Bitte.	
-s08	pack/story000/story000.rpf	0x31b4c2000	1942b1fa	ea673af0	Stefanie	Fangen wir an, setzen Sie sich.	
+s08	pack/story000/story000.rpf	0x31b4c2000	1942b1fa	ea673af0	Stefanie	Fangen wir an. Setzen Sie sich.	
 s09	pack/story000/story000.rpf	0x31b4d2000	1fdfd454		Stefanie	Bitte sehr.	
 s10	pack/story000/story000.rpf	0x31b454000	020ee31b	7d1a699f	Stefanie	Kommen Sie rein, Lucia.	
-s11	pack/story000/story000.rpf	0x31b45a000	01a427de	351b9cc0	Stefanie	Stimmt etwas nicht?	
+s11	pack/story000/story000.rpf	0x31b45a000	01a427de	351b9cc0	Stefanie	Ist irgendwas nicht in Ordnung?	
 s12	pack/story000/story000.rpf	0x31b4a3000	06a5cecd		Stefanie	Lucia?	
 s13	pack/story000/story000.rpf	0x31b36f000	1cd7ee11	537c043a	Stefanie	Darf ich Sie Lucia nennen,	
 s14	pack/story000/story000.rpf	0x31b36f000	03f9cf1b	a9ba30b5	Stefanie	oder lieber ein anderer Name?	
@@ -156,28 +156,28 @@ g01	pack/story000/story000.rpf	0x31b230000	14bfae86	4281e846	Wärterin	Beeilung,
 g02	pack/story000/story000.rpf	0x31b230000	1934baf1	b98dd678	Wärterin	Melendez, Ibarra, Andrews, Leon, Abmarsch!	
 g03	pack/story000/story000.rpf	0x31b230000	1e262d27	f1094556	Wärterin	Okay, wir gehen. Marsch!	
 g04	pack/story000/story000.rpf	0x31b230000	06c15acc	1fd722f1	Wärterin	B 38 unterwegs. Wir gehen in den Hof.	
-g05	pack/story000/story000.rpf	0x31b230000	0ecef076	14ad0c9d	Wärterin	Melendez, alles wartet auf dich! Melendez, guck mich nicht so an, das ist dein Hofgang, nicht meiner.	
+g05	pack/story000/story000.rpf	0x31b230000	0ecef076	14ad0c9d	Wärterin	Melendez, alles wartet hier nur auf dich! Melendez, guck mich nicht so an. Das ist dein Hofgang, nicht meiner.	
 g06	pack/story000/story000.rpf	0x31abf5000	000ab394	378d130c	Wärterin	Arme!	
 g07	pack/story000/story000.rpf	0x31abf5000	0305ee0d	ac0f7c1b	Wärterin	An die Wand!	
 g08	pack/story000/story000.rpf	0x31abf5000	08336ce4	00d5a59e	Wärterin	Beine!	
 g09	pack/story000/story000.rpf	0x31abf5000	1c189549	c9fe37f0	Wärterin	Zeig mal.	
-g10	pack/story000/story000.rpf	0x31abf5000	1e86385c		Wärterin	Zurück, los.	
+g10	pack/story000/story000.rpf	0x31abf5000	1e86385c		Wärterin	Zurücktreten.	
 t01	pack/story000/story000.rpf	0x31abf5000	00e7ca75	d5834efa	Tera	Was willst du da finden, hä?	
 t02	pack/story000/story000.rpf	0x31abf5000	0bd6f0f8	e460ecb5	Tera	Ich sag doch, das war die andere Bitch, okay?	
-t03	pack/story000/story000.rpf	0x31abf5000	0c5bf26d	5955e316	Tera	Ich hab doch gesagt, das war das andere Arschloch! Ich hab nichts gemacht!		8.3
+t03	pack/story000/story000.rpf	0x31abf5000	0c5bf26d	5955e316	Tera	Hey! Lass mich los! Ich hab doch gesagt, das war das andere Arschloch! Ich hab nichts gemacht!		8.3
 t04	pack/story000/story000.rpf	0x31abf5000	12015154	6e3a0ce2	Tera	Lasst mich in Ruhe, Mann!	
 t05	pack/story000/story000.rpf	0x31abf5000	144c717a		Tera	Verdammt!	
 t06	pack/story000/story000.rpf	0x31abf5000	189c228f	b6979123	Tera	Verdammt, das ist doch lächerlich! Scheißbulle.	
 t07	pack/story000/story000.rpf	0x31abf5000	19f3eb4f	002fb0cb	Tera	Finger weg von mir!	
 t08	pack/story000/story000.rpf	0x31abf5000	1d565f52	9bc3db84	Tera	Los, lass mich los! Das war die Bitch da!	
 t09	pack/story000/story000.rpf	0x31abf5000	0dd235e0		Tera	Arsch!	
-t10	pack/story000/story000.rpf	0x31b1fb000	0af07686	4f1bfccb	Tera	Ich gehör hier nicht rein, Großer!	
+t10	pack/story000/story000.rpf	0x31b1fb000	0af07686	4f1bfccb	Tera	Ich gehör hier überhaupt nicht rein, Großer!	
 t11	pack/story000/story000.rpf	0x31b1fb000	1b6acc64	0501e8a0	Tera	Hey, Großer! Großer!	
 t12	pack/story000/story000.rpf	0x31b20c000	0a60b4c6	2704c673	Tera	Lasst mich endlich raus!	
 t13	pack/story000/story000.rpf	0x31b20c000	0c4ba4c6	45128292	Tera	Hey! Ich blas dir auch einen, richtig gut!	
 t14	pack/story000/story000.rpf	0x31b20c000	1aabf9ae	8014f892	Tera	Ah! Scheiß drauf!		2.6
 t15	pack/story000/story000.rpf	0x31b20c000	1e790087	11569b17	Tera	Ich weiß, dass ihr mich hört!	
-t16	pack/story000/story000.rpf	0x31ac55000	0035a89e	8a662da4	Tera	Yo, Füße da weg!	
+t16	pack/story000/story000.rpf	0x31ac55000	0035a89e	8a662da4	Tera	Yo, nimm die Füße da weg!	
 r02	pack/story000/story000.rpf	0x31ac55000	00a2de85		Ronda	Was?	
 t17	pack/story000/story000.rpf	0x31ac55000	0644f020	a5f3e4bf	Tera	Das ist mein Heft, du Kuh!	
 r03	pack/story000/story000.rpf	0x31ac55000	014f08fe	635f5f8f	Ronda	Yo! Chill mal!	
@@ -185,8 +185,8 @@ t18	pack/story000/story000.rpf	0x31ac55000	0d761cac	44cc2269	Tera	Guck, was du g
 r04	pack/story000/story000.rpf	0x31ac55000	19058bab	21afdc2d	Ronda	Willst du Stress?	
 t19	pack/story000/story000.rpf	0x31ac55000	13c91758	045ea18b	Tera	Willst du Stress? Ja, genau.	
 r05	pack/story000/story000.rpf	0x31ac55000	033d9d3e	c0fa1ac3	Ronda	Oh, du willst Stress? Okay, von mir aus. Geh schlafen, wach auf und fang noch mal von vorn an, das brauchst du.	
-t20	pack/story000/story000.rpf	0x31ac55000	192329a8	32c47e56	Tera	Vergiss es.	
-c01	pack/story000/story000.rpf	0x31afa4000	1aaec7d0	b54ad237	Connie	Yo, Shayna!	
+t20	pack/story000/story000.rpf	0x31ac55000	192329a8	32c47e56	Tera	Pah, nein. Vergiss es.	
+c01	pack/story000/story000.rpf	0x31afa4000	1aaec7d0	b54ad237	Connie	Yo! Shayna!	
 h01	pack/story000/story000.rpf	0x31aeb1000	0de5ff2b	f521593f	Shayna	Yo, Christina ist zurück.	
 c02	pack/story000/story000.rpf	0x31aeb1000	07e833bb		Connie	Was?	
 c03	pack/story000/story000.rpf	0x31aeb1000	1d8982f5	c070efdf	Connie	Ach ja?	
@@ -196,13 +196,13 @@ c05	pack/story000/story000.rpf	0x31aeb1000	03b007b8	0744fd86	Connie	Oh, Shit.
 h03	pack/story000/story000.rpf	0x31aeb1000	1e7ad51c	09af025e	Shayna	Musst echt vorsichtig fahren da draußen, Bro. Die nehmen dich wegen jedem Scheiß mit. Jedem.	
 c06	pack/story000/story000.rpf	0x31aeb1000	1fca1a16	7536d96c	Connie	Mhm, stimmt genau.	
 c07	pack/story000/story000.rpf	0x31aeb1000	0857b468		Connie	Fakt.	
-c08	pack/story000/story000.rpf	0x31aef0000	003945ff	5de5b640	Connie	Yo, hat die was mit reingebracht?	
+c08	pack/story000/story000.rpf	0x31aef0000	003945ff	5de5b640	Connie	Yo, hat die irgendwas mit reingebracht?	
 h04	pack/story000/story000.rpf	0x31aef0000	02859dc6	a8194aa6	Shayna	Ich bin keine Petze.	
 h05	pack/story000/story000.rpf	0x31aef0000	1c2614da	39bd6df0	Shayna	Ein Gramm geschluckt, aber noch nicht raus. Und in der Muschi steckt wohl auch was, so wie die gelaufen ist.	
-i01	pack/story000/story000.rpf	0x31aef0000	05273df2	caef9052	Isabelle	Ey! Yo, spielen wir jetzt?	
+i01	pack/story000/story000.rpf	0x31aef0000	05273df2	caef9052	Isabelle	Ey, yo! Spielen wir jetzt?	
 h06	pack/story000/story000.rpf	0x31aef0000	1ec60786	de5e372f	Shayna	Ja, ja. Mach dich mal locker, Bitch.	
 i02	pack/story000/story000.rpf	0x31af39000	1486eeb1	e38df7ad	Isabelle	Christina ist wieder da?	
-h07	pack/story000/story000.rpf	0x31af39000	1880d562	d14f5330	Shayna	Die ist wohl falsch rum in 'ne Einbahnstraße, direkt vor so 'nem, äh, Fahrradcop. Einfach dumm.	
+h07	pack/story000/story000.rpf	0x31af39000	1880d562	d14f5330	Shayna	Ich hab gehört, die ist falsch rum in 'ne Einbahnstraße, direkt vor so 'nem, äh, Fahrradcop. Einfach dumm.	
 i03	pack/story000/story000.rpf	0x31af59000	1dd706da	405e327a	Isabelle	Vor 'nem Fahrrad nicht abgehauen?	
 i04	pack/story000/story000.rpf	0x31af59000	0a60ea47	037638a7	Isabelle	Ich mein ja nur.	
 h08	pack/story000/story000.rpf	0x31af59000	01d67672	5318d7ef	Shayna	Okay, Raserin.	
@@ -213,13 +213,13 @@ c10	pack/story000/story000.rpf	0x31af93000	07c9f5fe	883a0586	Connie	Ohne Scheiß
 i07	pack/story000/story000.rpf	0x31af93000	16701abb	99a12854	Isabelle	Dann mach deine erst mal.	
 h09	pack/story000/story000.rpf	0x31afb0000	021a1062	64b3f72b	Shayna	Genau da.	
 i08	pack/story000/story000.rpf	0x31afc6000	1d290536	1d0e13a3	Isabelle	Oh ja, Baby. Wie gefällt dir das? Schreib das auf.	
-h10	pack/story000/story000.rpf	0x31afe1000	09034fca	593316fe	Shayna	Ganz genau das heißt das.	
+h10	pack/story000/story000.rpf	0x31afe1000	09034fca	593316fe	Shayna	Ganz genau das heißt das, ja.	
 h11	pack/story000/story000.rpf	0x31afe1000	0b073205	fc6e5d72	Shayna	Yo, ich zähl hier selber mit, du Betrügerin.	
 c11	pack/story000/story000.rpf	0x31afe1000	1b5fc88f	87c8f429	Connie	Nur weil's dir nicht passt, lüg ich nicht.	
 i09	pack/story000/story000.rpf	0x31b000000	096079b9	635fa691	Isabelle	Schreibst du das auf?	
-c12	pack/story000/story000.rpf	0x31b000000	0ef57e74	754aca67	Connie	So macht man das.	
-c13	pack/story000/story000.rpf	0x31b000000	1e6e6cd1	9ace956e	Connie	Ja, haben wir.	
-c14	pack/story000/story000.rpf	0x31b01a000	03dc862e	265d148c	Connie	Misch die Karten mal lieber, Girl.	
+c12	pack/story000/story000.rpf	0x31b000000	0ef57e74	754aca67	Connie	Uh! So macht man das! Ja!	
+c13	pack/story000/story000.rpf	0x31b000000	1e6e6cd1	9ace956e	Connie	Ja, das haben wir.	
+c14	pack/story000/story000.rpf	0x31b01a000	03dc862e	265d148c	Connie	Uff. Misch die Karten mal lieber ordentlich, Girl.	
 h12	pack/story000/story000.rpf	0x31b01a000	045e31c0	baa3bd27	Shayna	Hast du schon wieder das Ass?	
 i10	pack/story000/story000.rpf	0x31b01a000	17024299	94347039	Isabelle	Gott liebt mich halt.	
 i11	pack/story000/story000.rpf	0x31b031000	1b84a3a0	bbaf7b2e	Isabelle	Ich mein's ernst, rechne nach, Girl. Zähl das zusammen.		5.7
@@ -228,92 +228,92 @@ h14	pack/story000/story000.rpf	0x31b031000	0debb677	c45d0c89	Shayna	Verpiss dich
 i12	pack/story000/story000.rpf	0x31b031000	00faae0e	d70b31e5	Isabelle	Wieso spielen wir noch? Wir haben gewonnen.	
 c15	pack/story000/story000.rpf	0x31ae01000	063871a6	2adba630	Connie	Schreibst du immer noch an dem Brief?	
 r06	pack/story000/story000.rpf	0x31ae01000	08c4bd9e	391f42b7	Ronda	Poesie braucht eben Zeit, Bitch.	
-r07	pack/story000/story000.rpf	0x31b056000	1b6ebe1d	97d086d6	Ronda	Girl, halt still, du versaust mir hier alles. Ich krieg die dünnen Haare kaum zu packen.		6.6
+r07	pack/story000/story000.rpf	0x31b056000	1b6ebe1d	97d086d6	Ronda	Girl, halt still, du versaust mir hier alles. Ich krieg diese dünnen Haare kaum zu packen.		6.6
 r08	pack/story000/story000.rpf	0x31b056000	16b26fda	ec8b304e	Ronda	Shit. Ich reiß dir gleich die Haare raus, wenn du weiter so zappelst.	
-t21	pack/story000/story000.rpf	0x31b056000	098a95ae		Tera	Okay, okay.		2.9
+t21	pack/story000/story000.rpf	0x31b056000	098a95ae		Tera	Okay. Okay.		2.9
 t22	pack/story000/story000.rpf	0x31b056000	0b78967e	0a0c6b50	Tera	Ich halt doch still!	
-i13	pack/story000/story000.rpf	0x31b0c8000	1de77af8	2238df05	Isabelle	Also, äh, was läuft da eigentlich mit dir und Denese?		9.0
-d01	pack/story000/story000.rpf	0x31b0c8000	115b804d	02efa073	Insassin (Denese)	Was läuft da nicht? Fuck. Will nicht drüber reden.	
-i14	pack/story000/story000.rpf	0x31b0c8000	0c81ad0d	fced9467	Isabelle	Ihr zwei wart doch ganz eng.		10.7
+i13	pack/story000/story000.rpf	0x31b0c8000	1de77af8	2238df05	Isabelle	Und, was läuft da eigentlich mit dir und Denese?		9.0
+d01	pack/story000/story000.rpf	0x31b0c8000	115b804d	02efa073	Insassin (Denese)	Ach, was läuft da nicht? Fuck. Will nicht drüber reden.	
+i14	pack/story000/story000.rpf	0x31b0c8000	0c81ad0d	fced9467	Isabelle	Ich dachte, ihr zwei wärt ganz eng.		10.7
 d02	pack/story000/story000.rpf	0x31b0c8000	09cd27b5	172fc8eb	Insassin (Denese)	Nee, nee. Na ja, schon. Als sie noch zwei Monate hatte. Jetzt hat sie Scheiße gebaut und sitzt noch zwei Jahre.	
 d03	pack/story000/story000.rpf	0x31b0c8000	0ebef87d	5c735371	Insassin (Denese)	Zwei Jahre Ehe mit Denese? Ganz sicher nicht, Shit.	
 d04	pack/story000/story000.rpf	0x31b0c8000	061f60f2	4ab7ec9d	Insassin (Denese)	Und jedes Mal, wenn ich mit wem rede oder eine anlächle, dreht sie durch. So: Was redest du mit der?	
 d05	pack/story000/story000.rpf	0x31b0c8000	1259cae1	f5b405fc	Insassin (Denese)	Die ist so eifersüchtig, Bruh. Was mach ich nur mit der?	
-d06	pack/story000/story000.rpf	0x31b0c8000	1ac8e270	3bf14f10	Insassin (Denese)	Und das kotzt mich an. Wie soll ich da rauskommen? Die rastet aus.	
-i15	pack/story000/story000.rpf	0x31b0c8000	1fb3db99	d8db88da	Isabelle	Das ist hart.	
-i16	pack/story000/story000.rpf	0x31b0c8000	07285d34	1d8b1244	Isabelle	Sei kalt zu ihr, bis sie keine Lust mehr hat. Wie Kerle das halt machen.	
-d07	pack/story000/story000.rpf	0x31b0c8000	06f459ba	8a92ec52	Insassin (Denese)	Ja, Shit... schlau. Du bist schlau.	
+d06	pack/story000/story000.rpf	0x31b0c8000	1ac8e270	3bf14f10	Insassin (Denese)	Und das kotzt mich an. Wie soll ich da rauskommen? Die rastet doch aus.	
+i15	pack/story000/story000.rpf	0x31b0c8000	1fb3db99	d8db88da	Isabelle	Hm, das ist hart.	
+i16	pack/story000/story000.rpf	0x31b0c8000	07285d34	1d8b1244	Isabelle	Sei einfach mal kalt zu ihr, bis sie keine Lust mehr hat, weißt du. So 'n Scheiß, wie Kerle ihn machen.	
+d07	pack/story000/story000.rpf	0x31b0c8000	06f459ba	8a92ec52	Insassin (Denese)	Ja... Shit. Schlau. Du bist schlau.	
 i17	pack/story000/story000.rpf	0x31b0c8000	1fe616de	6cbab0a2	Isabelle	Nee, sorry, Baby. Du bist süß, aber mit Denese leg ich mich nicht an.	
-i18	pack/story000/story000.rpf	0x31b0c8000	0d733383	ceac37e5	Isabelle	Guck hoch.	
-d08	pack/story000/story000.rpf	0x31b0c8000	110470f7	d05277d4	Insassin (Denese)	Yo, da ist noch eins.		4.3
+i18	pack/story000/story000.rpf	0x31b0c8000	0d733383	ceac37e5	Isabelle	Guck mal hoch.	
+d08	pack/story000/story000.rpf	0x31b0c8000	110470f7	d05277d4	Insassin (Denese)	Yo. Da ist noch eins.		4.3
 i19	pack/story000/story000.rpf	0x31b0c8000	13793235	307d7b8e	Isabelle	Mann, das saß aber fest.	
 w39	pack/story000/story000.rpf	0x31b2d7000	0abaa001	44e96607	Wärterin	Caminos! Komm, gehen wir.	
 k01	pack/story000/story000.rpf	0x31a547000	12e17c53	934e95bd	Lucia	Was hast du?	
-k02	pack/story000/story000.rpf	0x31a547000	197b6eac	3e1eeb5b	Isabelle	Zeig ich dir nicht.	
+k02	pack/story000/story000.rpf	0x31a547000	197b6eac	3e1eeb5b	Isabelle	Tss, zeig ich dir nicht.	
 k03	pack/story000/story000.rpf	0x31a552000	1175f110	fc74dcb1	Lucia	Schon alles verloren?	
-k04	pack/story000/story000.rpf	0x31a552000	15d3c4a2	0e157ff2	Connie	Ja, leck mich.	
+k04	pack/story000/story000.rpf	0x31a552000	15d3c4a2	0e157ff2	Connie	Ja, leck mich, Mann.	
 k05	pack/story000/story000.rpf	0x31a55e000	17738f1c		Lucia	Na, läuft's?	
 k06	pack/story000/story000.rpf	0x31a55e000	1ae8be42	7ee4e619	Shayna	Wir zocken die ab.	
 k07	pack/story000/story000.rpf	0x31a534000	16e03fbc	116d25e1	Lucia	Wieso bist du so gut? Du kannst das doch gar nicht.	
 k08	pack/story000/story000.rpf	0x31a534000	11e76ea0	02ba087b	Isabelle	Was ist los mit dir? Verzieh dich.	
 k09	pack/story000/story000.rpf	0x31af72000	08923d22		Connie	Wie viele sagst du an?	
 k10	pack/story000/story000.rpf	0x31a3cf000	0fee262f	d46df646	Lucia	Du brichst Herzen, Girl.	
-k11	pack/story000/story000.rpf	0x31a3cf000	08e6a1df	a23411d3	Ronda	Die wissen, was läuft.	
+k11	pack/story000/story000.rpf	0x31a3cf000	08e6a1df	a23411d3	Ronda	Klar. Die wissen, was läuft.	
 k12	pack/story000/story000.rpf	0x31a3db000	1c77fdaa	2303b33e	Lucia	Schreibst du mir, wenn ich draußen bin?	
-k13	pack/story000/story000.rpf	0x31a3db000	16b28550	5d812834	Ronda	Willst du die Fotos gleich mit?	
+k13	pack/story000/story000.rpf	0x31a3db000	16b28550	5d812834	Ronda	Oh. Willst du die Fotos auch gleich mitnehmen?	
 k14	pack/story000/story000.rpf	0x31a3f0000	02c0050d	04c2daff	Insassin	Ich lese hier.	
-k15	pack/story000/story000.rpf	0x31a3f0000	0a4ca747	ef68b04b	Lucia	Zeitverschwendung, Girl. Lies was anderes.	
-k16	pack/story000/story000.rpf	0x31a3ff000	18629a43	1f97ed44	Insassin	Ich gewinn das, Mann. Ich werd's gewinnen.	
-k17	pack/story000/story000.rpf	0x31a3ff000	1f1d3831	326992a7	Lucia	Hey, wenn du 'n Schlupfloch findest, das mich hier rausholt, sag Bescheid, ja?	
+k15	pack/story000/story000.rpf	0x31a3f0000	0a4ca747	ef68b04b	Lucia	Das ist Zeitverschwendung, Girl. Lies was anderes.	
+k16	pack/story000/story000.rpf	0x31a3ff000	18629a43	1f97ed44	Insassin	Ich gewinn das verdammte Ding, Mann. Ich werd's gewinnen.	
+k17	pack/story000/story000.rpf	0x31a3ff000	1f1d3831	326992a7	Lucia	Hey, wenn du irgend 'n Schlupfloch findest, das mich hier rausholt, dann sagst du mir Bescheid, ja?	
 k18	pack/story000/story000.rpf	0x31a50e000	0f4b6f90	68a46519	Tera	Weg da, Mann!	
 k19	pack/story000/story000.rpf	0x31a50e000	123c3572	d178b6c4	Connie	Hey, du stehst vorm TV.	
-k20	pack/story000/story000.rpf	0x31a50e000	1d8d0c13	3b5e0a8d	Tera	Hey! Ich seh den Fernseher nicht.	
+k20	pack/story000/story000.rpf	0x31a50e000	1d8d0c13	3b5e0a8d	Tera	Hey! Ich seh den Scheißfernseher nicht.	
 k21	pack/story000/story000.rpf	0x31a520000	056d3659	b5b9bfab	Connie	Yo, du stehst mir im Bild.	
-k22	pack/story000/story000.rpf	0x31a520000	10830c80	68a46519	Tera	Weg da! Du stehst im Weg.	
+k22	pack/story000/story000.rpf	0x31a520000	10830c80	68a46519	Tera	Weg da! Du stehst im Weg!	
 k23	pack/story000/story000.rpf	0x31a520000	1abc20f2	515ff6f5	Connie	Was machst du? Geh aus dem Weg.	
-k24	pack/story000/story000.rpf	0x31a567000	1853dafb	f2b76ab5	Ronda	Sag deiner Diaz, sie soll nachts um zwei mal mit dem Geschrei aufhören.	
+k24	pack/story000/story000.rpf	0x31a567000	1853dafb	f2b76ab5	Ronda	Yo, sag deiner Diaz, sie soll nachts um zwei mal mit dem Geschrei aufhören.	
 k25	pack/story000/story000.rpf	0x31a567000	1739d8f8	d8773635	Lucia	Was soll ich da machen, hä? Sag's ihr doch.	
-k26	pack/story000/story000.rpf	0x31a596000	0b088950	61b896c1	Ronda	Bitch, deine laute Stimme hör ich bis hinten in meine Zelle.	
+k26	pack/story000/story000.rpf	0x31a596000	0b088950	61b896c1	Ronda	Bitch, deine laute Stimme hör ich bis ganz hinten in meine Zelle.	
 k27	pack/story000/story000.rpf	0x31a596000	0ef8c367	3c034b53	Tera	Pff, heul doch. Mann.	
 k28	pack/story000/story000.rpf	0x31a5aa000	140648a1	d29f3b7d	Lucia	Yo, was geht?	
 k29	pack/story000/story000.rpf	0x31a5b2000	00165db8	8291c6b5	Connie	Sitzt du da nur rum?	
 k30	pack/story000/story000.rpf	0x31a5be000	171af256	4a3895b4	Ronda	Yo, pass auf.	
 k31	pack/story000/story000.rpf	0x31a5ce000	139e13ea	66b5d6f1	Lucia	Hey, alles gut?	
 k32	pack/story000/story000.rpf	0x31a5d8000	0d7b09fa	bdaea026	Lucia	Ist doch nur 'n Heft, Girl. Chill.	
-k33	pack/story000/story000.rpf	0x31a5d8000	1f8b23a1	b08e05e5	Tera	Halt dich da raus, Lucia.	
+k33	pack/story000/story000.rpf	0x31a5d8000	1f8b23a1	b08e05e5	Tera	Halt dich da gefälligst raus, Lucia!	
 k34	pack/story000/story000.rpf	0x31a5ea000	14e0b79b	9dabccb5	Lucia	Ja, bleib lieber weg von ihr.	
-k35	pack/story000/story000.rpf	0x31a5ea000	1effc57c	ac4c69f6	Ronda	Die geht mir so was von auf den Sack.	
+k35	pack/story000/story000.rpf	0x31a5ea000	1effc57c	ac4c69f6	Ronda	Die geht mir so was von auf den Sack, ey.	
 k36	pack/story000/story000.rpf	0x31a5fa000	012a5768	3175a9ea	Lucia	Käm die nicht nächsten Monat raus, hätt sie dir den Arsch versohlt. Weißt du, oder?	
 k37	pack/story000/story000.rpf	0x31a5fa000	0b5b10ca	8bd7dead	Tera	Pff, niemals.	
 k38	pack/story000/story000.rpf	0x31a610000	0ed18ace	831bda47	Lucia	Yo, die hat mit jedem ein Problem, hm?	
-k39	pack/story000/story000.rpf	0x31a610000	19293237	e8baa583	Ronda	Die kriegt gleich 'n echtes Problem, wenn sie noch mal Stress macht.	
-k40	pack/story000/story000.rpf	0x31a625000	1e02a858	10b2481b	Lucia	Hey, du schuldest mir noch fünfzehn.	
+k39	pack/story000/story000.rpf	0x31a610000	19293237	e8baa583	Ronda	Die kriegt gleich 'n echtes Scheißproblem, wenn sie noch mal Stress macht.	
+k40	pack/story000/story000.rpf	0x31a625000	1e02a858	10b2481b	Lucia	Hey, du schuldest mir noch die fünfzehn, klar?	
 k41	pack/story000/story000.rpf	0x31a625000	1bc18bbc	b869978b	Connie	Hab's nicht vergessen. Ist noch nicht Freitag, entspann dich.	
 k42	pack/story000/story000.rpf	0x31a639000	08d919fb	9db6059a	Lucia	Ey, Charlie. Magst du das?	
-k43	pack/story000/story000.rpf	0x31a639000	0df366e1	ac84a337	Connie	Wir warten auf Sister-Wife Condos, geht gleich los.	
+k43	pack/story000/story000.rpf	0x31a639000	0df366e1	ac84a337	Connie	Wir warten auf Sister-Wife Condos, das geht gleich los.	
 k44	pack/story000/story000.rpf	0x31a649000	1d3952e6	7079dbfd	Wärterin	Ihr könnt die Stühle hier nicht allen in den Weg stellen.	
 k45	pack/story000/story000.rpf	0x31a664000	01184363	0c5b729c	Lucia	Na, wie läuft's? Alles gut?	
 k46	pack/story000/story000.rpf	0x31a664000	16ab6e5f	ff05d7f1	Connie	Die Woche fing mies an, aber jetzt ist alles cool. Häng nur rum.	
 k47	pack/story000/story000.rpf	0x31a677000	18f7aba7	ffd9cae7	Lucia	Wenn du fertig bist, mach noch ihre Oberlippe.	
 k48	pack/story000/story000.rpf	0x31a677000	1b1e7099	eaada08f	Insassin (Denese)	Schlampe, sei froh, dass ich gerade nicht aufstehen kann.	
-k49	pack/story000/story000.rpf	0x31a6bc000	1ebe8bfe	9d735240	Lucia	Für wen machst du dich so hübsch? Nicht für Denese.	
-k50	pack/story000/story000.rpf	0x31a6bc000	0800b6a1	8cedb135	Insassin (Denese)	Vielleicht ja für dich, Lucia! War nur Spaß. Shit, ich will nur aussehen, als hätt ich zwei Augenbrauen.	
-k51	pack/story000/story000.rpf	0x31a70c000	1f5d87c9	ea14536b	Lucia	Wegen euch gibt's im Laden nie Zahnseide. Könnt ihr nicht mal was anderes nehmen?	
-k52	pack/story000/story000.rpf	0x31a70c000	0b92d289	fc59f7f6	Ronda	Yo, pass auf. Wenn du irgendwo Nähgarn auftreibst, sag Bescheid, ja?	
-k53	pack/story000/story000.rpf	0x31a72d000	095ed7d2	9cfa366c	Lucia	Mann, du hast's echt drauf. Was nimmst du dafür?	
-k54	pack/story000/story000.rpf	0x31a72d000	1d0af67b	c4de8634	Ronda	Kommt drauf an, reden wir noch. Komm später vorbei.	
-k55	pack/story000/story000.rpf	0x31a742000	1ac32e9c	199a9ed9	Lucia	Bei so 'nem Kopf retten dich auch Zöpfe nicht, Girl.	
+k49	pack/story000/story000.rpf	0x31a6bc000	1ebe8bfe	9d735240	Lucia	Für wen machst du dich so hübsch, hm? Nicht für Denese.	
+k50	pack/story000/story000.rpf	0x31a6bc000	0800b6a1	8cedb135	Insassin (Denese)	Vielleicht will ich ja hübsch sein für dich, Lucia! War nur Spaß. Shit, ich will doch nur so aussehen, als hätt ich zwei Augenbrauen.	
+k51	pack/story000/story000.rpf	0x31a70c000	1f5d87c9	ea14536b	Lucia	Wegen euch Wichsern gibt's hier im Laden nie Zahnseide, wisst ihr das? Könnt ihr nichts anderes nehmen?	
+k52	pack/story000/story000.rpf	0x31a70c000	0b92d289	fc59f7f6	Ronda	Yo, hör zu. Wenn du irgendwo Nähgarn auftreibst, dann sag mir Bescheid, ja?	
+k53	pack/story000/story000.rpf	0x31a72d000	095ed7d2	9cfa366c	Lucia	Mann, du hast's drauf. Was nimmst du dafür?	
+k54	pack/story000/story000.rpf	0x31a72d000	1d0af67b	c4de8634	Ronda	Kommt drauf an. Reden wir noch. Komm später vorbei.	
+k55	pack/story000/story000.rpf	0x31a742000	1ac32e9c	199a9ed9	Lucia	Bei so 'ner Birne wie deiner retten dich auch Zöpfe nicht mehr, Girl.	
 k56	pack/story000/story000.rpf	0x31a742000	09f6d9d8	361f57e2	Tera	Was ist mit meinem Kopf?	
 k57	pack/story000/story000.rpf	0x31a742000	0b4e4b3a	43d4f34d	Tera	Was ist falsch an meinem Kopf?	
 k58	pack/story000/story000.rpf	0x31a75b000	1bc6e8ac	e46a47fd	Lucia	Pass auf, das juckt heut Nacht wie die Hölle.	
-k59	pack/story000/story000.rpf	0x31a75b000	09cabc3f	d5992a5b	Tera	Kommst du und kratzt mich?	
+k59	pack/story000/story000.rpf	0x31a75b000	09cabc3f	d5992a5b	Tera	Kommst du dann her und kratzt ihn für mich?	
 k60	pack/story000/story000.rpf	0x31a75b000	15fbea02	01c782b7	Lucia	Hättest du gern.	
-k61	pack/story000/story000.rpf	0x31a773000	12132481	18936a15	Lucia	Das versaust du, genau wie bei Anita.	
+k61	pack/story000/story000.rpf	0x31a773000	12132481	18936a15	Lucia	Das versaust du, genau wie bei Anita!	
 k62	pack/story000/story000.rpf	0x31a773000	1aa940c1	0b45cf7a	Ronda	Bist du jetzt Friseurkritikerin? Mann, verpiss dich.	
 k63	pack/story000/story000.rpf	0x31a787000	05609b56	c4011e59	Lucia	Sag, wenn du Zeit hast.	
 k64	pack/story000/story000.rpf	0x31a787000	17f88609	b74404e3	Ronda	Ja, hab noch 'n paar Girls vor dir, aber das krieg ich hin.	
-k65	pack/story000/story000.rpf	0x31a797000	0f0d4b7d	123d2579	Lucia	Zieh nicht alle in deinen Kram rein, Girl.	
-k66	pack/story000/story000.rpf	0x31a797000	0b934280	2117c32e	Isabelle	Dann halt dich raus, Bitch.	
+k65	pack/story000/story000.rpf	0x31a797000	0f0d4b7d	123d2579	Lucia	Hör auf, alle in deinen Kram mit reinzuziehen, Girl.	
+k66	pack/story000/story000.rpf	0x31a797000	0b934280	2117c32e	Isabelle	Dann halt dich da raus, Bitch!	
 k67	pack/story000/story000.rpf	0x31a7a9000	0047f4cd	e04279c0	Shayna	Ich kann die Leute nicht mehr.	
 k68	pack/story000/story000.rpf	0x31a7a9000	0e927f20	73541fe5	Connie	Weißt du, ging mir genauso.	
 k69	pack/story000/story000.rpf	0x31b088000	043f3254	e4cc3440	Tera	Steht mir?	
@@ -321,13 +321,13 @@ k70	pack/story000/story000.rpf	0x31b088000	0ebac0bc	472278eb	Tera	Sieht gut aus?
 k71	pack/story000/story000.rpf	0x31b088000	168481d9	9ab02005	Ronda	Ja, Süße, ja.	
 k72	pack/story000/story000.rpf	0x31b088000	1dac7bd8	1c87a3b6	Lucia	Yo, stark. Machst du mich später?	
 k73	pack/story000/story000.rpf	0x31b088000	020cd464	38cfdc46	Ronda	Klar. Komm vorbei.	
-k74	pack/story000/story000.rpf	0x31b0ac000	0821b07c	c4909645	Ronda	Guck fern. Ich muss mich konzentrieren.	
-k75	pack/story000/story000.rpf	0x31b0ac000	11f0cdf6	1040ada4	Ronda	Noch nicht fertig.	
+k74	pack/story000/story000.rpf	0x31b0ac000	0821b07c	c4909645	Ronda	Guck fern. Ich versuch, mich hier zu konzentrieren.	
+k75	pack/story000/story000.rpf	0x31b0ac000	11f0cdf6	1040ada4	Ronda	Ist noch nicht fertig.	
 k76	pack/story000/story000.rpf	0x31b0ac000	1785c67f	fe0b0939	Tera	Hast 'n Spiegel?	
-k77	pack/story000/story000.rpf	0x31b583000	1d8a62fd	014acf94	Lucia	Wird langsam voll hier.	
+k77	pack/story000/story000.rpf	0x31b583000	1d8a62fd	014acf94	Lucia	Langsam wird's echt voll hier drin.	
 k78	pack/story000/story000.rpf	0x31b583000	1fe16849	4606d8ff	Yolanda/Zoey	Mhm. Der Bunker soll auch voll sein.	
 k79	pack/story000/story000.rpf	0x31b2cf000	16c87bc6	789521f7	Lucia	Schöne Zeiten.	
-k80	pack/story000/story000.rpf	0x31b5fc000	12ae11e4	1a91d6c4	Yolanda/Zoey	Girl, du bist so langsam.	
+k80	pack/story000/story000.rpf	0x31b5fc000	12ae11e4	1a91d6c4	Yolanda/Zoey	Girl, bist du lahm bei dem Scheiß.	
 k81	pack/story000/story000.rpf	0x31aa9b000	0677ce9d	47089803	Lucia	Echt jetzt?	
 k82	pack/story000/story000.rpf	0x31aa9b000	0dce5d4b	02030dd5	Lucia	Hör auf, mir damit vorm Gesicht rumzufuchteln.	
 k83	pack/story000/story000.rpf	0x31abed000	0a08cbcf		Wärterin	Was guckst du?	
@@ -335,9 +335,9 @@ k84	pack/story000/story000.rpf	0x31abf1000	00d335ae		Wärterin	Was guckst du?
 k85	pack/story000/story000.rpf	0x31b2f5000	0f9a5d9f	ce85dc14	Johnson	Hier rein.	
 k86	pack/story000/story000.rpf	0x31b2f5000	1fd7be1a	8d4bd9ad	Johnson	Na, was ist?	
 k87	pack/story000/story000.rpf	0x31b2fc000	08b35925	e8f8967a	Johnson	Wilson wartet auf Sie, Insassin.	
-k88	pack/story000/story000.rpf	0x31b304000	00a6c8e1	abccf5ea	Johnson	Gehen Sie zu Wilson. Ich sag's nicht noch mal.	
+k88	pack/story000/story000.rpf	0x31b304000	00a6c8e1	abccf5ea	Johnson	Gehen Sie jetzt zu Wilson. Ich sag's Ihnen nicht noch mal.	
 k89	pack/story000/story000.rpf	0x31b311000	1534ba45	3885eeaf	Johnson	Brauchst du 'ne Eskorte zur Eskorte? Geh da jetzt rüber.	
-k90	pack/story000/story000.rpf	0x31a94e000	1633d541	28f0f9dd	Lucia	Gib mir 'ne Chance. Du bist doch erst drei Wochen hier.	
+k90	pack/story000/story000.rpf	0x31a94e000	1633d541	28f0f9dd	Lucia	Ach, gib mir 'ne Chance. Du bist doch erst drei Wochen hier.	
 k91	pack/story000/story000.rpf	0x31a94e000	08696c87	4863b84e	Johnson	Bei mir hast du nichts gut, Insassin.	
 k92	pack/story000/story000.rpf	0x31a884000	1fee6b3a	aee07bd6	Johnson	Zurück, Insassin!	
 k93	pack/story000/story000.rpf	0x31aa88000	11ef392d		Wilson	Komm.	
@@ -347,17 +347,17 @@ k96	pack/story000/story000.rpf	0x31ae68000	14fda571		Wilson	Mhm.
 k97	pack/story000/story000.rpf	0x31ae37000	1c3b1a52		Lucia	Mhm.	
 k98	pack/story000/story000.rpf	0x31b2df000	0361abb0		Lucia	Mhm.	
 k99	pack/story000/story000.rpf	0x31abf5000	0852f857		Wärterin	Okay.	
-f01	pack/story000/story000.rpf	0x31ab36000	00af4918	8e25192d	Insassin am Telefon	Was, nein. Nicht in die Warteschleife, okay? Bitte nicht in die Warteschleife.	
-f02	pack/story000/story000.rpf	0x31ab36000	01a1ac44	9be834b3	Insassin am Telefon	Sie wissen, dass ich im Gefängnis sitze? Wissen Sie, was der Anruf kostet?	
-f03	pack/story000/story000.rpf	0x31ab36000	04978cbe	0e4f66fc	Insassin am Telefon	Was? Nein, nicht. Verbinden Sie mich nicht mit der Beschwerdeabteilung! Hallo?	
-f04	pack/story000/story000.rpf	0x31ab36000	0a7b87a1	036b5124	Insassin am Telefon	Ich drücke nur meinen Frust über meine Lage aus.	
-f05	pack/story000/story000.rpf	0x31ab36000	0db3270b	f92e6f3e	Insassin am Telefon	Ich will jemanden sprechen, der was entscheiden kann.	
-f06	pack/story000/story000.rpf	0x31ab36000	0e62b261	beaa479f	Insassin am Telefon	Was, nein, ich versuch doch nur...	
+f01	pack/story000/story000.rpf	0x31ab36000	00af4918	8e25192d	Insassin am Telefon	Was? Nein. Stecken Sie mich nicht in die Warteschleife, okay? Bitte nicht!	
+f02	pack/story000/story000.rpf	0x31ab36000	01a1ac44	9be834b3	Insassin am Telefon	Sie wissen schon, dass ich im Gefängnis sitze? Wissen Sie, was mich der Anruf kostet?	
+f03	pack/story000/story000.rpf	0x31ab36000	04978cbe	0e4f66fc	Insassin am Telefon	Was? Nein, nein, nicht! Verbinden Sie mich bloß nicht mit der Beschwerdeabteilung! Hallo?	
+f04	pack/story000/story000.rpf	0x31ab36000	0a7b87a1	036b5124	Insassin am Telefon	Ich drücke nur meinen Frust über die Lage aus, in der ich bin.	
+f05	pack/story000/story000.rpf	0x31ab36000	0db3270b	f92e6f3e	Insassin am Telefon	Ja, also, ich muss jemanden sprechen, der das entscheiden kann.	
+f06	pack/story000/story000.rpf	0x31ab36000	0e62b261	beaa479f	Insassin am Telefon	Was? Ich versuch doch nur...	
 f07	pack/story000/story000.rpf	0x31ab36000	113d4caa	7bf0f4c5	Insassin am Telefon	Nein. Bitte, ich ertrag diese verdammte Musik nicht noch mal, okay?	
 f08	pack/story000/story000.rpf	0x31ab36000	11e58bbc	a712186f	Insassin am Telefon	Konzertkarten sind billiger als der Anruf.	
-f09	pack/story000/story000.rpf	0x31ab36000	12d5292b	bac9bfde	Insassin am Telefon	Das ist doch Mist, okay, das ist wirklich extrem frustrierend!	
-f10	pack/story000/story000.rpf	0x31ab36000	149def9d	d4a1a625	Insassin am Telefon	Wenn ich mit denen reden soll, warum verbinden die mich dann mit Ihnen?	
-f11	pack/story000/story000.rpf	0x31ab36000	189983f0	c7ec8cbb	Insassin am Telefon	Nein, nicht verbinden, okay, mit denen hab ich gerade gesprochen.	
+f09	pack/story000/story000.rpf	0x31ab36000	12d5292b	bac9bfde	Insassin am Telefon	Das ist doch Mist, okay? Diese ganze Situation ist extrem frustrierend!	
+f10	pack/story000/story000.rpf	0x31ab36000	149def9d	d4a1a625	Insassin am Telefon	Wenn ich mit denen reden soll, warum verbinden die mich dann ausgerechnet mit Ihnen?	
+f11	pack/story000/story000.rpf	0x31ab36000	189983f0	c7ec8cbb	Insassin am Telefon	Nein, nicht verbinden, okay? Mit denen hab ich gerade gesprochen.	
 f12	pack/story000/story000.rpf	0x31ab36000	1bb7920d	a356c390	Insassin am Telefon	Was? Nein, ich werd nicht laut, okay? Das Fluchen war keine Absicht.	
-f13	pack/story000/story000.rpf	0x31ab36000	1d92cf72	c062fda8	Insassin am Telefon	Ich will das doch nur klären.	
-f14	pack/story000/story000.rpf	0x31ab36000	1feb2efa	69a15026	Insassin am Telefon	Oh. Verdammt noch mal.	
+f13	pack/story000/story000.rpf	0x31ab36000	1d92cf72	c062fda8	Insassin am Telefon	Ich will... Ich will das doch nur klären.	
+f14	pack/story000/story000.rpf	0x31ab36000	1feb2efa	69a15026	Insassin am Telefon	Oh. Oh Mann. Verdammt noch mal!	

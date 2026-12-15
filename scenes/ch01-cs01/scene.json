@@ -1,6 +1,6 @@
 {
  "id": "ch01-cs01",
- "description": "First in-engine cutscene (story000); not dubbed in German yet",
+ "description": "First meeting of Jason and Lucia at the stolen car, life together, the call from prison (story000)",
  "game_version": "Xbox Series v1.0.2.1",
  "rpf": "pack/story000/story000.rpf",
  "bank_offset": "0x164af0000",
@@ -22,10 +22,123 @@
   ],
   "audio_description": 7
  },
- "dubs": [],
+ "dubs": [
+  {
+   "file": "input/ch01-cs01/meeting_de.wav",
+   "segments": "segments_meeting_de.json",
+   "clean": true
+  }
+ ],
  "echo": "replace",
  "preview": [
   0,
   235
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0,
+ "dub_spans": [
+  [
+   13.42,
+   14.5
+  ],
+  [
+   16.52,
+   20.87
+  ],
+  [
+   22.95,
+   25.55
+  ],
+  [
+   28.45,
+   35.45
+  ],
+  [
+   41.62,
+   59.39
+  ],
+  [
+   62.22,
+   67.35
+  ],
+  [
+   69.01,
+   95.65
+  ],
+  [
+   100.32,
+   107.95
+  ],
+  [
+   116.25,
+   117.42
+  ],
+  [
+   120.02,
+   122.45
+  ],
+  [
+   125.79,
+   127.36
+  ],
+  [
+   129.75,
+   131.28
+  ],
+  [
+   132.09,
+   136.77
+  ],
+  [
+   137.83,
+   141.11
+  ],
+  [
+   141.98,
+   142.94
+  ],
+  [
+   144.18,
+   149.66
+  ],
+  [
+   150.66,
+   154.29
+  ],
+  [
+   155.9,
+   156.74
+  ],
+  [
+   157.67,
+   158.62
+  ],
+  [
+   159.94,
+   161.17
+  ],
+  [
+   182.66,
+   204.18
+  ],
+  [
+   205.99,
+   220.88
+  ],
+  [
+   223.0,
+   224.38
+  ],
+  [
+   225.12,
+   229.23
+  ],
+  [
+   255.39,
+   265.67
+  ]
  ]
 }

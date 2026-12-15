@@ -22,10 +22,10 @@ Was er nicht kann: Die Lippenbewegungen bleiben englisch. Radio, Fernseher und P
 
 | Bereich | Deutsch vertont |
 |---|---|
-| Anfang der Geschichte (Café bis Ende des Gesprächs mit Stefanie) | **rund 53 %** der Textzeilen (405 von 759) |
+| Anfang der Geschichte (Café bis Ende des Gesprächs mit Stefanie) | **rund 76 %** der Textzeilen (575 von 759) |
 | Ganzes Spiel | **deutlich unter 1 %** |
 
-Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabschnitt des Spiels. Viele der fehlenden Einträge sind kurze Rufe beim Überfall und auf der Flucht.
+Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabschnitt des Spiels. Es fehlen vor allem das Gespräch, das während der Flucht läuft, einige Polizeirufe und kurze Laute.
 
 | Szene | Inhalt | Stand |
 |---|---|---|
@@ -33,8 +33,10 @@ Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabsch
 | `ch01-m00` | Gefängnis: Gang, Halle, Mithäftlinge, Wilson (361 Sätze) | vertont, grösstenteils noch nicht im Spiel geprüft |
 | `ch01-cs02` | Gespräch mit Stefanie, Teil 1, und Aufbruch zum Überfall | vertont, frühere Fassung im Spiel gehört, Aufbruch neu |
 | `ch01-cs03` | Festnahme, Krankenwagen, Gespräch mit Stefanie, Teil 2 | vertont, noch nicht im Spiel geprüft |
-| Überfall im Laden, Flucht | Rufe und Dialoge im laufenden Spiel | fehlt noch |
-| `ch01-cs01`, `ch01-m01`, `ch01-m02` | Jason, Lucia, Cal | fehlt noch |
+| `ch01-m03` | Überfall im Laden und Flucht (211 Sätze) | vertont, noch nicht im Spiel geprüft |
+| `ch01-cs01` | Jason und Lucia lernen sich kennen, Anruf aus dem Gefängnis | vertont, noch nicht im Spiel geprüft |
+| `ch01-cs04`, `ch01-cs05` | Gespräch während der Flucht, Festnahme im Laden | in Arbeit |
+| `ch01-m01`, `ch01-m02` | Bootsfahrt mit Cal und Donnie, Jason holt die Waffe | in Arbeit |
 
 ## Voraussetzungen
 
