@@ -1,0 +1,70 @@
+# Besetzung
+
+Welche Figur mit welcher Stimme spricht. Alle Stimmen sind künstlich (ElevenLabs): frei entworfen („GT …“) oder aus der öffentlichen Stimmenbibliothek. Keine soll eine echte Person nachahmen.
+
+- **Fest:** vom Maintainer nach Gehör ausgesucht. Eine feste Stimme ändert **nur der Maintainer**. Wer eine andere besser findet, öffnet ein Issue.
+- **Vorläufig:** noch nicht vom Maintainer ausgesucht. Vorschläge sind willkommen. Bis zur Entscheidung gilt die Stimme aus der Tabelle, damit eine Figur überall gleich klingt.
+
+Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
+
+## Feste Stimmen
+
+| Figur | Stimme | Voice-ID | Beschreibung | Probe |
+|---|---|---|---|---|
+| Lucia | GT Lucia | `Pd7HtIzQn8Vy1yG7WCSE` | tief, leicht heiser, kühl und stolz, darunter warm | [anhören](samples/lucia.mp3) |
+| Stefanie | GT Stefanie | `z4oxg1EtmKa5JnD1Tlns` | Mitte vierzig, tief, rund, warm, ruhig | [anhören](samples/stefanie.mp3) |
+| Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton, lebhaft | [anhören](samples/wilson.mp3) |
+| Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
+| Lexa | GT Lexa | `FBAft5bZP21I8Pvv1Aps` | jung, klar, frech, viel Energie, leichter Akzent | |
+| Insassin mit den Akten | GT Insassin Akten | `G8V52hdC7bA8fID7RokZ` | dunkel, rau, gereizt, spöttisch, leichter Akzent | |
+| Kellnerin im Café | Merle - Fresh and Natural (Bibliothek) | `QXHnki3JKYlV5gTqZISB` | jung, frisch, freundlich, natürlich | [anhören](samples/merle.mp3) |
+
+„GT Wilson“ (`poCHqYnA3tL9JbbAcAWD`) ist die alte, zu tiefe Fassung und wird nicht mehr benutzt.
+
+Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
+
+## Vorläufige Stimmen
+
+| Figur | Stimme | Voice-ID | Beschreibung |
+|---|---|---|---|
+| Antonia | GT Antonia | `1sAJKTs9DdugHXlxMjqa` | jung, leicht kratzig, locker, leichter Akzent |
+| Shayna | GT Shayna | `iRE2g12Ci67G59NcqqPE` | laut, hell, selbstbewusst |
+| Isabelle | GT Isabelle | `M0WOPOGV341pNhLR5es4` | laut, ausdrucksstark |
+| Tera, rufende Insassinnen | GT Tera | `gSOhPRhlvdpNY6JlMxA9` | scharf, laut, aufbrausend |
+| Connie | GT Connie | `nChHQeMXDWcdU0KcKBfs` | tief, heiser, gelassen, trocken |
+| Ronda | GT Ronda | `NXTWWv02tOyKSsk2DRdg` | tief, heiser, unbeeindruckt |
+| Insassin, die über Denese spricht | GT Insassin Denese | `KKsrXG3fn5sfw1rpn3gV` | tief, heiser, kühl |
+| Insassin am Telefon | Hannah - Warm, lively, conversational (Bibliothek) | `zvyy63RNSf5TkjmNRMDJ` | hell, lebhaft, klares Hochdeutsch |
+| Wärterin, Beamtin im Krankenwagen | GT Waerterin | `RpWBJOkfn1TW6tU4NFue` | hart, streng, knappe Befehle |
+| Johnson, Beamter in `ch01-cs03` | GT Johnson | `9K1Fg1ZzWnNtu8bGnZyX` | klar, locker, etwas gelangweilt |
+| Sanitäter | GT Sanitaeter | `VzscUeSVH9xVsGu878ZY` | etwa 35, tief, ruhig, sachlich |
+| Café: Chefin | GT Cafe Chefin | `o8UY4PLXWHtX4MlS2zdd` | über fünfzig, rau, ungeduldig, schnell |
+| Café: Polizistin | GT Polizistin | `isTpq7qQsJnZFDNXIjxD` | etwa 35, klar, ruhig, Routine |
+| Café: erster Mann | GT Cafe Typ 1 | `pkO6PmmRrXK6nhvNDegI` | jung, frech, warm, schnell |
+| Café: zweiter Mann | GT Cafe Typ 2 | `6mzq6j2XVn95XI7rIbqO` | jung, entspannt, amüsiert |
+
+## Noch zu besetzen
+
+Nur als Typ beschrieben. Beim Entwerfen der Stimme nie einen Schauspieler, Sprecher oder die Originalstimme nennen oder nachbauen.
+
+| Figur | Gesuchter Typ |
+|---|---|
+| Cal | laut, rau, warm, lustig |
+| Donny | hell, quietschig, überdreht |
+| Jasons erster Chef | alt, kratzig, wortkarg, leise bedrohlich |
+| Jason | offen |
+
+## Einstellungen
+
+| Einstellung | Wert |
+|---|---|
+| Modell | `eleven_v4` |
+| Sprache | `de` |
+| Stability | 0.3 bis 0.35 |
+| Prompt | immer nur **eine** Figur, alle ihre Zeilen in der Reihenfolge der Szene |
+| Zwischen den Zeilen | `[long pause]` |
+| Vor jeder Zeile | kurzer Sprechhinweis auf Englisch, zum Beispiel `[calm, low voice]` |
+| Tempo | kein Hinweis für schnelleres Sprechen; lieber den Text kürzen |
+| Name „Lucia“ | im Prompt `Lussía` schreiben (stimmloses S), im Untertitel `Lucia` |
+
+Wie man aufnimmt, steht in [VOICES.md](VOICES.md). Wie man die Stimmen im eigenen Konto benutzt, steht dort unter [„Stimmen mit anderen teilen“](VOICES.md#stimmen-mit-anderen-teilen).

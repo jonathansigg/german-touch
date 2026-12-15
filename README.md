@@ -1,6 +1,6 @@
 # German Touch
 
-Inoffizieller deutscher Fan-Dub für GTA VI auf PC-Runnern, gebaut auf [French Touch](https://github.com/frenchievi/french-touch). Ein kleiner Mod tauscht Sprache und Untertitel aus, während das Spiel die Dateien liest. **Auf der Festplatte wird keine Spieldatei verändert, und dieses Repo enthält keine Spieldateien, keine Tonaufnahmen und keinen Originaltext.**
+Inoffizieller deutscher Fan-Dub für GTA VI auf PC-Runnern, gebaut auf [French Touch](https://github.com/frenchievi/french-touch). Ein kleiner Mod tauscht Sprache und Untertitel aus, während das Spiel die Dateien liest. **Auf der Festplatte wird keine Spieldatei verändert, und dieses Repo enthält keine Spieldateien, keinen Ton aus dem Spiel und keinen Originaltext.**
 
 > **Stand 15.12.2026: in Arbeit.** Der Anfang der Geschichte ist zum grössten Teil deutsch. Es gibt noch keinen Download.
 
@@ -53,7 +53,21 @@ python -I tools\replace_clips.py scenes\ch01-m00\clips.tsv input\ch01-m00\takes 
 powershell -ExecutionPolicy Bypass -File dll\build.ps1 -Test
 ```
 
-Die Stimmaufnahmen liegen nicht im Repo. Wer bauen will, erzeugt sie nach [docs/VOICES.md](docs/VOICES.md) selbst.
+Die Stimmaufnahmen der Szenen liegen nicht im Repo, nur kurze Proben. Wer bauen will, erzeugt sie nach [docs/VOICES.md](docs/VOICES.md) selbst.
+
+## Stimmen anhören
+
+Kurze Proben mit eigens geschriebenen Testsätzen (ruhig, wütend, leise und traurig), künstlich erzeugt mit ElevenLabs. Sie enthalten keinen Text und keinen Ton aus dem Spiel. Es sind die einzigen Aufnahmen in diesem Repo.
+
+| Figur | Probe |
+|---|---|
+| Lucia | [lucia.mp3](docs/samples/lucia.mp3) |
+| Stefanie | [stefanie.mp3](docs/samples/stefanie.mp3) |
+| Wilson | [wilson.mp3](docs/samples/wilson.mp3) |
+| Yolanda | [yolanda.mp3](docs/samples/yolanda.mp3) |
+| Kellnerin im Café | [merle.mp3](docs/samples/merle.mp3) |
+
+Alle Stimmen: [docs/CAST.md](docs/CAST.md). Texte der Proben: [docs/samples/TESTDIALOGE.md](docs/samples/TESTDIALOGE.md). Ein Video folgt.
 
 ## Regeln für die Stimmen
 

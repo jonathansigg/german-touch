@@ -13,6 +13,9 @@ input/
 work/
 samples/
 captures/
+# Exception: our own synthetic voice samples (docs/samples/*.mp3 only)
+!docs/samples/
+!docs/samples/*.mp3
 
 # Build and release outputs (published as release assets)
 dist/
