@@ -55,6 +55,12 @@ Set `DEMUCS_REPO` to a folder with the `htdemucs` model to use a local copy of i
 - **Bank (7).** Same block count, same overlaps, same file size. Blocks where a track did not change keep their original packets. A re-encoded track-block keeps the original number of packets in each page, so its header and seek table do not change; where the dub is denser than the English (speech over an English silence), packets are coded for the smaller budget of their page, with Opus's speech modes when it is very small. A block without overlap is encoded as the continuation of the previous one, as the game decodes it. A block drops below 64 kb/s only if it would not fit otherwise.
 - **Music leak.** A dub extracted from a mixed video still carries some game music. `cancel_leak.py` (`leak_refs` in the scene file) can attenuate it, with a small gain. Clean actor recordings are by far the best source.
 
+## Gameplay lines
+
+Lines spoken during play are single clips, not streamed banks: `replace_clips.py` codes a take into the pages of one clip, same size and same packet count per page, and writes one patch per clip. The take must fit in the length of the clip. The lips follow the English line.
+
+Nothing in the files links a clip to its text. `transcribe_clips.py` listens to the clips with a local Whisper model (GPU, separate environment with `faster-whisper`) and writes what each one says, to match against the text tables. The transcripts are the game's text and stay in `work/`.
+
 ## Offline DLL test
 
 ```powershell
