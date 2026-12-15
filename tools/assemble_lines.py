@@ -10,7 +10,8 @@ kept, by at most --max-speed; beyond that it is an error (shorten the text or ta
 Files are <id>.wav/.mp3/.flac/.ogg/.m4a in the input folder. --partial leaves missing takes silent.
 
 In scene.json, "lines" names the table, and "line_repeats" copies a span the game has twice on its track:
-[{"from": s, "to": s, "shift": s}]. Writes the recording of dubs[0].file and the segments of dubs[0].segments.
+[{"from": s, "to": s, "shift": s}]. "dub_spans" ([[from, to], ...]) limits the dub to these spans, where other voices
+between the lines must stay (without it: from the first line to the last). Writes the recording of dubs[0].file and the segments of dubs[0].segments.
 """
 import argparse, csv, json, os, subprocess, wave
 import numpy as np
@@ -127,7 +128,9 @@ def main():
     segs = [dict(rec_start=round(s['from'] - t0, 3), rec_end=round(s['to'] - t0, 3), offset=round(t0 + s['shift'], 5),
                  game_start=round(s['from'] + s['shift'], 5), game_end=round(s['to'] + s['shift'], 5))
             for s in sc.get('line_repeats', [])]
-    segs.append(dict(rec_start=0.0, rec_end=round(t1 - t0, 3), offset=t0, game_start=t0, game_end=t1))
+    for s0, s1 in sc.get('dub_spans', [[t0, t1]]):
+        s0, s1 = max(s0, t0), min(s1, t1)
+        segs.append(dict(rec_start=round(s0 - t0, 3), rec_end=round(s1 - t0, 3), offset=t0, game_start=s0, game_end=s1))
     os.makedirs(os.path.dirname(dub['file']) or '.', exist_ok=True)
     with wave.open(dub['file'], 'wb') as w:
         w.setnchannels(1)

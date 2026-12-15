@@ -30,7 +30,7 @@ def decode16(packets):
     return out.astype(np.float32) / 32768
 
 
-def clips(path, done):
+def clips(path, done, only=None):
     """(bank, clip, seconds, sound) of every dialogue clip, in archive order."""
     size, ch, ov = os.path.getsize(path), 64 << 20, 24 << 20
     with open(path, 'rb') as f:
@@ -39,6 +39,8 @@ def clips(path, done):
             b = f.read(ch + ov)
             for m in re.finditer(b'ADAT\x01\x00', b[:ch]):
                 o = m.start()
+                if only is not None and pos + o not in only:
+                    continue
                 try:
                     streams = parse(b, o)['streams']
                 except (struct.error, AssertionError):
@@ -66,6 +68,7 @@ def main():
     ap.add_argument('--model', required=True)
     ap.add_argument('--batch', type=int, default=48)
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--banks', help='JSON list of bank offsets: only these')
     ap.add_argument('--pause-for', default='larp.exe')
     a = ap.parse_args()
     import ctranslate2
@@ -81,11 +84,12 @@ def main():
         for line in open(a.out, encoding='utf-8'):
             j = json.loads(line)
             done.add((int(j['bank'], 16), int(j['clip'], 16)))
+    only = {int(x, 16) for x in json.load(open(a.banks))} if a.banks else None
     q = queue.Queue(6)
 
     def feed():
         batch = []
-        for c in clips(a.archive, done):
+        for c in clips(a.archive, done, only):
             batch.append((c, model.feature_extractor(np.pad(c[3], (0, SR * 30 - len(c[3]))))[:, :3000]))
             if len(batch) == a.batch:
                 q.put(batch)

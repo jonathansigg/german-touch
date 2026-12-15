@@ -1,0 +1,10 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+01	c0b1397e	Lucia	22.69	23.40	23.75	Scheiße.	under her breath, frustrated
+02	d3b9df8f	Lucia	29.10	30.55	30.70	Noch ein Wasser, bitte?	tired, polite
+03	1bd0efc0	Kellnerin	30.75	33.51	33.65	Noch eins? Nicht lieber 'ne Leche caliente?	chatty, teasing, brisk
+04	09984b4f	Lucia	34.18	34.83	35.40	Nur Wasser.	flat, embarrassed
+05	069e8dc6	Kellnerin	47.04	51.50	52.05	Ich mach das ungern, aber mein Chef sagt ... Sie müssen zahlen.	awkward, quiet
+06	f473e971	Kellnerin	52.13	54.91	55.80	Der Tisch stört ihn nicht, aber ... na ja.	embarrassed, apologetic
+07a	223a44fd	Lucia	55.87	56.40	56.90	Versteh schon.	quiet, humiliated
+07b	223a44fd	Lucia	56.95	57.71	58.10	Kein Problem.	brittle
