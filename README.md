@@ -66,6 +66,7 @@ Kurze Proben mit eigens geschriebenen Testsätzen (ruhig, wütend, leise und tra
 | Lucia | [lucia.mp3](docs/samples/lucia.mp3) |
 | Stefanie | [stefanie.mp3](docs/samples/stefanie.mp3) |
 | Wilson | [wilson.mp3](docs/samples/wilson.mp3) |
+| Jason | [jason.mp3](docs/samples/jason.mp3) |
 | Yolanda | [yolanda.mp3](docs/samples/yolanda.mp3) |
 | Kellnerin im Café | [merle.mp3](docs/samples/merle.mp3) |
 

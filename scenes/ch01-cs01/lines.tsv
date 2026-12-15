@@ -46,8 +46,8 @@
 044	f2fa1ccb	Polizist 2	88.19	89.28	89.28	Es reicht jetzt!	firm, louder, lively
 045	f2fa1ccb	Jason	89.30	89.75	89.75	Irre?	provoking, taunting, high voice, loud
 046	0408bee8	Lucia	89.76	90.95	90.95	Noch ein Wort!	threatening, close to exploding, high voice, lively
-047	0653c37e	Jason	90.96	91.56	91.56	Schon gut,	backing off
-048	0653c37e	Jason	91.57	92.54	93.21	War doch nur Spaß.	backing off, half amused, low voice, lively
+047	0653c37e	Jason	90.96	91.56	91.74	Ist gut,	backing off
+048	0653c37e	Jason	91.75	92.62	93.21	War doch nur Spaß.	backing off, half amused, low voice, lively
 049	177d65d1	Jason	93.25	94.22	94.26	Trotzdem irre.	muttering, can not help it, low voice
 050	a9ce8a75	Lucia	94.30	95.30	96.20	Ich bring dich um!	screaming, exploding, high voice
 051	dd1a710c	Lucia	100.36	101.15	101.87	Alles klar da drüben?	out of breath, amused, high voice, lively, rising tone
@@ -57,7 +57,7 @@
 055	d8f4ea21	Lucia	105.81	106.48	106.81	Ich fahr.	self-assured, low voice, lively, falling tone
 056	c7cac7cd	Jason	106.85	107.60	108.50	Okay.	breathy, giving in, low voice, quietly
 057	b5672306	Jason	116.29	117.07	117.97	Okay, fahr hier rein.	hushed, focused, evenly
-058	a401803b	Jason	120.06	120.85	121.34	Und Motor aus,	hushed, focused, low voice, evenly
+058	a401803b	Jason	120.06	120.85	121.34	Motor aus,	hushed, focused, low voice, evenly
 059	a401803b	Jason	121.38	122.10	123.00	runter.	hushed, commanding, low voice, evenly
 060	13ba5fab	Lucia	125.83	126.24	126.63	Kommen die?	whispered, tense
 061	13ba5fab	Jason	126.67	127.01	127.91	Wart noch.	whispered, calm, low voice

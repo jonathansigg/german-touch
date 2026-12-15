@@ -13,17 +13,17 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 |---|---|---|---|---|
 | Lucia | GT Lucia | `Pd7HtIzQn8Vy1yG7WCSE` | tief, leicht heiser, kühl und stolz, darunter warm | [anhören](samples/lucia.mp3) |
 | Stefanie | GT Stefanie | `z4oxg1EtmKa5JnD1Tlns` | Mitte vierzig, tief, rund, warm, ruhig | [anhören](samples/stefanie.mp3) |
-| Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton, lebhaft | [anhören](samples/wilson.mp3) |
+| Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton; ernst und streng spielen (`[deep voice, stern]`, Stability 0.6 bis 0.8), sonst klingt er zu fröhlich | [anhören](samples/wilson.mp3) |
 | Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
-| Jason | GT Jason | `6WSW1BmNsUou341kHlAF` | Mitte dreissig, rauer, müder Bariton, ruhig und wortkarg | |
+| Jason | GT Jason 2 | `D9fCEkiwsdB2HfvgGryd` | Mitte dreissig, Muskelpaket, tiefe, dicke Bruststimme, langsam, gutmütig, etwas dümmlich | [anhören](samples/jason.mp3) |
 | Cal | GT Cal 2 | `g8FPbfWgaoz6Yhl5RovO` | Ende dreissig, runder, kratziger Tenor, verspielt, albern, dramatisch | |
-| Donnie | GT Donnie 2 | `0DgG9vCxHVoHrUbxI7hW` | etwa dreissig, hell, leicht näselnd, kichert, überdreht, lispelt | |
+| Donnie | GT Donnie 2 | `0DgG9vCxHVoHrUbxI7hW` | etwa dreissig, hell, leicht näselnd, kichert, überdreht, lispelt; „s“ normal schreiben und `[lisping, wet slushy s sounds]` davor, nie „th“ in den Text | |
 | Jasons erster Chef | GT Chef | `cFA4bVl8rXD2hcbkUhkY` | Ende sechzig, sehr tief, kratzig, langsam, ruhig bedrohlich | |
 | Lexa | GT Lexa | `FBAft5bZP21I8Pvv1Aps` | jung, klar, frech, viel Energie, leichter Akzent | |
 | Insassin mit den Akten | GT Insassin Akten | `G8V52hdC7bA8fID7RokZ` | dunkel, rau, gereizt, spöttisch, leichter Akzent | |
 | Kellnerin im Café | Merle - Fresh and Natural (Bibliothek) | `QXHnki3JKYlV5gTqZISB` | jung, frisch, freundlich, natürlich | [anhören](samples/merle.mp3) |
 
-„GT Wilson“ (`poCHqYnA3tL9JbbAcAWD`) ist die alte, zu tiefe Fassung und wird nicht mehr benutzt.
+„GT Wilson“ (`poCHqYnA3tL9JbbAcAWD`) ist die alte Fassung von Wilson; heute spricht sie den Wirt im Café (der mit „coño“). „GT Jason“ (`6WSW1BmNsUou341kHlAF`) war zu hell und wird nicht mehr benutzt. „Cal“ wird amerikanisch gesprochen: im Text „Käl“ schreiben.
 
 Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 
@@ -42,7 +42,7 @@ Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 | Wärterin, Beamtin im Krankenwagen | GT Waerterin | `RpWBJOkfn1TW6tU4NFue` | hart, streng, knappe Befehle |
 | Johnson, Beamter in `ch01-cs03`, Überfall: Kunde B, erster Polizist in `ch01-cs01` | GT Johnson | `9K1Fg1ZzWnNtu8bGnZyX` | klar, locker, etwas gelangweilt |
 | Sanitäter, Überfall: Polizist, zweiter Polizist in `ch01-cs01` | GT Sanitaeter | `VzscUeSVH9xVsGu878ZY` | etwa 35, tief, ruhig, sachlich |
-| Café: Chefin, Überfall: ältere Kundin | GT Cafe Chefin | `o8UY4PLXWHtX4MlS2zdd` | über fünfzig, rau, ungeduldig, schnell |
+| Überfall: ältere Kundin | GT Cafe Chefin | `o8UY4PLXWHtX4MlS2zdd` | über fünfzig, rau, ungeduldig, schnell |
 | Café: Polizistin | GT Polizistin | `isTpq7qQsJnZFDNXIjxD` | etwa 35, klar, ruhig, Routine |
 | Überfall: Verkäufer | GT Verkaeufer | `C8WP7XWrtuWTuKeMYzMz` | etwa fünfzig, warm, abgenutzt, leichter Akzent |
 | Café: erster Mann, Überfall: Kunde A | GT Cafe Typ 1 | `pkO6PmmRrXK6nhvNDegI` | jung, frech, warm, schnell |

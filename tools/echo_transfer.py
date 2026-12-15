@@ -175,6 +175,31 @@ def main(t0p, newp, trackp, outp, replace=False, voicep=None, track_voicep=None)
           f'output peak {20 * np.log10(np.abs(out).max()):.1f} dBFS; limited peaks {nfix}')
 
 
+def limit_lines(t0p, newp, tracks, rows, allow_db=2.0, most_db=12.0):
+    """Turns the echo tracks down on the lines where the new voice rings more than the old one did: on each line the echo may
+    be at most allow_db louder, relative to the voice, than in the game. tracks: {original: new}, changed in place."""
+    t0, new = load(t0p), load(newp)
+    Y, N = [load(p) for p in tracks], [load(p) for p in tracks.values()]
+    power = lambda x: (x ** 2).mean() + 1e-12
+    n, curve, hit = len(t0), np.zeros(len(t0)), []
+    for r in rows:
+        a, b = int(r['start'] * SR), min(n, int(r['latest'] * SR))
+        if b - a < SR // 20:
+            continue
+        ratio = lambda voice, echo: 10 * np.log10(sum(power(e[a:b]) for e in echo) / power(voice[a:b]))
+        g = min(most_db, ratio(new, N) - ratio(t0, Y) - allow_db)
+        if g > 0.5 and ratio(new, N) > -30:
+            curve[a:b] = np.maximum(curve[a:b], g)
+            hit.append(f'{r["id"]} -{g:.0f}')
+    if hit:
+        k = int(0.04 * SR)
+        c = np.concatenate([[0], np.cumsum(np.pad(curve, k, mode='edge'))])
+        gain = 10 ** (-((c[2 * k:] - c[:-2 * k]) / (2 * k))[:n] / 20)
+        for p, x in zip(tracks.values(), N):
+            save(p, x[:n] * gain)
+    print(f'echo limited on {len(hit)} lines (dB): {", ".join(hit)}')
+
+
 if __name__ == '__main__':
     a = sys.argv
     opt = lambda k: a[a.index(k) + 1] if k in a else None

@@ -29,16 +29,9 @@
  },
  {
   "rec_start": 10.37,
-  "rec_end": 11.4,
-  "offset": 1.75,
-  "game_start": 12.12,
-  "game_end": 13.15
- },
- {
-  "rec_start": 12.26,
   "rec_end": 23.52,
   "offset": 1.75,
-  "game_start": 14.01,
+  "game_start": 12.12,
   "game_end": 25.27
  }
 ]

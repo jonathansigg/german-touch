@@ -156,13 +156,18 @@ def main():
         voice_new = os.path.join(dub, 'no_voice.wav')
         new_t0, alone = load(voice_dub), load(os.path.join(dub, 'dub_aligned.wav'))
         save(voice_new, new_t0 - alone[:len(new_t0)])
+    made = {}
     for k in tr['echo']:
         out = os.path.join(dub, f't{k}_dub.wav')
         if not os.path.exists(out):
             sep_k = os.path.join(demucs(T(k), sep), 'vocals.wav') if replace else None
             echo_transfer.main(T(tr['voice']), voice_new, T(k), out, replace=replace,
                                voicep=os.path.join(dub, 'dub_aligned.wav') if replace else None, track_voicep=sep_k)
+            made[T(k)] = out
         repl[k] = out
+    if made and sc.get('lines') and 'echo_limit_db' in sc:
+        from assemble_lines import read_lines
+        echo_transfer.limit_lines(T(tr['voice']), voice_dub, made, read_lines(os.path.join(scene_dir, sc['lines'])), sc['echo_limit_db'])
 
     step('7. bank and patch')
     import rebuild_streamed

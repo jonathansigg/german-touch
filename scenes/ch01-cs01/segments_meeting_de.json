@@ -1,177 +1,135 @@
 [
  {
   "rec_start": 0.16,
-  "rec_end": 1.24,
+  "rec_end": 1.79,
   "offset": 13.26,
   "game_start": 13.42,
-  "game_end": 14.5
+  "game_end": 15.05
  },
  {
   "rec_start": 3.26,
-  "rec_end": 7.61,
+  "rec_end": 8.16,
   "offset": 13.26,
   "game_start": 16.52,
-  "game_end": 20.87
+  "game_end": 21.42
  },
  {
   "rec_start": 9.69,
-  "rec_end": 12.29,
+  "rec_end": 12.84,
   "offset": 13.26,
   "game_start": 22.95,
-  "game_end": 25.55
+  "game_end": 26.1
  },
  {
   "rec_start": 15.19,
-  "rec_end": 22.19,
+  "rec_end": 22.74,
   "offset": 13.26,
   "game_start": 28.45,
-  "game_end": 35.45
+  "game_end": 36.0
  },
  {
   "rec_start": 28.36,
-  "rec_end": 46.13,
+  "rec_end": 46.68,
   "offset": 13.26,
   "game_start": 41.62,
-  "game_end": 59.39
+  "game_end": 59.94
  },
  {
   "rec_start": 48.96,
-  "rec_end": 54.09,
+  "rec_end": 54.64,
   "offset": 13.26,
   "game_start": 62.22,
-  "game_end": 67.35
+  "game_end": 67.9
  },
  {
   "rec_start": 55.75,
-  "rec_end": 82.39,
+  "rec_end": 82.94,
   "offset": 13.26,
   "game_start": 69.01,
-  "game_end": 95.65
+  "game_end": 96.2
  },
  {
   "rec_start": 87.06,
-  "rec_end": 94.69,
+  "rec_end": 95.24,
   "offset": 13.26,
   "game_start": 100.32,
-  "game_end": 107.95
+  "game_end": 108.5
  },
  {
   "rec_start": 102.99,
-  "rec_end": 104.16,
+  "rec_end": 104.71,
   "offset": 13.26,
   "game_start": 116.25,
-  "game_end": 117.42
+  "game_end": 117.97
  },
  {
   "rec_start": 106.76,
-  "rec_end": 109.19,
+  "rec_end": 109.74,
   "offset": 13.26,
   "game_start": 120.02,
-  "game_end": 122.45
+  "game_end": 123.0
  },
  {
   "rec_start": 112.53,
-  "rec_end": 114.1,
+  "rec_end": 114.65,
   "offset": 13.26,
   "game_start": 125.79,
-  "game_end": 127.36
+  "game_end": 127.91
  },
  {
   "rec_start": 116.49,
-  "rec_end": 118.02,
+  "rec_end": 130.23,
   "offset": 13.26,
   "game_start": 129.75,
-  "game_end": 131.28
- },
- {
-  "rec_start": 118.83,
-  "rec_end": 123.51,
-  "offset": 13.26,
-  "game_start": 132.09,
-  "game_end": 136.77
- },
- {
-  "rec_start": 124.57,
-  "rec_end": 127.85,
-  "offset": 13.26,
-  "game_start": 137.83,
-  "game_end": 141.11
- },
- {
-  "rec_start": 128.72,
-  "rec_end": 129.68,
-  "offset": 13.26,
-  "game_start": 141.98,
-  "game_end": 142.94
+  "game_end": 143.49
  },
  {
   "rec_start": 130.92,
-  "rec_end": 136.4,
+  "rec_end": 141.58,
   "offset": 13.26,
   "game_start": 144.18,
-  "game_end": 149.66
- },
- {
-  "rec_start": 137.4,
-  "rec_end": 141.03,
-  "offset": 13.26,
-  "game_start": 150.66,
-  "game_end": 154.29
+  "game_end": 154.84
  },
  {
   "rec_start": 142.64,
-  "rec_end": 143.48,
+  "rec_end": 145.91,
   "offset": 13.26,
   "game_start": 155.9,
-  "game_end": 156.74
- },
- {
-  "rec_start": 144.41,
-  "rec_end": 145.36,
-  "offset": 13.26,
-  "game_start": 157.67,
-  "game_end": 158.62
+  "game_end": 159.17
  },
  {
   "rec_start": 146.68,
-  "rec_end": 147.91,
+  "rec_end": 148.46,
   "offset": 13.26,
   "game_start": 159.94,
-  "game_end": 161.17
+  "game_end": 161.72
  },
  {
   "rec_start": 169.4,
-  "rec_end": 190.92,
+  "rec_end": 191.47,
   "offset": 13.26,
   "game_start": 182.66,
-  "game_end": 204.18
+  "game_end": 204.73
  },
  {
   "rec_start": 192.73,
-  "rec_end": 207.62,
+  "rec_end": 208.17,
   "offset": 13.26,
   "game_start": 205.99,
-  "game_end": 220.88
+  "game_end": 221.43
  },
  {
   "rec_start": 209.74,
-  "rec_end": 211.12,
+  "rec_end": 216.52,
   "offset": 13.26,
   "game_start": 223.0,
-  "game_end": 224.38
- },
- {
-  "rec_start": 211.86,
-  "rec_end": 215.97,
-  "offset": 13.26,
-  "game_start": 225.12,
-  "game_end": 229.23
+  "game_end": 229.78
  },
  {
   "rec_start": 242.13,
-  "rec_end": 252.41,
+  "rec_end": 252.96,
   "offset": 13.26,
   "game_start": 255.39,
-  "game_end": 265.67
+  "game_end": 266.22
  }
 ]
