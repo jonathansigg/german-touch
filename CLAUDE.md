@@ -19,6 +19,8 @@ German Touch is the German fork of French Touch, a dub mod: a DLL (`dll/`) loade
 
 `ch01-cs02` is the trial scene: text and times in `lines.tsv` (subtitle lines 1-3 have no speech in the bank), takes go to `input/ch01-cs02/lines/`. Cast (ElevenLabs v4, chosen by ear, keep them): Lucia = "Kimi" (`oZ93adalcGPeqhpETMt5`), Stefanie = "Irene" (`ZswvODxwIaNVszyBPqBF`). Generate a character's lines in one prompt with a delivery tag per line, `[long pause]` between lines, stability 0.3 and no pace tag; shorten the text rather than speeding up a take. The patch passes the offline checks and plays in game (LarpCity, 2026-12-15: audio replaced, all 23 subtitles served). CI uploads the DLL and `test_ft.exe`, so no local gcc is needed.
 
+Story order at the start: cafe flashback (bank `0x16ea08000`, 7 tracks like `ch01-cs02`, CRC32 `83026cd8`, no scene folder yet), prison walk with the guard and inmates (gameplay speech, sound not located yet), then `ch01-cs02`.
+
 ## Commands
 
 ```powershell
