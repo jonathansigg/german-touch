@@ -10,3 +10,12 @@ Alle Zeilen mit Text, Sprechhinweis und Zeiten stehen in `scenes/<Szene>/lines.t
 6. `python -I tools\assemble_lines.py scenes\<Szene>\scene.json` starten. Die Tabelle zeigt, welche Zeile fehlt oder zu lang ist. Bis 15 % Überlänge gleicht das Skript aus, darüber hinaus die Zeile neu erzeugen oder kürzen.
 
 Keine Musik, keinen Hall und keine Geräusche dazugeben: Der Hall des Raums wird aus den eigenen Spieldateien berechnet.
+
+## Nah am Original spielen
+
+1. Das Original auf dem eigenen PC messen (`tools\match_takes.py`: Tonhöhe, Melodie, Lautstärke, Tempo, Klang).
+2. Daraus den Sprechhinweis ableiten, zum Beispiel `[low voice, quietly]` oder `[high voice, rising tone, quick]`.
+3. Alle Zeilen einer Figur vier- bis achtmal aufnehmen und als `LU1.mp3`, `LU2.mp3` ... in `input/<Szene>/raw/` legen.
+4. `tools\pick_takes.py` schneidet, prüft den Text mit der lokalen Spracherkennung und behält pro Zeile die ähnlichste Aufnahme.
+
+Kein Ton aus dem Spiel verlässt dabei den PC.

@@ -1,6 +1,6 @@
 {
  "id": "ch01-cs02",
- "description": "Interview with the parole officer, first part (story000), dubbed from game time 15.5 to 81.4 s; the robbery that follows is not dubbed",
+ "description": "Interview with the parole officer, first part (story000), dubbed from game time 15.5 to 81.4 s, and the flashback after it: Lucia leaves the cafe and goes to rob the shop (85.6 to 111.3 s)",
  "game_version": "Xbox Series v1.0.2.1",
  "rpf": "pack/story000/story000.rpf",
  "bank_offset": "0x16ed79000",
@@ -31,7 +31,7 @@
  "echo": "replace",
  "preview": [
   0,
-  90
+  119
  ],
  "subtitles": {
   "edits": "subtitles.txt"
@@ -50,6 +50,44 @@
    73.4,
    74.33,
    -3
+  ]
+ ],
+ "dub_spans": [
+  [
+   15.52,
+   81.4
+  ],
+  [
+   85.6,
+   94.95
+  ],
+  [
+   96.8,
+   98.0
+  ],
+  [
+   98.9,
+   100.2
+  ],
+  [
+   100.75,
+   101.9
+  ],
+  [
+   102.9,
+   104.2
+  ],
+  [
+   104.65,
+   105.5
+  ],
+  [
+   107.3,
+   108.5
+  ],
+  [
+   108.62,
+   111.2
   ]
  ]
 }

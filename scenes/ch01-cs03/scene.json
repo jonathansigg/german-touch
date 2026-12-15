@@ -1,6 +1,6 @@
 {
  "id": "ch01-cs03",
- "description": "Interview with the parole officer, second part (story000); not dubbed in German yet",
+ "description": "Arrest, ambulance and cafe, then the interview with the parole officer, second part (story000)",
  "game_version": "Xbox Series v1.0.2.1",
  "rpf": "pack/story000/story000.rpf",
  "bank_offset": "0x16e5d7000",
@@ -16,10 +16,47 @@
   "sfx": [],
   "audio_description": 3
  },
- "dubs": [],
+ "dubs": [
+  {
+   "file": "input/ch01-cs03/arrest_interview_de.wav",
+   "segments": "segments_arrest_interview_de.json",
+   "clean": true
+  }
+ ],
  "echo": "replace",
  "preview": [
-  55,
-  130
+  0,
+  129.8
+ ],
+ "lines": "lines.tsv",
+ "subtitles": {
+  "edits": "subtitles.txt"
+ },
+ "english_edge_max_s": 0,
+ "dub_spans": [
+  [
+   0.95,
+   10.28
+  ],
+  [
+   11.9,
+   16.4
+  ],
+  [
+   18.95,
+   21.6
+  ],
+  [
+   23.7,
+   26.75
+  ],
+  [
+   26.85,
+   65.6
+  ],
+  [
+   66.2,
+   129.83
+  ]
  ]
 }

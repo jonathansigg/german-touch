@@ -12,5 +12,61 @@
   "offset": 15.52,
   "game_start": 15.52,
   "game_end": 81.4
+ },
+ {
+  "rec_start": 70.08,
+  "rec_end": 79.43,
+  "offset": 15.52,
+  "game_start": 85.6,
+  "game_end": 94.95
+ },
+ {
+  "rec_start": 81.28,
+  "rec_end": 82.48,
+  "offset": 15.52,
+  "game_start": 96.8,
+  "game_end": 98.0
+ },
+ {
+  "rec_start": 83.38,
+  "rec_end": 84.68,
+  "offset": 15.52,
+  "game_start": 98.9,
+  "game_end": 100.2
+ },
+ {
+  "rec_start": 85.23,
+  "rec_end": 86.38,
+  "offset": 15.52,
+  "game_start": 100.75,
+  "game_end": 101.9
+ },
+ {
+  "rec_start": 87.38,
+  "rec_end": 88.68,
+  "offset": 15.52,
+  "game_start": 102.9,
+  "game_end": 104.2
+ },
+ {
+  "rec_start": 89.13,
+  "rec_end": 89.98,
+  "offset": 15.52,
+  "game_start": 104.65,
+  "game_end": 105.5
+ },
+ {
+  "rec_start": 91.78,
+  "rec_end": 92.98,
+  "offset": 15.52,
+  "game_start": 107.3,
+  "game_end": 108.5
+ },
+ {
+  "rec_start": 93.1,
+  "rec_end": 95.68,
+  "offset": 15.52,
+  "game_start": 108.62,
+  "game_end": 111.2
  }
 ]

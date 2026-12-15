@@ -68,7 +68,7 @@ y07	pack/story000/story000.rpf	0x31b441000	180580ae	6ad1e900	Yolanda/Zoey	Yo Lu,
 y08	pack/story000/story000.rpf	0x31b446000	0818fd42	e6f7ac3f	Yolanda/Zoey	Dein Typ ist da.	
 y09	pack/story000/story000.rpf	0x31b44a000	029a9284	1fd03644	Yolanda/Zoey	An der Tür, Dummi.	
 w20	pack/story000/story000.rpf	0x31a929000	0c2a45de		Wilson	Komm.	
-w21	pack/story000/story000.rpf	0x31a929000	166a1a5e	b3c233ae	Wilson	Hierher!	
+w21	pack/story000/story000.rpf	0x31a929000	166a1a5e	b3c233ae	Wilson	Komm her!	
 w22	pack/story000/story000.rpf	0x31a929000	17795c7f	8473551d	Wilson	Caminos, Tür!	
 w23	pack/story000/story000.rpf	0x31a938000	1573a4cb	101d3379	Wilson	Na los.	
 w24	pack/story000/story000.rpf	0x31aa3f000	083ebb42		Wilson	Caminos!	
@@ -88,7 +88,7 @@ w37	pack/story000/story000.rpf	0x31b1f4000	1be4ccb9	69f4f91a	Wilson	Hey. Nicht f
 w38	pack/story000/story000.rpf	0x31b1ea000	0c4da795	869915ec	Wilson	Hey! Hey, Caminos. Komm schon.	
 w40	pack/story000/story000.rpf	0x31aa36000	1101cbd7	a9919cfe	Wilson	Jetzt rein mit dir.	
 w41	pack/story000/story000.rpf	0x31aa69000	032fa6f0	fbbf09e1	Wilson	Los, weiter.	
-w42	pack/story000/story000.rpf	0x31aa69000	0446e92c	72867772	Wilson	Mann, bist du langsam.	
+w42	pack/story000/story000.rpf	0x31aa69000	0446e92c	72867772	Wilson	Mann, bist du lahm.	
 w43	pack/story000/story000.rpf	0x31aa69000	06a4eddb		Wilson	Komm schon.	
 w44	pack/story000/story000.rpf	0x31aa69000	094df32c	203cd2dc	Wilson	Weitergehen.	
 w45	pack/story000/story000.rpf	0x31aa69000	0b0fb6be	84479af4	Wilson	Schneller.	
@@ -124,7 +124,7 @@ w63	pack/story000/story000.rpf	0x31a9b1000	01441618	1c1fce02	Wilson	Äh, ist die
 u19	pack/story000/story000.rpf	0x31a9c4000	0753c78c	a31853d6	Lucia	Scheißsystem, Mann.	
 w64	pack/story000/story000.rpf	0x31a9c4000	19689dca		Wilson	Punkt.	
 u20	pack/story000/story000.rpf	0x31a9cf000	16bf00b2	f1276fa5	Lucia	Hol dir 'n Kaffee oder so. Das wird schon.	
-w65	pack/story000/story000.rpf	0x31a9dc000	19dd8e7a	130c84c4	Wilson	Moment, verdammt.	
+w65	pack/story000/story000.rpf	0x31a9dc000	19dd8e7a	130c84c4	Wilson	Moment, Mann!	
 u21	pack/story000/story000.rpf	0x31a9dc000	1b3dea8d	eba6b5f9	Lucia	Sag schon.	
 u22	pack/story000/story000.rpf	0x31a9e5000	0b9d1be3		Lucia	Danke.	
 w66	pack/story000/story000.rpf	0x31a9e5000	0edc067f	0d9e227c	Wilson	War doch nix.	
