@@ -56,3 +56,4 @@ Every step is in [docs/PIPELINE.md](docs/PIPELINE.md); formats in [docs/FORMATS.
 Keep this file up to date when a rule, command or tool changes.
 
 - Pronunciation: the name Lucia is spoken with a voiceless S, never "Luzia" (user's decision). Write `Lussía` in the voice prompt (or IPA between slashes), `Lucia` in subtitles.
+- Acting must come as close to the original as possible (user's decision). `tools/match_takes.py` scores takes against the original line (pitch, melody, level, pace, colour, relative to the speaker; runs locally). Working order: measure the original, turn the values into delivery tags, record the scene 4 to 8 times, keep the closest take per line that the local recogniser reads correctly. Done for ch01-cs02 (mean distance 1.53 -> about 1.25); the prison clips and the cafe still have first-round takes.
