@@ -7,6 +7,7 @@ From a scene recording to a `.ftp` patch.
 - Windows, Python 3.9+, `pip install -r requirements.txt` (numpy, PyTorch CPU, Demucs, Zopfli).
 - `ffmpeg` and `ffprobe` on `PATH`.
 - MSYS2 with `pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-opus`. libopus is loaded from `C:\msys64\mingw64\bin`, or from `OPUS_DLL_DIR`.
+- Linux works too: the system's `libopus.so.0`, a venv with `requirements.txt` (the default PyPI PyTorch uses the GPU), `mingw-w64-gcc` and Wine for the DLL. `dll/build.sh` replaces `dll\build.ps1` (`-t` for the test, `-s` for the scene) and `installer/install.sh <runner folder>` copies the mod into a runner; the tools take the same arguments with `/`.
 - A copy of the game at the supported build. It is only read.
 - The scene recording in `input/<id>/` (ignored by git), where `<id>` is the scene id, for example `ch01-cs01`.
 
@@ -69,6 +70,7 @@ Nothing in the files links a clip to its text. `transcribe_clips.py` listens to 
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File dll\build.ps1 -Test
+dll/build.sh -t                       # Linux, runs test_ft.exe under Wine
 ```
 
 The test takes the audio patch of a scene (`-Scene`, default `ch01-cs01`), creates a sparse fake `story000.rpf` with the original bank at its offset, then checks every way the game reads: synchronous, positional, asynchronous, straddling the edges, and outside the range. `test_ft.exe` can be run by hand on any patch: `test_ft <dll> <fake archive> <original range> <expected range> <offset>`.

@@ -5,5 +5,9 @@ numpy>=1.24
 #   pip install torch --index-url https://download.pytorch.org/whl/cpu
 torch>=2.0
 demucs==4.0.1
+# Newer torchaudio saves through TorchCodec
+torchcodec
+# Take picking and clip transcription (local Whisper model)
+faster-whisper
 # Subtitle recompression
 zopfli>=0.2

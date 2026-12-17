@@ -34,6 +34,8 @@ powershell -ExecutionPolicy Bypass -File dll\build.ps1 -Test -Scene <id> -Work w
 powershell -ExecutionPolicy Bypass -File scripts\package_release.ps1 -Version <x.y.z>
 ```
 
+On Linux (the user's PC since 2026-12-17, CachyOS): venv in `~/source/german-touch/.venv`, `dll/build.sh -t -s <id> -w work` instead of `build.ps1`, `installer/install.sh -d dist/german-touch.dll -f dist/patches ~/Applications/vodka` to install into VODKA (runs the game through Proton; LarpCity is not installed there), tool paths with `/`. Packaging still needs PowerShell.
+
 Use a Python that has Demucs installed (`requirements.txt`), usually a venv. `build_scene.py` skips a step when its output already exists in `<work>/<id>/`: delete `dub/t<k>_dub.wav` to redo the echo of track k, `dub/t0_dub.wav` to redo the placement. Bank rebuild and patch writing always run.
 
 ## Pipeline
