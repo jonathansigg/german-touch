@@ -15,7 +15,7 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 | Stefanie | GT Stefanie | `z4oxg1EtmKa5JnD1Tlns` | Mitte vierzig, tief, rund, warm, ruhig | [anhören](samples/stefanie.mp3) |
 | Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton; ernst und streng spielen (`[deep voice, stern]`, Stability 0.6 bis 0.8), sonst klingt er zu fröhlich | [anhören](samples/wilson.mp3) |
 | Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
-| Jason | GT Jason 2 | `D9fCEkiwsdB2HfvgGryd` | Mitte dreissig, Muskelpaket, tiefe, dicke Bruststimme, langsam, gutmütig, etwas dümmlich | [anhören](samples/jason.mp3) |
+| Jason | Jason - Deep (Bibliothek) | `5twnJltlSSdyUY8dfVUR` | amerikanisch, locker, leicht südlicher Akzent, tiefe Mittellage, etwas rau, trocken | |
 | Cal | GT Cal 2 | `g8FPbfWgaoz6Yhl5RovO` | Ende dreissig, runder, kratziger Tenor, verspielt, albern, dramatisch | |
 | Donnie | GT Donnie 2 | `0DgG9vCxHVoHrUbxI7hW` | etwa dreissig, hell, leicht näselnd, kichert, überdreht, lispelt; „s“ normal schreiben und `[lisping, wet slushy s sounds]` davor, nie „th“ in den Text | |
 | Jasons erster Chef | GT Chef | `cFA4bVl8rXD2hcbkUhkY` | Ende sechzig, sehr tief, kratzig, langsam, ruhig bedrohlich | |
@@ -23,7 +23,7 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 | Insassin mit den Akten | GT Insassin Akten | `G8V52hdC7bA8fID7RokZ` | dunkel, rau, gereizt, spöttisch, leichter Akzent | |
 | Kellnerin im Café | Merle - Fresh and Natural (Bibliothek) | `QXHnki3JKYlV5gTqZISB` | jung, frisch, freundlich, natürlich | [anhören](samples/merle.mp3) |
 
-„GT Wilson“ (`poCHqYnA3tL9JbbAcAWD`) ist die alte Fassung von Wilson; heute spricht sie den Wirt im Café (der mit „coño“). „GT Jason“ (`6WSW1BmNsUou341kHlAF`) war zu hell und wird nicht mehr benutzt. „Cal“ wird amerikanisch gesprochen: im Text „Käl“ schreiben.
+„GT Wilson“ (`poCHqYnA3tL9JbbAcAWD`) ist die alte Fassung von Wilson; heute spricht sie den Wirt im Café (der mit „coño“). „GT Jason“ (`6WSW1BmNsUou341kHlAF`) war zu hell, „GT Jason 2“ (`D9fCEkiwsdB2HfvgGryd`) klang zu künstlich; beide werden nicht mehr benutzt. „Cal“ wird amerikanisch gesprochen: im Text „Käl“ schreiben.
 
 Die Texte der Proben stehen in [samples/TESTDIALOGE.md](samples/TESTDIALOGE.md).
 

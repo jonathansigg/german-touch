@@ -1,6 +1,6 @@
 # One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
 # id	code	speaker	start	end	latest	text	direction
-01	78551457	Jason	1.95	2.99	2.99	Liegt die Knarre noch da?	calm, urgent underneath
+01	78551457	Jason	1.95	2.99	2.99	Knarre noch da?	calm, urgent underneath
 02	42f7accd	Cal	3.03	4.75	4.81	Oh, verfickte Scheiße.	breathy, panicking, low voice, quietly
 03	42f7accd	Cal	4.85	6.77	7.66	Fuck, fuck, fuck, fuck.	breathy whisper, panicking
 04	30ca0872	Cal	7.82	8.94	9.36	Okay, also ...	nervous, stalling, evenly

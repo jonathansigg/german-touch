@@ -3,7 +3,7 @@
     <venv python> tools/pick_takes.py <scene.json> <original voice track .wav> --raw <folder> --cast LU=Lucia,ST=Stefanie
                   --model <whisper folder> [--only 04,05]
 
---raw holds one recording per pass, named <tag><number>.mp3 (LU1.mp3, LU2.mp3): all lines of that speaker in the order
+--raw holds one recording per pass, named <tag><number>.mp3 (or .wav) (LU1.mp3, LU2.mp3): all lines of that speaker in the order
 of the scene's lines.tsv, with a clear pause between them. Retakes of single lines: <tag>@<id>-<id>.<number>.mp3. Takes are compared with tools/match_takes.py, read back by
 the local recogniser (wrong or missing words are refused) and written to lines/<id>.wav next to the recording.
 """
@@ -115,8 +115,9 @@ def main():
         ro = center([orig[r['id']] for r in mine])
         takes = {r['id']: [] for r in mine}
         prof = []
-        files = [(p, mine) for p in sorted(glob.glob(os.path.join(o.raw, tag + '[0-9]*.mp3')))]
-        for p in sorted(glob.glob(os.path.join(o.raw, tag + '@*.mp3'))):
+        raw = lambda pat: sorted(p for e in ('mp3', 'wav') for p in glob.glob(os.path.join(o.raw, f'{pat}.{e}')))
+        files = [(p, mine) for p in raw(tag + '[0-9]*')]
+        for p in raw(tag + '@*'):
             ids = os.path.basename(p)[len(tag) + 1:].split('.')[0].split('-')
             files.append((p, [next(r for r in mine if r['id'] == i) for i in ids]))
         for p, said in files:

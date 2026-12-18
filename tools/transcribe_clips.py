@@ -8,9 +8,13 @@ while the program named by --pause-for runs.
 """
 import argparse, ctypes, glob, json, os, queue, struct, subprocess, sys, sysconfig, threading, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-for d in glob.glob(os.path.join(sysconfig.get_paths()['purelib'], 'nvidia', '*', 'bin')):
+for d in glob.glob(os.path.join(sysconfig.get_paths()['purelib'], 'nvidia', '*', 'bin')) if os.name == 'nt' else []:
     os.add_dll_directory(d)
     os.environ['PATH'] = d + os.pathsep + os.environ['PATH']
+if os.name != 'nt':   # CTranslate2 wants the CUDA 12 cuBLAS and cuDNN 9 of the pip packages
+    for lib in ('cublas', 'cudnn'):
+        for f in sorted(glob.glob(os.path.join(sysconfig.get_paths()['purelib'], 'nvidia', lib, 'lib', 'lib*.so.*'))):
+            ctypes.CDLL(f, mode=ctypes.RTLD_GLOBAL)
 import re
 import numpy as np
 from awc import parse

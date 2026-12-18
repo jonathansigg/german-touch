@@ -1,5 +1,5 @@
 # One subtitle per line, in order: <code> = <text>. ~n~ is a line break, ~n~~m~ a change of speaker.
-78551457 = Liegt die Knarre noch da?
+78551457 = Knarre noch da?
 42f7accd = Oh, verfickte Scheiße. Fuck, fuck, fuck, fuck.
 30ca0872 = Okay, also ...
 a0dde8e4 = Und jetzt? Wir soll'n ... Wir soll'n was?
