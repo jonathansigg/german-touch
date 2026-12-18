@@ -24,7 +24,7 @@ if ($Test) {
     & $gcc -O2 -Wall -o (Join-Path $t 'test_ft.exe') (Join-Path $PSScriptRoot 'tests\test_ft.c')
     if ($LASTEXITCODE -ne 0) { throw 'test build failed' }
     Copy-Item (Join-Path $dist "$Name.dll") (Join-Path $t 'mods')
-    $ftp = Get-ChildItem (Join-Path $dist 'patches') -Filter "$Scene-audio-*.ftp" | Select-Object -First 1
+    $ftp = Get-ChildItem (Join-Path $dist 'patches') -Filter "$Scene-audio-*.ftp" | Where-Object { $_.Name -notlike '*-gsw.ftp' } | Select-Object -First 1
     if (-not $ftp) { throw "no $Scene-audio-*.ftp in $dist\patches" }
     Copy-Item $ftp.FullName (Join-Path $t "mods\$Name")
     $off = '0x' + ($ftp.BaseName -split '-')[-1]          # <scene>-audio-<archive>-<offset>

@@ -29,6 +29,7 @@ if ($NotesOnly) {
     New-Item -ItemType Directory -Force (Join-Path $stage "mods\$Name") | Out-Null
     Copy-Item $dll (Join-Path $stage 'mods')
     $patches | ForEach-Object { Copy-Item $_.FullName (Join-Path $stage "mods\$Name") }
+    Copy-Item (Join-Path $root 'vise') $stage -Recurse
     foreach ($f in 'install.ps1', 'install.cmd', 'uninstall.cmd', 'install.sh') { Copy-Item (Join-Path $root "installer\$f") $stage }
     (Get-Content (Join-Path $root 'release\README.txt') -Raw -Encoding UTF8).Replace('{VERSION}', $Version).Replace('{NAME}', $Name) |
         Out-File (Join-Path $stage 'README.txt') -Encoding utf8

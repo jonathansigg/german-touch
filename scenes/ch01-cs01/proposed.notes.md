@@ -1,0 +1,116 @@
+# Vorschlaege fuer ch01-cs01: kuerzere Texte im Rhythmus des Originals
+
+Nur Zeilen, die fit_check als zu lang meldete oder deren Silbenzahl mehr als 2 vom englischen Original abwich. Silben: EN = Schaetzung aus der Whisper-Abschrift (nur grob), DE alt/neu = Zaehlung von fit_check. Fenster = latest - start in Sekunden.
+
+- **007** (Polizist 1), Fenster 0.77 s, Silben EN/alt/neu: 4/4/3
+  - alt: Stehen bleiben!
+  - neu: Stehn bleiben!
+  - Warum: Brüllruf, Fenster 0,77 s; 'Stehn' gesprochen kurz.
+- **028** (Polizist 1), Fenster 1.04 s, Silben EN/alt/neu: 4/5/4
+  - alt: Kennen Sie den Mann?
+  - neu: Kennen Sie ihn?
+  - Warum: 4 Silben wie das Original.
+- **033** (Polizist 2), Fenster 1.29 s, Silben EN/alt/neu: 6/6/4
+  - alt: Wir prüfen die Schilder.
+  - neu: Schilder prüfen.
+  - Warum: 4 Silben; Fenster 1,29 s.
+- **038** (Polizist 2), Fenster 0.57 s, Silben EN/alt/neu: 3/2/1
+  - alt: Ruhe!
+  - neu: Schluss!
+  - Warum: Fenster 0,57 s; 1 Silbe.
+- **004** (Jason), Fenster 1.43 s, Silben EN/alt/neu: 7/6/5
+  - alt: Du tickst doch nicht richtig!
+  - neu: Du tickst nicht richtig!
+  - Warum: 1 Silbe weniger.
+- **020** (Lucia), Fenster 1.29 s, Silben EN/alt/neu: 8/6/4
+  - alt: Na, für meine Mutter.
+  - neu: Für meine Mom.
+  - Warum: 4 Silben; 'Mom' nimmt Jasons 'deiner Mom?' auf.
+- **022** (Lucia), Fenster 0.88 s, Silben EN/alt/neu: 4/4/2
+  - alt: Locker, Homie.
+  - neu: Chill, Bro.
+  - Warum: Fenster 0,88 s; 2 Silben. UNSICHER: Homie faellt weg.
+- **023** (Lucia), Fenster 2.23 s, Silben EN/alt/neu: 14/12/9
+  - alt: Du bist nicht in der Lage, hier Wow zu sagen.
+  - neu: Du hast kein Recht hier Wow zu sagen.
+  - Warum: Von 12 auf 9; 'Wow' bleibt als Schlusswort fuer Jasons 'Wow'.
+- **031** (Lucia), Fenster 2.03 s, Silben EN/alt/neu: 11/10/8
+  - alt: Wir haben uns gezofft, wer fahren darf.
+  - neu: Wir stritten grad, wer fahren darf.
+  - Warum: Kuerzer (8 statt 10).
+- **034** (Lucia), Fenster 1.29 s, Silben EN/alt/neu: 4/5/3
+  - alt: Er wollte ans Steuer,
+  - neu: Wollt ans Steuer,
+  - Warum: 4 Silben; Fortsetzung 'aber er faehrt ...' bleibt.
+- **037** (Lucia), Fenster 2.49 s, Silben EN/alt/neu: 12/12/9
+  - alt: Weißt du, wer besser fährt? Meine Abuela!
+  - neu: Schlimmer als meine Abuela!
+  - Warum: Original ist ein Vergleich ('schlimmer als Abuela'); 9 Silben. UNSICHER: Katarakt-Pointe faellt weg.
+- **041** (Jason), Fenster 0.95 s, Silben EN/alt/neu: 6/4/3
+  - alt: Du bist irre!
+  - neu: Du Irre!
+  - Warum: 3 Silben; Jasons Ausruf kurz.
+- **049** (Jason), Fenster 1.01 s, Silben EN/alt/neu: 6/4/3
+  - alt: Trotzdem irre.
+  - neu: Bleibt irre.
+  - Warum: 3 Silben.
+- **060** (Lucia), Fenster 0.80 s, Silben EN/alt/neu: 3/3/2
+  - alt: Kommen die?
+  - neu: Kommt wer?
+  - Warum: 2 Silben.
+- **063** (Lucia), Fenster 2.24 s, Silben EN/alt/neu: 11/10/9
+  - alt: Sie will jetzt Immobilien verkaufen.
+  - neu: Sie will Immobilien verkaufen.
+  - Warum: 'jetzt' gestrichen: 9 Silben.
+- **070** (Jason), Fenster 3.29 s, Silben EN/alt/neu: 13/8/11
+  - alt: Dann bist du mich jetzt los und kannst ...
+  - neu: Dann bist du mich jetzt endlich los, und du kannst ...
+  - Warum: Original laenger (13 Silben): Fenster 3,3 s wird besser gefuellt.
+- **073** (Lucia), Fenster 1.83 s, Silben EN/alt/neu: 6/3/5
+  - alt: Dein scheiß Ernst?
+  - neu: Ist das dein scheiß Ernst?
+  - Warum: Silbenzahl naeher am Original (5 statt 3).
+- **077** (Jason), Fenster 3.21 s, Silben EN/alt/neu: 12/15/12
+  - alt: Unfassbar, dass ich mit 'ner Autodiebin zusammenwohn.
+  - neu: Unfassbar, ich wohn echt mit 'ner Autodiebin.
+  - Warum: 15 auf 11; 'echt' fuer das 'still' des Originals.
+- **078** (Lucia), Fenster 1.42 s, Silben EN/alt/neu: 5/6/5
+  - alt: Mit 'ner erfolgreichen,
+  - neu: 'Ner erfolgreichen,
+  - Warum: 5 Silben; Fortsetzung der Autodiebin.
+- **080** (Lucia), Fenster 1.37 s, Silben EN/alt/neu: 4/6/5
+  - alt: Und entschuldige mal,
+  - neu: Entschuldige mal,
+  - Warum: 5 Silben.
+- **084** (Lucia), Fenster 1.46 s, Silben EN/alt/neu: 10/9/6
+  - alt: Die dich neulich abgeholt haben.
+  - neu: Die dich neulich holten.
+  - Warum: 6 Silben. UNSICHER: 'neulich holten' etwas ungewohnt.
+- **090** (Jason), Fenster 2.06 s, Silben EN/alt/neu: 7/8/6
+  - alt: Lu, das Leben ist nichts für dich.
+  - neu: Lu, das ist nichts für dich.
+  - Warum: 7 Silben; Ansprache 'Lu' bleibt.
+- **091** (Jason), Fenster 1.05 s, Silben EN/alt/neu: 7/5/3
+  - alt: Ist für keinen was.
+  - neu: Für keinen.
+  - Warum: 3 Silben, Betonung 'KEI-nen' auf dem Schluss wie im Original.
+- **092** (Jason), Fenster 1.54 s, Silben EN/alt/neu: 9/6/5
+  - alt: Komm, ich führ dich schick aus.
+  - neu: Ich führ dich schick aus.
+  - Warum: 5 Silben.
+- **093** (Jason), Fenster 1.04 s, Silben EN/alt/neu: 4/4/3
+  - alt: Wir geh'n bummeln.
+  - neu: Wir shoppen.
+  - Warum: 3 Silben.
+- **094** (Jason), Fenster 3.60 s, Silben EN/alt/neu: 12/15/14
+  - alt: Und dann setzen wir uns in Ruhe hin und machen 'nen Plan,
+  - neu: Dann setzen wir uns in Ruhe hin und machen 'nen Plan,
+  - Warum: 14 Silben.
+- **100** (Ansage), Fenster 1.83 s, Silben EN/alt/neu: 6/8/7
+  - alt: Ein kostenloser Anruf von
+  - neu: Kostenloser Anruf von
+  - Warum: Ein 'Ein' gestrichen: 7 Silben.
+- **102** (Ansage), Fenster 1.45 s, Silben EN/alt/neu: 4/6/4
+  - alt: einer Insassin der
+  - neu: Insassin der
+  - Warum: Ansage-Stil ohne 'einer': 4 Silben wie im Original.

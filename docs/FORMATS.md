@@ -86,7 +86,7 @@ Ops describe the new range in order:
 
 The DLL rejects a patch when the original CRC does not match, an op leaves the range, the total length is wrong, or the result CRC does not match, and skips a patch whose range overlaps one already loaded. The archive is matched by file name, wherever it lives. Patch files are memory-mapped, and each game read gets only the ops it overlaps, so memory use does not grow with the number of patches.
 
-Patch files are named `<scene id>-<kind>-<archive>-<offset in hex>.ftp`, for example `ch01-cs01-audio-story000-164af0000.ftp`: the scene id (`ch<chapter>-cs<cutscene>`, or `ch<chapter>-m<mission>`) makes them easy to find, and the archive and offset make them unique.
+Patch files are named `<scene id>-<kind>-<archive>-<offset in hex>.ftp`, for example `ch01-cs01-audio-story000-164af0000.ftp`: the scene id (`ch<chapter>-cs<cutscene>`, or `ch<chapter>-m<mission>`) makes them easy to find, and the archive and offset make them unique. A Mundart (Swiss German, `gsw`) variant of a scene has the same name plus `-gsw` before the extension: `ch01-cs01-audio-story000-164af0000-gsw.ftp`, `ch01-cs01-text-gsw.ftt`. With the menu setting `dialect` = `mundart` the DLL uses the `-gsw` files: a default patch is skipped only where a `-gsw` patch covers its range, and a default text only for a code that a `-gsw` text also has. Everything without a `-gsw` file keeps playing the default (Hochdeutsch). Patches of one variant must not overlap each other; a `-gsw` patch may cover the same range as a default one.
 
 ## Text file `.ftt`
 

@@ -1,0 +1,108 @@
+# Vorschlaege fuer ch01-m01: kuerzere Texte im Rhythmus des Originals
+
+Nur Zeilen, die fit_check als zu lang meldete oder deren Silbenzahl mehr als 2 vom englischen Original abwich. Silben: EN = Schaetzung aus der Whisper-Abschrift (nur grob), DE alt/neu = Zaehlung von fit_check. Fenster = latest - start in Sekunden.
+
+- **02** (Cal), Fenster 1.73 s, Silben EN/alt/neu: 7/8/7
+  - alt: Die hängen da alle mit drin.
+  - neu: Die hängen alle mit drin.
+  - Warum: Eine Silbe weniger ('da' raus), Ende 'drin' kurz wie das Original.
+- **04** (Cal), Fenster 2.09 s, Silben EN/alt/neu: 10/9/7
+  - alt: Jede Yacht muss die abgeben, Mann.
+  - neu: Jede Yacht muss's melden, Mann.
+  - Warum: Satz endet wie das Original auf 'Mann'; Betonung Yacht/melden/Mann.
+- **05** (Cal), Fenster 0.69 s, Silben EN/alt/neu: 5/3/2
+  - alt: Ich zeig's dir.
+  - neu: Zeig's dir.
+  - Warum: Fenster 0,69 s; nur 2 Silben möglich.
+- **10** (Cal), Fenster 0.72 s, Silben EN/alt/neu: 5/3/2
+  - alt: Bin trocken.
+  - neu: Trocken.
+  - Warum: Fenster 0,72 s; 2 Silben, Betonung vorn.
+- **11** (Cal), Fenster 1.44 s, Silben EN/alt/neu: 8/4/5
+  - alt: Klar will ich Bier!
+  - neu: Klar will ich 'n Scheißbier!
+  - Warum: Original deutlich länger; 'Scheißbier' bringt Fluch (wie im Original) und mehr Silben.
+- **14** (Cal), Fenster 1.31 s, Silben EN/alt/neu: 6/5/4
+  - alt: Milliardäre,
+  - neu: Superreiche,
+  - Warum: 'Milliardäre' (5 Silben) zu lang; 'Superreiche' 4, Betonung vorn im Wort.
+- **17** (Cal), Fenster 2.25 s, Silben EN/alt/neu: 12/7/9
+  - alt: wenn sie deinen Namen brüll'n,
+  - neu: wenn sie dich auf der Straße anbrüll'n,
+  - Warum: Silbenzahl dem Original angenähert; Namen-Rufen entfällt wegen Fenster.
+- **18** (Cal), Fenster 1.76 s, Silben EN/alt/neu: 9/4/6
+  - alt: Ey, gib mir was,
+  - neu: Ey, gib mir mal was ab,
+  - Warum: Original ist länger; 'Ey, gib mir mal was ab' füllt das Fenster besser.
+- **23** (Jason), Fenster 1.14 s, Silben EN/alt/neu: 5/5/4
+  - alt: Wer lädt dich da ein?
+  - neu: Wer lädt dich ein?
+  - Warum: Eine Silbe weniger.
+- **29** (Cal), Fenster 1.14 s, Silben EN/alt/neu: 5/5/4
+  - alt: Find dich damit ab.
+  - neu: Gewöhn dich dran.
+  - Warum: 4 Silben, Betonung auf 'dran' am Ende.
+- **33** (Cal), Fenster 1.45 s, Silben EN/alt/neu: 6/5/4
+  - alt: Ja, tu ich, okay?
+  - neu: Tu ich, okay?
+  - Warum: Endet auf 'okay' wie das Original.
+- **34** (Cal), Fenster 0.75 s, Silben EN/alt/neu: 4/4/2
+  - alt: Aber hör zu:
+  - neu: Hör zu:
+  - Warum: Fenster 0,75 s; 2 Silben.
+- **41** (Cal), Fenster 1.00 s, Silben EN/alt/neu: 4/4/3
+  - alt: Ich lieb Fischen.
+  - neu: Ich lieb das!
+  - Warum: Fenster 1,0 s; 3 Silben, Betonung auf 'lieb' am Anfang. UNSICHER: Fischen nur noch in Zeile 40.
+- **44** (Jason), Fenster 4.05 s, Silben EN/alt/neu: 20/22/16
+  - alt: Genieß dein Leben, bis die Typen im Anzug dir endlich mal die scheiß Fresse stopfen.
+  - neu: Genieß dein Leben, bis die Anzugtypen dir das Maul stopfen.
+  - Warum: Zu lang (22 vs. 16 erlaubt); Anzugtypen/Maul stopfen behaelt Sinn und Fluch-Ton.
+- **48** (Jason), Fenster 0.83 s, Silben EN/alt/neu: 3/3/1
+  - alt: Sicherheit.
+  - neu: Schutz.
+  - Warum: Fenster 0,83 s; 'Sicherheit' 3 Silben zu viel.
+- **49** (Cal), Fenster 0.77 s, Silben EN/alt/neu: 2/3/2
+  - alt: Kontrolle.
+  - neu: Ordnung.
+  - Warum: Fenster 0,77 s; 2 Silben. UNSICHER: 'Ordnung' statt 'Kontrolle', Mundform weicht ab.
+- **50** (Jason), Fenster 1.03 s, Silben EN/alt/neu: 5/5/3
+  - alt: Ist das der Flieger?
+  - neu: Der Flieger?
+  - Warum: 3 Silben statt 5; Frage mit Betonung auf dem Flieger.
+- **57** (Cal), Fenster 0.92 s, Silben EN/alt/neu: 3/3/2
+  - alt: Oh, okay,
+  - neu: Okay,
+  - Warum: Fenster 0,92 s; 2 Silben ('okay' wie im Original).
+- **59** (Jason), Fenster 0.87 s, Silben EN/alt/neu: 6/3/2
+  - alt: Funk lauter.
+  - neu: Funk an.
+  - Warum: 2 Silben; 'an' = anschalten.
+- **61** (Cal), Fenster 1.25 s, Silben EN/alt/neu: 4/5/4
+  - alt: Donnie, bist du da?
+  - neu: Donnie? Bist da?
+  - Warum: 4 Silben, umgangssprachlich ohne 'du'.
+- **62** (Donnie), Fenster 2.72 s, Silben EN/alt/neu: 10/11/5
+  - alt: Manatee One, hier ist Flamingo Six.
+  - neu: Hier Flamingo Sechs.
+  - Warum: Donnie spricht langsam (6 Silben Budget). UNSICHER: Manatee One faellt weg.
+- **63** (Donnie), Fenster 1.45 s, Silben EN/alt/neu: 4/4/3
+  - alt: Ich komm heiß rein!
+  - neu: Komm heiß rein!
+  - Warum: 3 Silben statt 4.
+- **67** (Donnie), Fenster 1.56 s, Silben EN/alt/neu: 5/4/3
+  - alt: Mein Lieblingshemd.
+  - neu: Lieblingshemd!
+  - Warum: 3 Silben statt 4 (Fenster 1,56 s bei Donnies Tempo).
+- **68** (Donnie), Fenster 1.66 s, Silben EN/alt/neu: 1/5/2
+  - alt: Verdammte Scheiße.
+  - neu: Scheiße!
+  - Warum: Original nur 1 Silbe; 2 Silben passen zum Fenster. UNSICHER: Englisch war nicht sicher erkannt.
+- **71** (Donnie), Fenster 4.20 s, Silben EN/alt/neu: 10/14/8
+  - alt: Wir sind nur noch, äh, Augenblicke entfernt, die Herren.
+  - neu: Nur noch Augenblicke, Herren.
+  - Warum: Zu lang fuer Donnies Tempo (14 vs. 9). UNSICHER: 'äh' und 'die' gestrichen.
+- **72** (Donnie), Fenster 2.30 s, Silben EN/alt/neu: 6/6/5
+  - alt: Bleibt dicht hinter mir, Jungs.
+  - neu: Bleibt hinter mir, Jungs.
+  - Warum: 1 Silbe gestrichen.

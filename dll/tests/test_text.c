@@ -76,10 +76,14 @@ int main(void) {
     fputs("\xEF\xBB\xBF# comment\r\n11111111 = Bonjour, \xC3\xA7" "a va ?~n~~m~Oui.\r\n\r\n22222222 = Bizarre\r\nbad line\r\n"
           "00000000 = Rien\r\n33333333=Tout coll\xC3\xA9  \r\n", o);
     fclose(o);
+    snprintf(path, sizeof path, "%s\\french-touch\\a-gsw.ftt", dir);
+    o = fopen(path, "wb");
+    fputs("11111111 = Gruezi mitenand\r\n66666666 = Nur Mundart\r\n", o);
+    fclose(o);
     WCHAR wdir[MAX_PATH];
     MultiByteToWideChar(CP_ACP, 0, dir, -1, wdir, MAX_PATH);
     load_texts(wdir);
-    check(ntexts == 4, "4 lines read, the bad one skipped");
+    check(ntexts == 6, "4 default and 2 -gsw lines read, the bad one skipped");
 
     check(text_install(base, size) == 1, "hook installed");
     check(text_hooked(), "site holds our jump");
@@ -90,6 +94,22 @@ int main(void) {
     check(game(NULL, 0x22222222, NULL, NULL) == (void *)odd, "object of another kind left alone");
     check(game(NULL, 0, NULL, NULL) == NULL, "NULL answer passed through");
     check(texts_used == 2, "2 texts used");
+    ft_enabled = 0;
+    check(strcmp(words(game(NULL, 0x11111111, NULL, NULL)), "English") == 0, "switched off: the game's text");
+    ft_enabled = 1;
+    check(strcmp(words(game(NULL, 0x11111111, NULL, NULL)), "Bonjour, \xC3\xA7" "a va ?~n~~m~Oui.") == 0, "switched on again: our text");
+    /* dialect: Mundart uses the -gsw text of a key, the default text where there is none */
+    ft_dialect = 1;
+    check(strcmp(words(game(NULL, 0x11111111, NULL, NULL)), "Gruezi mitenand") == 0, "mundart: -gsw text");
+    check(strcmp(words(game(NULL, 0x33333333, NULL, NULL)), "Tout coll\xC3\xA9") == 0, "mundart: no -gsw text, default text");
+    check(strcmp(words(game(NULL, 0x66666666, NULL, NULL)), "Nur Mundart") == 0, "mundart: key that exists only in -gsw");
+    check(strcmp(words(game(NULL, 0x44444444, NULL, NULL)), "English") == 0, "mundart: other keys keep the game's text");
+    ft_enabled = 0;
+    check(strcmp(words(game(NULL, 0x66666666, NULL, NULL)), "English") == 0, "mundart but switched off: the game's text");
+    ft_enabled = 1;
+    ft_dialect = 0;
+    check(strcmp(words(game(NULL, 0x11111111, NULL, NULL)), "Bonjour, \xC3\xA7" "a va ?~n~~m~Oui.") == 0, "back to hochdeutsch (live): default text");
+    check(strcmp(words(game(NULL, 0x66666666, NULL, NULL)), "English") == 0, "hochdeutsch: key of -gsw only is not ours");
     textlog = 1;
     game(NULL, 0x55555555, NULL, NULL); game(NULL, 0x55555555, NULL, NULL); game(NULL, 0, NULL, NULL); game(NULL, 0x22222222, NULL, NULL);
     check(nseen == 3, "textlog: each key logged once");

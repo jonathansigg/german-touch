@@ -1,7 +1,8 @@
 /* Offline test of the mod DLL: builds a fake sparse story000.rpf holding an original range (a bank, a
    subtitle block...) at its offset, reads it the way the game does (sync, positional, async) and compares
    with the expected range. Put the patches to test in <dll dir>\<dll name>\.
-   Usage: test_ft <dll> <fake .rpf to create> <original range> <expected range> <offset> */
+   Usage: test_ft <dll> <fake .rpf to create> <original range> <expected range> <offset> [gsw|fallback]
+   gsw: the dll dir also holds a -gsw patch that restores the original bytes; fallback: it does not. */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <winioctl.h>
@@ -89,6 +90,67 @@ int main(int argc, char **argv) {
     printf("  (async: ReadFile=%d, %s)\n", rr, (!rr && e == ERROR_IO_PENDING) ? "pending" : "completed at once");
     check("async without an event", al, a, got, off, exp, nn);
     CloseHandle(h);
+
+    /* 8. menu switch: <dll dir>\..\bin\scripts\.data\<name with _>.json decides, polled about once a second */
+    {
+        char cfg[MAX_PATH]; strcpy(cfg, argv[1]);
+        char *sl = strrchr(cfg, '\\'); char *nm = sl ? sl + 1 : cfg;
+        char stem[MAX_PATH]; strcpy(stem, nm); char *dot = strrchr(stem, '.'); if (dot) *dot = 0;
+        for (char *c = stem; *c; c++) if (*c == '-') *c = '_';
+        if (sl) *sl = 0;
+        char dir[MAX_PATH];
+        snprintf(dir, sizeof dir, "%s\\..\\bin", cfg); CreateDirectoryA(dir, NULL);
+        snprintf(dir, sizeof dir, "%s\\..\\bin\\scripts", cfg); CreateDirectoryA(dir, NULL);
+        snprintf(dir, sizeof dir, "%s\\..\\bin\\scripts\\.data", cfg); CreateDirectoryA(dir, NULL);
+        char file[MAX_PATH]; snprintf(file, sizeof file, "%s\\%s.json", dir, stem);
+        static const char *body[] = { "{\"enabled\":false}", "{\"enabled\":true}", "{\"entries\":{\"enabled\": false}}", "garbage" };
+        static const int want_patched[] = { 0, 1, 0, 1 };
+        static const char *label[] = { "menu off: reads pass through", "menu on again: patched", "menu off, wrapped form: pass through", "garbled file: patched" };
+        for (int i = 0; i < 4; i++) {
+            HANDLE c = CreateFileA(file, GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, 0, NULL);
+            DWORD w; WriteFile(c, body[i], (DWORD)strlen(body[i]), &w, NULL); CloseHandle(c);
+            Sleep(2500);
+            h = CreateFileA(argv[2], GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+            ov.Offset = (DWORD)off; ov.OffsetHigh = (DWORD)(off >> 32);
+            ReadFile(h, buf, 24576, &got, &ov);
+            CloseHandle(h);
+            check(label[i], buf, off, got, off, want_patched[i] ? exp : orig, want_patched[i] ? nn : on);
+        }
+        DeleteFileA(file);
+    }
+
+    /* 9. dialect: "dialect" in the same file picks the -gsw patch (original bytes here); without one, the default stays */
+    if (argc > 6) {
+        int gsw = strcmp(argv[6], "gsw") == 0;
+        char cfg[MAX_PATH]; strcpy(cfg, argv[1]);
+        char *sl = strrchr(cfg, '\\'); char *nm = sl ? sl + 1 : cfg;
+        char stem[MAX_PATH]; strcpy(stem, nm); char *dot = strrchr(stem, '.'); if (dot) *dot = 0;
+        for (char *c = stem; *c; c++) if (*c == '-') *c = '_';
+        if (sl) *sl = 0;
+        char dir[MAX_PATH];
+        snprintf(dir, sizeof dir, "%s\\..\\bin", cfg); CreateDirectoryA(dir, NULL);
+        snprintf(dir, sizeof dir, "%s\\..\\bin\\scripts", cfg); CreateDirectoryA(dir, NULL);
+        snprintf(dir, sizeof dir, "%s\\..\\bin\\scripts\\.data", cfg); CreateDirectoryA(dir, NULL);
+        char file[MAX_PATH]; snprintf(file, sizeof file, "%s\\%s.json", dir, stem);
+        static const char *body[] = { "{\"enabled\":true,\"dialect\":\"mundart\"}", "{\"enabled\":true,\"dialect\":\"hochdeutsch\"}",
+                                      "{\"entries\":{\"dialect\": \"Mundart\"}}", "{\"dialect\":\"klingon\"}", "{\"dialect\":\"mundart\"}" };
+        static const int want_gsw[] = { 1, 0, 1, 0, 1 };
+        static const char *label[] = { "dialect mundart", "dialect hochdeutsch again (live)", "dialect mundart, wrapped form",
+                                       "unknown dialect: hochdeutsch", "dialect mundart once more" };
+        for (int i = 0; i < 5; i++) {
+            HANDLE c = CreateFileA(file, GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, 0, NULL);
+            DWORD w; WriteFile(c, body[i], (DWORD)strlen(body[i]), &w, NULL); CloseHandle(c);
+            Sleep(2500);
+            h = CreateFileA(argv[2], GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+            ov.Offset = (DWORD)off; ov.OffsetHigh = (DWORD)(off >> 32);
+            ReadFile(h, buf, 24576, &got, &ov);
+            CloseHandle(h);
+            int orig_expected = gsw && want_gsw[i];      /* no -gsw patch: the default patch plays in every case */
+            char l[128]; snprintf(l, sizeof l, "%s: %s", label[i], orig_expected ? "-gsw patch" : "default patch");
+            check(l, buf, off, got, off, orig_expected ? orig : exp, orig_expected ? on : nn);
+        }
+        DeleteFileA(file);
+    }
 
     printf(fails ? "\nRESULT: %d failure(s)\n" : "\nRESULT: all good\n", fails);
     return fails != 0;

@@ -15,8 +15,8 @@ Namen und IDs wurden am 15.12.2026 in ElevenLabs nachgeschlagen.
 | Stefanie | GT Stefanie | `z4oxg1EtmKa5JnD1Tlns` | Mitte vierzig, tief, rund, warm, ruhig | [anhören](samples/stefanie.mp3) |
 | Wilson | GT Wilson 2 | `uR249QmgU6sjQL2rBcfB` | Anfang vierzig, voller, rauer Bariton; ernst und streng spielen (`[deep voice, stern]`, Stability 0.6 bis 0.8), sonst klingt er zu fröhlich | [anhören](samples/wilson.mp3) |
 | Yolanda, Zoey | GT Yolanda | `zq8xEfwfI6Y3j7sto86I` | tief, rau, mütterlich und bestimmend, ohne Eile | [anhören](samples/yolanda.mp3) |
-| Jason | Jason - Deep (Bibliothek) | `5twnJltlSSdyUY8dfVUR` | amerikanisch, locker, leicht südlicher Akzent, tiefe Mittellage, etwas rau, trocken | |
-| Cal | GT Cal 2 | `g8FPbfWgaoz6Yhl5RovO` | Ende dreissig, runder, kratziger Tenor, verspielt, albern, dramatisch | |
+| Jason | Marek - Rough, Dry & Direct (Bibliothek) | `VatflTWtrbEh3nBzvwpy` | Mitte dreissig, groß, muskulös, blond; tief, leicht rau, trocken, ruhig, klug (gewählt 2026-12-18) | |
+| Cal | Q. Patrick (Bibliothek) | `7oES1ORyeFJLVrsZXtP7` | Mitte dreissig, dick, Dreitagebart, etwas schrill und aufgedreht, leicht kratzig, nicht zu hoch; Modell `eleven_v3_conversational`, Tags `[wound up, excited, quick, slightly hoarse, a touch deeper than a young man]` (gewählt 2026-12-18, „mid-3“) | |
 | Donnie | GT Donnie 2 | `0DgG9vCxHVoHrUbxI7hW` | etwa dreissig, hell, leicht näselnd, kichert, überdreht, lispelt; „s“ normal schreiben und `[lisping, wet slushy s sounds]` davor, nie „th“ in den Text | |
 | Jasons erster Chef | GT Chef | `cFA4bVl8rXD2hcbkUhkY` | Ende sechzig, sehr tief, kratzig, langsam, ruhig bedrohlich | |
 | Lexa | GT Lexa | `FBAft5bZP21I8Pvv1Aps` | jung, klar, frech, viel Energie, leichter Akzent | |

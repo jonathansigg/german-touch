@@ -1,7 +1,7 @@
 # Prison walk before ch01-cs02 (gameplay). One clip per row, see tools/replace_clips.py.
 # id	archive	bank	clip	code	speaker	text	direction
-y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder aus dem Fenster?	bored, teasing
-y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausgucken, Girl! Ändert nix!	dry, worldly-wise
+y01	pack/story000/story000.rpf	0x31b2df000	0432d8ca	2cc6881b	Yolanda	Lu, starrst du wieder aus dem Fenster?	melancholic, tired, deflated
+y02	pack/story000/story000.rpf	0x31b2df000	0e927f69	0b68c554	Yolanda	Da kannst du den ganzen Tag rausgucken, Girl! Ändert nichts!	resigned, dry, flat (not too depressed)
 n01	pack/story000/story000.rpf	0x31b269000	07b4e24c	fbabc121	Antonia	Ähm, sorry, tut mir leid.	embarrassed, half laughing
 l18	pack/story000/story000.rpf	0x31b269000	1ddd63d0	620b8e0f	Lucia	Echt jetzt?	annoyed, quick	1.5
 l19	pack/story000/story000.rpf	0x31b269000	0b70a100	705d2ab2	Lucia	Die sind spät.	impatient, quick

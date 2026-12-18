@@ -1,8 +1,8 @@
 # One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
 # id	code	speaker	start	end	latest	text	direction
-01	a9857c66	Cal	0.12	1.80	2.04	Sag ich doch die ganze Zeit, Mann.	worked up, preaching, high voice
+01	a9857c66	Cal	0.12	1.80	2.04	Sag ich doch ständig, Mann.	worked up, preaching, high voice
 02	93df511a	Cal	2.08	3.64	3.81	Die hängen da alle mit drin.	worked up, conspiratorial, falling tone
-03	93df511a	Cal	3.85	5.03	5.30	Check mal die Logbücher.	insisting, evenly
+03	93df511a	Cal	3.85	5.03	5.30	Check die Logbücher.	insisting, evenly
 04	862eb5b9	Cal	5.34	7.43	7.43	Jede Yacht muss die abgeben, Mann.	insisting, lively, falling tone
 05	862eb5b9	Cal	7.44	8.13	8.13	Ich zeig's dir.	eager, lively, falling tone
 06	862eb5b9	Cal	8.16	9.86	9.89	Die war'n da alle schon drauf.	conspiratorial, lively, falling tone
@@ -10,17 +10,17 @@
 08	d0b24abf	Jason	11.12	11.45	11.45	Bier?	offhand, loud
 09	c2feaf58	Cal	11.46	12.47	12.47	Nee, kein Bier.	dismissive, low voice
 10	c2feaf58	Cal	12.48	13.20	13.20	Bin trocken.	flat, mock serious, low voice, evenly
-11	ad4483e4	Cal	13.21	14.65	14.65	Klar will ich 'n scheiß Bier!	bursting out, as if it were obvious, lively, falling tone
+11	ad4483e4	Cal	13.21	14.65	14.65	Klar will ich Bier!	bursting out, as if it were obvious, lively, falling tone
 12	1f6ce7ff	Cal	14.66	16.10	16.22	Alle, Mann, alle!	back to preaching, high voice
 13	1f6ce7ff	Cal	16.45	18.93	19.07	Politiker, Schauspieler,	counting them off, high voice
 14	1b65dff1	Cal	19.11	20.42	20.42	Milliardäre,	counting them off, high voice, evenly, loud
 15	1b65dff1	Cal	20.43	23.90	23.96	der lustige Dicke aus Dad Mom, einfach jeder.	counting them off, sweeping, lively, rising tone
-16	09103b46	Cal	24.00	26.82	26.82	Sobald du auch nur so 'n klein bisschen berühmt bist,	explaining, gesturing, high voice, lively, rising tone
-17	0ca3d173	Cal	26.83	29.08	29.08	wenn sie auf der Straße deinen Namen brüll'n,	explaining, gesturing
-18	55c8e3bc	Cal	29.09	30.85	30.85	so: Ey, gib mir was,	imitating a fan, high voice
+16	09103b46	Cal	24.00	26.82	26.82	Sobald du 'n bisschen berühmt bist,	explaining, gesturing, high voice, lively, rising tone
+17	0ca3d173	Cal	26.83	29.08	29.08	wenn sie deinen Namen brüll'n,	explaining, gesturing
+18	55c8e3bc	Cal	29.09	30.85	30.85	Ey, gib mir was,	imitating a fan, high voice
 19	55c8e3bc	Cal	30.86	32.52	32.87	ich will was haben von dir,	imitating a fan, high voice, lively, falling tone
 20	e6ef860b	Cal	32.91	34.65	34.66	Genau dann passiert's, okay?	secretive, emphatic, low voice
-21	c04c38c5	Cal	34.70	36.90	36.92	Du, du darfst auf die Yacht, und bäm,	building up, punching the last word, low voice, lively, falling tone
+21	c04c38c5	Cal	34.70	36.90	36.92	Du darfst auf die Yacht, und bäm,	building up, punching the last word, low voice, lively, falling tone
 22	d240dcae	Cal	36.96	39.85	40.08	schon gehörst du zu ihrem Freak-Club.	emphatic, disgusted, low voice, lively, falling tone
 23	1c737112	Jason	40.12	40.95	41.26	Wer lädt dich da ein?	dry, deadpan, low voice, lively, falling tone
 24	aeb41595	Cal	41.30	42.13	42.22	Ach, komm!	exasperated, lively, falling tone
@@ -30,30 +30,30 @@
 28	7eb6b597	Cal	49.48	52.44	52.44	Die Psychopathen haben das Sagen, Mann.	grave, emphatic, falling tone
 29	7eb6b597	Cal	52.45	53.41	53.59	Find dich damit ab.	dry, resigned, lively
 30	c7cbc7c0	Cal	53.63	56.95	56.95	Ich mein, glaub ich jetzt wirklich, dass Andrew Node	mock reasonable
-31	b1a61c51	Cal	56.96	60.50	61.40	in seiner Kläranlage Scheiße sammelt, um meine DNA zu klauen?	mock reasonable, rising
+31	b1a61c51	Cal	56.96	60.50	61.40	in der Kläranlage Scheiße sammelt, um meine DNA zu klauen?	mock reasonable, rising
 32	8bded0c3	Cal	61.65	62.02	62.61	Ja.	short, admitting it, high voice
 33	8bded0c3	Cal	62.65	63.85	64.10	Ja, tu ich, okay?	defiant, high voice, lively
 34	9e2c755e	Cal	64.14	64.75	64.89	Aber hör zu:	changing tack, high voice, loud
-35	9e2c755e	Cal	64.93	67.33	67.33	Davon lass ich mir mein Leben nicht versauen, okay?	resolute, high voice, falling tone
+35	9e2c755e	Cal	64.93	67.33	67.33	Lass ich mir nicht versauen, okay?	resolute, high voice, falling tone
 36	d882ea0a	Cal	67.34	68.85	68.85	Ich genieß mein Leben.	resolute, cheerful, falling tone
 37	d882ea0a	Cal	68.86	69.90	70.05	Kaltes Bier,	relishing it, counting off, lively
 38	6afc8eff	Cal	70.09	72.33	72.55	paar Nasen vom Schlüssel beim Feiern,	relishing it, counting off
 39	6afc8eff	Cal	72.59	74.65	74.65	Handjobs von dicken Weibern,	relishing it, lively, quietly
-40	28888a14	Cal	74.66	75.46	75.98	Angeln.	dreamy, low voice, lively, falling tone
-41	28888a14	Cal	76.02	77.02	77.02	Ich steh auf Angeln.	heartfelt, simple, low voice, lively, falling tone
+40	28888a14	Cal	74.66	75.46	75.98	Fischen.	dreamy, low voice, lively, falling tone
+41	28888a14	Cal	76.02	77.02	77.02	Ich lieb Fischen.	heartfelt, simple, low voice, lively, falling tone
 42	3adb2eb9	Jason	77.05	77.95	78.53	Gutes Leben.	dry, amused, lively
 43	3adb2eb9	Jason	78.57	79.29	79.97	Auf dich, Kumpel.	dry, toasting, low voice
 44	857cc3fb	Jason	80.01	83.80	84.06	Genieß dein Leben, bis die Typen im Anzug dir endlich mal die scheiß Fresse stopfen.	deadpan, teasing, low voice
-45	fdf1b4e7	Cal	84.10	86.12	86.12	Die wissen 'nen Scheiß über mich, Mann.	cocky, low voice
+45	fdf1b4e7	Cal	84.10	86.12	86.12	Die wissen nix über mich, Mann.	cocky, low voice
 46	fdf1b4e7	Cal	86.15	87.50	87.51	Ich hab VPN.	proud, high voice
-47	062646b8	Cal	87.55	90.10	90.23	Hey, weißt du, worum's bei Verkehrsschildern geht?	excited, quizzing, lively
+47	062646b8	Cal	87.55	90.10	90.23	Weißt du, worum's bei Schildern geht?	excited, quizzing, lively
 48	5163dd32	Jason	90.27	90.81	91.10	Sicherheit.	flat, playing along, falling tone, quietly
 49	ff9ab9a1	Cal	91.14	91.85	91.91	Kontrolle.	triumphant
 50	dcfa7461	Jason	91.95	92.98	92.98	Ist das der Flieger?	alert, interrupting, high voice, lively, rising tone
-51	cb40d0ee	Cal	92.99	94.96	94.97	Ich fahr mein Leben lang über Stoppschilder,	not listening, boasting, high voice
-52	cb40d0ee	Cal	95.01	95.75	95.80	guck mich an!	boasting
+51	cb40d0ee	Cal	92.99	94.96	94.97	Ich fahr über Stoppschilder,	not listening, boasting, high voice
+52	cb40d0ee	Cal	95.01	95.75	95.80	Schau her!	boasting
 53	ba85af78	Cal	95.84	98.05	98.06	Ich bin das blühende Leben, Mann.	boasting, self-satisfied, high voice, lively
-54	a8bf0beb	Cal	98.10	100.28	100.33	Okay, aber wenn die Cops das sehen?	winding himself up, lively
+54	a8bf0beb	Cal	98.10	100.28	100.33	Aber wenn die Cops das sehen?	winding himself up, lively
 55	a8bf0beb	Cal	100.37	101.50	101.51	Die rasten aus.	gleeful, high voice, lively
 56	82753f54	Jason	101.53	102.68	102.78	Klappe! Radar?	sharp, focused, high voice, falling tone, loud
 57	70a09bab	Cal	102.80	103.48	103.72	Oh, okay,	caught out, switching to business, low voice

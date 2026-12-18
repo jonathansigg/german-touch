@@ -1,0 +1,108 @@
+# One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
+# id	code	speaker	start	end	latest	text	direction
+001	431cb754	Jason	13.46	14.15	15.05	Okay ...	breathy, to himself, concentrating, high voice, evenly, quietly
+002	694e83bb	Jason	16.56	18.15	18.36	Oh, Fuck!	startled, ducking, high voice, evenly, quietly
+003	65ca7caf	Lucia	18.40	20.52	21.42	Was machsch du am Auto vo mire Mueter, hä?	shouting, furious, high voice, rising tone
+004	e75affd2	Jason	22.99	24.42	24.42	Du ticksch doch nöd richtig!	shaken, indignant, low voice
+005	134bd7b7	Lucia	24.45	25.20	26.10	Fick dich!	shouting, furious, high voice, lively
+006	dca56cda	Polizist 1	28.49	29.74	30.31	Hey! Hey!	shouting from a distance, high voice, rising tone
+007	dca56cda	Polizist 1	30.35	31.12	31.12	Stah blibe!	shouting, commanding, falling tone
+008	dca56cda	Jason	31.13	31.98	32.01	Shit.	under his breath, resigned, low voice, evenly
+009	c6d24134	Polizist 1	32.05	33.08	33.17	Nöd bewege!	shouting, commanding, lively, falling tone
+010	c6d24134	Lucia	33.21	33.70	34.10	Idiot.	hissed, contemptuous, low voice
+011	c219b7c3	Jason	34.14	35.10	36.00	Hesch es verbockt.	hissed, annoyed, evenly
+012	aa4d882b	Lucia	41.66	42.21	42.66	Los zue, Bro.	whispered, conspiratorial, low voice
+013	aa4d882b	Lucia	42.70	43.82	43.89	Du hesch ächt Glück.	whispered, cocky, low voice
+014	a59ffecc	Jason	43.93	44.50	45.01	Ach, ja?	dry, sarcastic, low voice, falling tone, quietly
+015	a59ffecc	Jason	45.05	45.45	45.77	Werum?	dry, sarcastic
+016	4c105126	Lucia	45.81	46.84	47.44	Isch gar nöd mis Auto.	murmured, confessing, low voice, lively, falling tone
+017	4c105126	Lucia	47.48	48.17	48.17	Gstohle.	murmured, a little proud, low voice, evenly
+018	861f4543	Jason	48.19	48.69	49.11	Gstohle?	murmured, incredulous
+019	861f4543	Jason	49.15	50.28	50.28	Vo diner Mom?	murmured, incredulous, low voice, rising tone
+020	979d683f	Lucia	50.29	51.41	51.58	Nei, für mini Mueter.	murmured, matter-of-fact, low voice, evenly
+021	979d683f	Jason	51.62	52.60	52.60	Wow.	soft laugh, breathy, quietly
+022	71da9cba	Lucia	52.62	53.50	53.50	Ruehig, Homie.	hushed, bossy, low voice, lively
+023	71da9cba	Lucia	53.51	55.40	55.74	Du bisch nöd in dr Lag, da eifach Wow z'säge.	hushed, bossy, low voice, lively, falling tone
+024	750fa324	Lucia	55.78	57.58	57.94	Mach mit, denn simmer duss, okay?	whispered, urgent, insistent, high voice, lively, falling tone
+025	524f5db4	Jason	57.98	58.32	58.43	Wow.	whispered, dry
+026	524f5db4	Lucia	58.47	59.04	59.94	Muul zue.	hissed, rising tone
+027	40febb13	Polizist 1	62.26	62.96	63.57	Alles guet, Miss?	loud, official, lively, rising tone
+028	3da7b5b5	Polizist 1	63.61	64.43	64.65	Kenned Sie dä Maa?	loud, official
+029	2b52110a	Lucia	64.69	67.00	67.90	Jo, är isch ... min Fründ.	hesitating, putting on innocence, lively
+030	7653270b	Lucia	69.05	70.21	70.99	De Wage isch neu.	putting on a smile, lively, falling tone
+031	69100c85	Lucia	71.03	73.00	73.06	Mir händ is gstritte, wer fahre darf.	casual, playing it down
+032	930a6091	Polizist 2	73.10	73.85	74.32	Ach jo?	sceptical, low voice, rising tone
+033	930a6091	Polizist 2	74.36	75.49	75.65	Mir prüefed d Schilder.	official, sceptical, evenly
+034	8aaf4fdb	Lucia	75.69	76.98	76.98	Är het wele ans Stüür,	chatty, nervous, lively, rising tone
+035	cfca5a10	Lucia	77.00	79.41	79.41	aber är fahrt wie ne Pussy, aso ...	chatty, mocking, lively, rising tone, quietly
+036	cfca5a10	Jason	79.42	79.78	79.78	Hä?	offended, high voice
+037	663186e0	Lucia	79.79	82.28	82.28	Weisch du, wer besser fahrt? Mini Abuela!	mocking, relishing it, low voice
+038	663186e0	Polizist 2	82.29	82.86	82.86	Ruhig!	firm
+039	303c17a2	Jason	82.87	83.49	83.76	Ach jo?	stung, high voice, lively, falling tone
+040	303c17a2	Jason	83.80	84.79	85.21	Du bisch ganz schön gmein!	stung, hitting back, high voice, lively, rising tone
+041	3e02b32f	Jason	85.25	86.20	86.20	Du bisch irr!	hitting back, getting louder, high voice, lively
+042	584a67be	Lucia	86.22	87.80	87.80	Säg mir nöd irr, Bro!	angry, warning, high voice, lively, falling tone
+043	f2fa1ccb	Jason	87.82	88.18	88.18	Hä?	provoking, loud
+044	f2fa1ccb	Polizist 2	88.19	89.28	89.28	Es längt jetzt!	firm, louder, lively
+045	f2fa1ccb	Jason	89.30	89.75	89.75	Irr?	provoking, taunting, high voice, loud
+046	0408bee8	Lucia	89.76	90.95	90.95	No es Wort!	threatening, close to exploding, high voice, lively
+047	0653c37e	Jason	90.96	91.56	91.74	Isch guet,	backing off
+048	0653c37e	Jason	91.75	92.62	93.21	Isch doch nur Spass.	backing off, half amused, low voice, lively
+049	177d65d1	Jason	93.25	94.22	94.26	Trotzdäm irr.	muttering, can not help it, low voice
+050	a9ce8a75	Lucia	94.30	95.30	96.20	Ich bring di um!	screaming, exploding, high voice
+051	dd1a710c	Lucia	100.36	101.15	101.87	Alles klar det dune?	out of breath, amused, high voice, lively, rising tone
+052	9368deda	Jason	101.91	102.68	103.52	Jo, passt scho.	out of breath
+053	81c03b89	Lucia	103.56	104.29	104.79	Wämmer weg da?	inviting, grinning, lively, rising tone
+054	6aae8d66	Jason	104.83	105.01	105.77	Jo.	dry
+055	d8f4ea21	Lucia	105.81	106.48	106.81	Ich fahr.	self-assured, low voice, lively, falling tone
+056	c7cac7cd	Jason	106.85	107.60	108.50	Okay.	breathy, giving in, low voice, quietly
+057	b5672306	Jason	116.29	117.07	117.97	Okay, fahr da ine.	hushed, focused, evenly
+058	a401803b	Jason	120.06	120.85	121.34	Motor us,	hushed, focused, low voice, evenly
+059	a401803b	Jason	121.38	122.10	123.00	abe.	hushed, commanding, low voice, evenly
+060	13ba5fab	Lucia	125.83	126.24	126.63	Chömed die?	whispered, tense
+061	13ba5fab	Jason	126.67	127.01	127.91	Wart no.	whispered, calm, low voice
+062	00a3b97e	Jason	129.79	130.93	131.83	Ächt, für dini Mom gstohle?	low, amused, curious
+063	ee3e94b4	Lucia	132.13	133.92	134.37	Si wott jetzt Immobilie verchaufe.	quiet, matter-of-fact, low voice, lively
+064	27971f24	Lucia	134.41	136.42	137.32	Wotsch da öppis reisse, muess dr Uftritt stimme.	quiet, explaining with a smile, low voice
+065	385840a6	Jason	137.87	138.22	138.75	Guet,	teasing, high voice
+066	385840a6	Jason	138.79	140.76	141.66	mach vorhär villicht anderi Schilder dra.	teasing, dry, lively, falling tone, quietly
+067	4853e09d	Lucia	142.02	142.59	143.49	Guete Tipp.	dry, flirting, low voice, rising tone
+068	5a098408	Jason	144.22	144.51	145.19	Okay,	quiet, relaxing
+069	5a098408	Jason	145.23	145.93	146.83	ich glaub, die sind wäg.	relieved, lively, rising tone, loud
+070	6cb0a956	Jason	146.92	149.31	150.21	Denn bisch mi jetzt los und chasch ...	awkward, polite, low voice
+071	816dd2d0	Jason	150.70	151.51	152.00	is Bett?	awkward, low voice
+072	951efa32	Lucia	152.04	152.33	152.97	Is Bett?	incredulous, high voice, loud
+073	951efa32	Lucia	153.01	153.94	154.84	Din Scheiss Ernscht?	incredulous, laughing, high voice, lively, rising tone
+074	b87fc0f7	Jason	155.94	156.39	157.29	Ich bin Jason.	warm, quiet, low voice
+075	ca29644a	Lucia	157.71	158.27	159.17	Lucia.	smiling
+076	01f554c1	Lucia	159.98	160.82	161.72	Chumm, jetzt wird's luschtig.	playful, seductive, low voice, lively
+077	4864692a	Jason	182.70	185.50	185.91	Unglaublich, dass ich mit ere Autodiebin zämewohn.	teasing, affectionate, lively
+078	4ea3f5a9	Lucia	185.95	187.28	187.37	Mit ere erfolgriiche,	proud, playful, high voice, falling tone
+079	4ea3f5a9	Lucia	187.41	188.97	189.24	und für mich isch dä nöd mal.	playful, defending herself, high voice
+080	dc6c913c	Lucia	189.28	190.65	190.65	Und entschuldigung mal,	mock outrage, high voice
+081	dc6c913c	Lucia	190.66	193.00	193.16	du bisch ja wohl um einiges schlimmer.	mock outrage, high voice, lively, falling tone
+082	f21fbca2	Lucia	193.20	195.52	196.33	Ich weiss genau, was du mit dene Typä triibsch.	knowing, probing, high voice, lively, falling tone
+083	fff25847	Jason	196.37	197.05	197.95	Weli Typä?	evasive, flat, evenly
+084	3c045d50	Lucia	198.00	199.46	199.46	Die wo di letschti abgholt händ.	insisting, lively, falling tone
+085	4a4af9dd	Lucia	199.47	202.15	202.53	Chunnsch total ufgdreit heim, mit eme Bündel Gäld.	insisting, eager
+086	10608609	Jason	202.57	203.83	204.73	Isch halt schnälls Gäld.	low, shrugging it off, low voice, lively, falling tone
+087	1e9e2284	Lucia	206.03	206.75	207.24	Ich bruuch au Gäld.	eager, pleading, high voice, loud
+088	1e9e2284	Lucia	207.28	208.35	208.90	Nimm mi doch mit.	eager, coaxing
+089	03476bd3	Lucia	208.94	209.84	210.18	Schiesse chan i au.	self-assured, low voice, lively, falling tone
+090	e90e3761	Jason	210.22	211.95	212.28	Lu, s Läbe isch nüt für dich.	gentle, serious, falling tone
+091	e90e3761	Jason	212.32	213.10	213.37	Isch für niemer.	gentle, serious, high voice
+092	36655216	Jason	213.41	214.95	214.95	Chumm, ich füehr di schick us.	coaxing, warm
+093	4c9f7e8a	Jason	214.96	216.00	216.00	Mir gönd bummle.	coaxing, warm
+094	c03065a6	Jason	216.01	218.89	219.61	Und denn setzed mir is i Rueh hi und machet en Plan,	reasoning, patient, lively, quietly
+095	c03065a6	Jason	219.65	220.53	221.43	dä nöd Scheisse isch.	pointed, losing patience, high voice, rising tone
+096	8e068153	Lucia	223.04	224.03	224.93	So en Bullshit.	bitter, quiet, low voice
+097	a44aacc3	Lucia	225.16	226.18	226.61	Denn mach ich's halt elei.	defiant, high voice
+098	f7ab5383	Jason	226.65	227.49	227.84	Wirsch du nöd.	firm, high voice, lively
+099	760dd04a	Lucia	227.88	228.88	229.78	Wer seit's, verdammt?	sharp, angry, walking off, high voice, lively
+100	886374f5	Ansage	255.43	257.15	257.26	En kostelose Aaruf vo	recorded phone announcement, neutral, lively, falling tone
+101	5a711911	Lucia	257.30	258.64	259.06	Lucia Caminos.	flat, speaking her name for a recording, lively, quietly
+102	af4fc2cd	Ansage	259.10	260.23	260.55	ere Insassin vo dr	recorded phone announcement, neutral, lively
+103	13048a3d	Ansage Anstalt	260.59	262.09	262.68	Justizvollzugsanstalt Hamlet.	recorded phone announcement, bored, lively, falling tone
+104	254f2ed2	Lucia	262.72	263.06	263.52	Hallo?	hopeful, over the phone
+105	76a0d174	Jason	263.56	263.98	264.57	Lucia,	quiet, stunned, high voice
+106	76a0d174	Jason	264.61	265.32	266.22	bisch das würkli du?	quiet, moved

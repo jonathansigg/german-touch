@@ -1,6 +1,6 @@
 # What each release contains
 
-No release yet. In the repository (state 2026-12-15):
+No release yet. In the repository (state 2026-12-18; audio re-recorded in parts, not yet released):
 
 | Scene | Content | Lines |
 |---|---|---|

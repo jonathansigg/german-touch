@@ -1,7 +1,7 @@
 # One spoken take per row. Times are seconds on the game's voice track; latest = the take must be over by then.
 # id	code	speaker	start	end	latest	text	direction
 01	8e4b6b91	Lucia	1.15	4.30	5.00	Nein, wartet! Ich hab gesagt, wartet! Ich muss zurück!	screaming, desperate
-02	67969e28	Lucia	5.08	10.15	10.28	Lasst mich los! Ich muss zurück ins Café, ihr versteht das nicht! Ich muss zurück ins Café!	screaming, desperate
+02	67969e28	Lucia	5.08	10.15	10.28	Lasst mich los! Ihr versteht das nicht, ich muss zurück ins Café!	screaming, desperate
 03		Beamtin	11.95	13.04	13.15	Was will die denn?	puzzled
 04		Beamter	13.19	15.90	16.40	Irgendwas mit 'nem Café. Hat da was vergessen?	shrugging
 05	aea60dce	Beamtin	19.05	19.60	20.10	Geht schon!	straining
@@ -19,15 +19,15 @@
 17	e6c47d02	Lucia	38.80	39.36	39.40	Nein!	desperate
 18	f19592a4	Beamtin	39.42	39.84	40.15	Lady.	firm
 19	f19592a4	Beamtin	40.30	41.80	42.30	Was ist in dem Café?	insistent
-20	498dc297	Polizistin	42.60	45.71	45.88	Verstanden. Jepp, verstanden. Okay. Wir sind hier.	into the radio
-21	5b48660c	Wirt	45.91	46.90	46.97	Oye, endlich!	annoyed
+20	498dc297	Polizistin	42.60	45.71	45.88	Verstanden. Jepp. Okay. Wir sind hier.	into the radio
+21	5b48660c	Wirt	45.91	46.90	46.97	Endlich!	annoyed
 22	2e060b88	Wirt	46.99	48.26	48.62	Die ist weg und lässt es hier!	outraged
 23	38bd20f6	Wirt	48.64	50.30	50.20	Was sollen wir denn damit machen?	outraged
 24	7d17a9ae	Wirt	50.22	51.75	51.83	Mir brennen die frijoles an!	stressed
 25	8e6b4c55	Polizistin	51.85	54.50	54.70	Ja, wir haben das Baby. Ich brauch sofort das Jugendamt hier.	into the radio
 26	431538c6	Wirt	54.75	56.00	56.04	Können Sie es mitnehmen?	impatient
 27	51345504	Wirt	56.06	58.46	58.55	Das ist doch kein Kindergarten hier, coño!	annoyed
-28	5f7ef199	Polizistin	58.58	60.15	60.25	Okay, ich hab da angerufen,	calm
+28	5f7ef199	Polizistin	58.58	60.15	60.25	Okay, ich hab angerufen,	calm
 29	9c936bc1	Polizistin	60.27	61.85	61.92	die schicken jemanden, so schnell es geht.	calm
 30	820c36b3	Polizistin	61.96	64.43	65.60	Bis dahin müssen Sie einfach noch durchhalten.	calm
 31	b7cc2236	Lucia	66.35	67.10	67.78	Ich hab keine Chance,	defeated
@@ -39,8 +39,8 @@
 37	fed1b040	Stefanie	81.95	83.91	84.10	Das Sorgerecht ist was anderes.	gentle, serious
 38	f02611ad	Stefanie	84.15	87.01	87.50	Darüber entscheidet die Jugend- und Familienbehörde.	matter-of-fact
 39	188ce27a	Stefanie	87.60	89.71	90.20	Besuchsrecht kriegen Sie wohl nicht sofort,	gentle
-40	0ab846d1	Stefanie	90.30	92.20	92.28	aber wenn Sie sich wieder einfügen,	encouraging
-41	3f38afd5	Stefanie	92.30	95.44	95.78	zeigen, dass Sie dazugehören, ein Zuhause, ein Job ...	encouraging
+40	0ab846d1	Stefanie	90.30	92.20	92.28	aber wenn Sie sich einfügen,	encouraging
+41	3f38afd5	Stefanie	92.30	95.44	95.78	zeigen, dass Sie dazugehören, Zuhause und Job ...	encouraging
 42	288b827b	Stefanie	95.83	98.43	99.60	das sind alles Schritte in die richtige Richtung.	warm, encouraging
 43	71669430	Stefanie	99.74	100.96	101.36	Ich seh hier im Formular,	reading
 44	4bbc48dc	Stefanie	101.41	104.55	104.95	als Wohnsitz haben Sie die Adresse des Vaters angegeben:	careful

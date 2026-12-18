@@ -19,10 +19,19 @@ static const BYTE words_getter[4] = { 0x48, 0x8B, 0x41, 0x08 };                 
 
 typedef void *(*resolve_t)(void *ctx, unsigned key, void *flag, void *out);
 typedef struct { void *vt; const char *words; } tobj_t;
-typedef struct { unsigned key; volatile LONG state; tobj_t obj; } text_t;   /* state: 0 unseen, 1 ours, 2 refused */
+typedef struct { unsigned key; int gsw; volatile LONG state; tobj_t obj; } text_t;   /* state: 0 unseen, 1 ours, 2 refused; gsw: from a -gsw.ftt file */
 
 static text_t *texts;
 static int ntexts;
+/* The in-game menu switch (mod.c polls its settings file): 0 = serve nothing of ours, as if not installed. */
+static volatile LONG ft_enabled = 1;
+/* Dialect from the same menu: 0 = Hochdeutsch (files without suffix), 1 = Mundart (files named *-gsw.ftp / *-gsw.ftt,
+   falling back per patch target or text key to the default files). */
+static volatile LONG ft_dialect = 0;
+static int is_gsw_name(const WCHAR *n) {
+    size_t len = wcslen(n);
+    return len > 8 && _wcsnicmp(n + len - 8, L"-gsw.", 5) == 0;
+}
 static volatile resolve_t text_orig;
 static BYTE *text_site, *text_page;
 static BYTE text_jmp[8];          /* what the site holds once hooked */
@@ -49,11 +58,12 @@ static void log_key(unsigned key, void *r) {
 }
 
 static int text_cmp(const void *a, const void *b) {
-    unsigned x = ((const text_t *)a)->key, y = ((const text_t *)b)->key;
-    return x < y ? -1 : x > y;
+    const text_t *x = a, *y = b;
+    if (x->key != y->key) return x->key < y->key ? -1 : 1;
+    return x->gsw - y->gsw;
 }
 
-static void load_text_file(const WCHAR *path, const WCHAR *name) {
+static void load_text_file(const WCHAR *path, const WCHAR *name, int gsw) {
     HANDLE h = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
     if (h == INVALID_HANDLE_VALUE) { logf_("text %ls: cannot open", name); return; }
     LARGE_INTEGER sz; GetFileSizeEx(h, &sz);
@@ -81,6 +91,7 @@ static void load_text_file(const WCHAR *path, const WCHAR *name) {
         while (*eq == ' ' || *eq == '\t') eq++;
         texts = grow(texts, ntexts, sizeof *texts);
         texts[ntexts].key = (unsigned)key;
+        texts[ntexts].gsw = gsw;
         texts[ntexts].obj.words = eq;      /* points into buf, which is never freed */
         ntexts++, n++;
     }
@@ -98,33 +109,41 @@ static void load_texts(const WCHAR *dir) {
     do {
         WCHAR path[MAX_PATH];
         _snwprintf(path, MAX_PATH, L"%ls\\%ls\\%ls", dir, mod_name, fd.cFileName);
-        load_text_file(path, fd.cFileName);
+        load_text_file(path, fd.cFileName, is_gsw_name(fd.cFileName));
     } while (FindNextFileW(f, &fd));
     FindClose(f);
     if (!ntexts) return;
     qsort(texts, ntexts, sizeof *texts, text_cmp);
-    int w = 0;                                   /* same key twice: the later file wins */
+    int w = 0;                                   /* same key and variant twice: the later file wins */
     for (int i = 0; i < ntexts; i++) {
-        if (w && texts[w - 1].key == texts[i].key) { texts[w - 1] = texts[i]; continue; }
+        if (w && texts[w - 1].key == texts[i].key && texts[w - 1].gsw == texts[i].gsw) { texts[w - 1] = texts[i]; continue; }
         texts[w++] = texts[i];
     }
     ntexts = w;
 }
 
-static text_t *text_find(unsigned key) {
+static text_t *text_find_v(unsigned key, int gsw) {
     int lo = 0, hi = ntexts - 1;
     while (lo <= hi) {
         int mid = (lo + hi) / 2;
-        if (texts[mid].key == key) return &texts[mid];
-        if (texts[mid].key < key) lo = mid + 1; else hi = mid - 1;
+        text_t *t = &texts[mid];
+        int c = t->key != key ? (t->key < key ? -1 : 1) : t->gsw - gsw;
+        if (c == 0) return t;
+        if (c < 0) lo = mid + 1; else hi = mid - 1;
     }
     return NULL;
+}
+
+/* Mundart: the -gsw text of the key if there is one, else the default text. */
+static text_t *text_find(unsigned key) {
+    text_t *t = ft_dialect ? text_find_v(key, 1) : NULL;
+    return t ? t : text_find_v(key, 0);
 }
 
 static void *text_hook(void *ctx, unsigned key, void *flag, void *out) {
     void *r = text_orig(ctx, key, flag, out);     /* always: whatever it does to `out` stays as it is */
     if (textlog) log_key(key, r);
-    text_t *t = r ? text_find(key) : NULL;
+    text_t *t = (r && ft_enabled) ? text_find(key) : NULL;
     if (!t || t->state == 2) return r;
     void **vt = *(void ***)r;
     if (t->state == 0) {

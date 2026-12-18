@@ -23,7 +23,7 @@
    "clean": true
   }
  ],
- "echo": "replace",
+ "echo": "none",
  "preview": [
   0,
   129.8

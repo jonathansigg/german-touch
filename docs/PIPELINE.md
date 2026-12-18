@@ -7,7 +7,7 @@ From a scene recording to a `.ftp` patch.
 - Windows, Python 3.9+, `pip install -r requirements.txt` (numpy, PyTorch CPU, Demucs, Zopfli).
 - `ffmpeg` and `ffprobe` on `PATH`.
 - MSYS2 with `pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-opus`. libopus is loaded from `C:\msys64\mingw64\bin`, or from `OPUS_DLL_DIR`.
-- Linux works too: the system's `libopus.so.0`, a venv with `requirements.txt` (the default PyPI PyTorch uses the GPU), `mingw-w64-gcc` and Wine for the DLL. `dll/build.sh` replaces `dll\build.ps1` (`-t` for the test, `-s` for the scene) and `installer/install.sh <runner folder>` copies the mod into a runner; the tools take the same arguments with `/`.
+- Linux works too: the system's `libopus.so.0`, a venv with `requirements.txt` (the default PyPI PyTorch uses the GPU), `mingw-w64-gcc` and Wine for the DLL. `dll/build.sh` replaces `dll\build.ps1` (`-t` for the test, `-s` for the scene) and `installer/install.sh <runner folder>` copies the mod into a runner (and `vise/german_touch.luau` into its `bin/scripts/`, the in-game on/off menu; the DLL polls `bin/scripts/.data/german_touch.json` once a second); the tools take the same arguments with `/`.
 - A copy of the game at the supported build. It is only read.
 - The scene recording in `input/<id>/` (ignored by git), where `<id>` is the scene id, for example `ch01-cs01`.
 
@@ -48,9 +48,15 @@ python -I tools\assemble_lines.py scenes\ch01-cs02\scene.json
 
 It reads one file per line from `input/<id>/lines/<line id>.*`, trims and levels it, and places it at its time; a take too long for its slot is sped up by at most 15 %, beyond that it is refused. `"clean": true` on the `dubs` entry skips the voice separation of the recording. `line_repeats` copies a span that the game has twice on its track: in `ch01-cs02`, the first 9.93 s of the bank are a copy of what follows.
 
+`"match_level": true` (default off) gives each speaker of the scene one constant gain, at most 6 dB either way, so that the voiced level of the speaker's takes equals that of the same speaker's English lines on the original voice track (`work/<id>/stems/t0_*.wav` at the `lines.tsv` windows, same measurement for both). The dynamics of the takes stay; a take that would then clip is scaled down alone, as before. The tool prints, per speaker, the German level, the original level and the gain; use it when a voice sits clearly too quiet or too loud next to the others. On in `ch01-cs01`, `ch01-m01`, `ch01-m02`.
+
 `split_takes.py` cuts one long take of a speaker into line files at its pauses. `"english_edge_max_s": 0` keeps the English line that follows the dubbed part whole (by default, speech touching the edge is removed, up to 1.5 s).
 
 Set `DEMUCS_REPO` to a folder with the `htdemucs` model to use a local copy of it.
+
+### Recording a scene without waste
+
+`tools/fit_check.py <scene>` estimates before any credit is spent whether each German line fits its window (`latest - start`; for `clips.tsv` the room of the original clip, with `--game`): syllables over the speaker's measured rate, plus pauses, times a safety factor of 1.2; a line that would need more than x1.15 is flagged TOO LONG, with the syllables it may have at most. `--calibrate` compares the estimate with the takes chosen so far. `tools/record_scene.py <scene> <speaker> --floor <credits>` then builds one prompt per speaker (all lines in `lines.tsv` order, the speaker's baseline tags on every line, `[long pause]` between lines, voice and model per speaker), refuses lines that are too long and a run that would leave fewer than `--floor` credits, and records one pass at a time into `input/<id>/raw/`. Use `--dry-run` first, `--retake 12,13` for single lines.
 
 ### Notes
 

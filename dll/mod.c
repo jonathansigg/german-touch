@@ -14,6 +14,17 @@
  *
  * It also serves texts from <dll dir>\<name>\*.ftt in place of the game's (text.c).
  *
+ * Dialect: files named *-gsw.ftp / *-gsw.ftt are the Mundart variant, the others the default (Hochdeutsch). The
+ * menu setting "dialect" ("hochdeutsch" or "mundart") in the same file picks the variant. In Mundart a default
+ * patch is skipped only where a -gsw patch covers its range, and a default text only where a -gsw text of the
+ * same key exists, so a scene without Mundart files keeps playing Hochdeutsch. Same limit as on/off.
+ *
+ * Menu switch: the VISE script vise\german_touch.luau stores {"enabled": true|false} in
+ * <runner>\bin\scripts\.data\<name with _>.json (the DLL is in <runner>\mods). A thread checks that file about
+ * once a second; while it says false, reads and text lookups pass through untouched, as if the mod were not
+ * installed. Only what is read or looked up afterwards changes: audio already loaded or playing and subtitles
+ * already shown or cached by the game stay as they are until the game loads them again.
+ *
  * Log: <dll dir>\<name>.log
  */
 #define WIN32_LEAN_AND_MEAN
@@ -81,6 +92,7 @@ static void crc_init(void) {
 typedef struct { ULONGLONG w; DWORD n, src; BYTE t; const BYTE *data; } op_t;
 typedef struct {
     WCHAR name[128];          /* .ftp file name */
+    int gsw;                  /* file name ends in -gsw.ftp: the Mundart variant */
     int group;                /* index in groups[] (target archive) */
     ULONGLONG off, len;
     DWORD crc_orig, crc_new, nops;
@@ -108,6 +120,8 @@ static int group_of(const WCHAR *rpf) {
     groups[ngroups].h = INVALID_HANDLE_VALUE;
     return ngroups++;
 }
+
+static int is_gsw_name(const WCHAR *n);
 
 static void load_patches(const WCHAR *dir) {
     WCHAR pat[MAX_PATH];
@@ -143,10 +157,11 @@ static void load_patches(const WCHAR *dir) {
         int wn = MultiByteToWideChar(CP_UTF8, 0, (const char *)buf + 38, nl, rpf, 127);
         rpf[wn > 0 ? wn : 0] = 0;
         wcsncpy(p->name, fd.cFileName, 127);
+        p->gsw = is_gsw_name(fd.cFileName);
         p->ops = buf + 38 + nl; p->ops_end = buf + got;
         int clash = -1;
         for (int i = 0; i < npatches; i++)
-            if (_wcsicmp(groups[patches[i].group].rpf, rpf) == 0 &&
+            if (patches[i].gsw == p->gsw && _wcsicmp(groups[patches[i].group].rpf, rpf) == 0 &&
                 p->off < patches[i].off + patches[i].len && patches[i].off < p->off + p->len) clash = i;
         if (clash >= 0) {
             logf_("patch %ls: overlaps %ls in %ls, skipped", p->name, patches[clash].name, rpf);
@@ -162,6 +177,80 @@ static void load_patches(const WCHAR *dir) {
 }
 
 #include "text.c"
+
+/* ------------------------------------------------------------------ menu switch */
+static WCHAR cfg_path[MAX_PATH];
+
+static const char *cfg_value(const char *s, const char *key) {
+    const char *k = strstr(s, key);
+    if (!k) return NULL;
+    k += strlen(key);
+    while (*k == ' ' || *k == '\t' || *k == '\r' || *k == '\n') k++;
+    if (*k != ':') return NULL;
+    k++;
+    while (*k == ' ' || *k == '\t' || *k == '\r' || *k == '\n') k++;
+    return k;
+}
+
+/* Tolerant: the first "enabled" key followed by false or 0 switches off; anything else (missing file, garbage,
+   true, a wrapper object around the key) means on. "dialect": "mundart" selects the -gsw files; anything else
+   means Hochdeutsch. */
+static void cfg_parse(const char *s, int *on, int *mundart) {
+    const char *k = cfg_value(s, "\"enabled\"");
+    *on = !(k && (strncmp(k, "false", 5) == 0 || *k == '0'));
+    k = cfg_value(s, "\"dialect\"");
+    *mundart = k && *k == '"' && _strnicmp(k + 1, "mundart\"", 8) == 0;
+}
+
+static void cfg_read(int *on, int *mundart) {
+    char buf[4096];
+    *on = 1; *mundart = 0;
+    HANDLE h = CreateFileW(cfg_path, GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE, NULL, OPEN_EXISTING, 0, NULL);
+    if (h == INVALID_HANDLE_VALUE) return;
+    DWORD got = 0;
+    if (!ReadFile(h, buf, sizeof buf - 1, &got, NULL)) got = 0;
+    CloseHandle(h);
+    buf[got] = 0;
+    cfg_parse(buf, on, mundart);
+}
+
+static void cfg_apply(int on, int mundart, const char *how) {
+    if (InterlockedExchange(&ft_enabled, on) != on) logf_("%s by menu%s", on ? "enabled" : "disabled", how);
+    if (InterlockedExchange(&ft_dialect, mundart) != mundart) logf_("dialect: %s%s", mundart ? "mundart" : "hochdeutsch", how);
+}
+
+static DWORD WINAPI cfg_thread(LPVOID unused) {
+    (void)unused;
+    ULONGLONG last = 0, lastsize = (ULONGLONG)-1;
+    for (;; Sleep(1000)) {
+        WIN32_FILE_ATTRIBUTE_DATA a;
+        ULONGLONG t = 0, sz = 0;
+        if (GetFileAttributesExW(cfg_path, GetFileExInfoStandard, &a)) {
+            t = ((ULONGLONG)a.ftLastWriteTime.dwHighDateTime << 32) | a.ftLastWriteTime.dwLowDateTime;
+            sz = ((ULONGLONG)a.nFileSizeHigh << 32) | a.nFileSizeLow;
+        }
+        if (t == last && sz == lastsize) continue;
+        last = t; lastsize = sz;
+        int on = 1, m = 0;
+        if (t) cfg_read(&on, &m);
+        cfg_apply(on, m, "");
+    }
+}
+
+static void start_cfg(const WCHAR *dir) {
+    WCHAR stem[MAX_PATH];
+    wcsncpy(stem, mod_name, MAX_PATH - 1); stem[MAX_PATH - 1] = 0;
+    for (WCHAR *c = stem; *c; c++) if (*c == L'-') *c = L'_';
+    _snwprintf(cfg_path, MAX_PATH, L"%ls\\..\\bin\\scripts\\.data\\%ls.json", dir, stem);
+    WIN32_FILE_ATTRIBUTE_DATA a;
+    if (GetFileAttributesExW(cfg_path, GetFileExInfoStandard, &a)) {
+        int on, m;
+        cfg_read(&on, &m);
+        cfg_apply(on, m, " (at start)");
+    }
+    HANDLE t = CreateThread(NULL, 0, cfg_thread, NULL, 0, NULL);
+    if (t) CloseHandle(t);
+}
 
 static BOOL read_at(HANDLE h, ULONGLONG pos, BYTE *dst, DWORD n) {
     while (n) {
@@ -314,18 +403,34 @@ static DWORD lookup(HANDLE h) {
 /* ------------------------------------------------------------------ hooks */
 static volatile LONG n_patched_reads, n_pending, n_apc_skipped;
 
+/* Whether patch i takes part in reads now. Hochdeutsch: the default patches. Mundart: every -gsw patch, and a default
+   patch only while no usable -gsw patch covers any of its range (a scene without Mundart files stays Hochdeutsch). */
+static int patch_active(int i) {
+    patch_t *p = &patches[i];
+    if (p->state != 1) return 0;
+    if (!ft_dialect) return !p->gsw;
+    if (p->gsw) return 1;
+    for (int j = 0; j < npatches; j++) {
+        patch_t *q = &patches[j];
+        if (q->gsw && q->state != 2 && q->group == p->group && p->off < q->off + q->len && q->off < p->off + p->len) return 0;
+    }
+    return 1;
+}
+
 static int overlaps(int g, LONGLONG pos, ULONG length) {
+    if (!ft_enabled) return 0;                 /* switched off in the menu: every read passes through */
     for (int i = 0; i < npatches; i++) {
         patch_t *p = &patches[i];
-        if (p->group == g && p->state == 1 && (ULONGLONG)pos < p->off + p->len && (ULONGLONG)pos + length > p->off) return 1;
+        if (p->group == g && patch_active(i) && (ULONGLONG)pos < p->off + p->len && (ULONGLONG)pos + length > p->off) return 1;
     }
     return 0;
 }
 
 static void apply(int g, LONGLONG pos, BYTE *buf, ULONG_PTR got, int pending) {
+    if (!ft_enabled) return;                   /* switched off while this read was in flight */
     for (int i = 0; i < npatches; i++) {
         patch_t *p = &patches[i];
-        if (p->group != g || p->state != 1) continue;
+        if (p->group != g || !patch_active(i)) continue;
         ULONGLONG a = max((ULONGLONG)pos, p->off), b = min((ULONGLONG)pos + got, p->off + p->len);
         if (a >= b) continue;
         ULONGLONG ra = a - p->off, rb = b - p->off;     /* range inside the patch */
@@ -449,6 +554,7 @@ static void start(HMODULE self) {
     readlog = GetFileAttributesW(path) != INVALID_FILE_ATTRIBUTES;
     if (readlog) logf_("readlog: every archive read logged (readlog.on)");
     start_texts(dir);
+    start_cfg(dir);
     if (!npatches) return;
     qif = (NtQueryInformationFile_t)GetProcAddress(GetModuleHandleA("ntdll.dll"), "NtQueryInformationFile");
     orig_close = (NtClose_t)hook_syscall_stub("NtClose", (void *)hook_close);

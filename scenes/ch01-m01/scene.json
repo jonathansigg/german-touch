@@ -26,11 +26,12 @@
    "clean": true
   }
  ],
- "echo": "add",
+ "echo": "none",
  "preview": [
   70,
   146
  ],
+ "match_level": true,
  "lines": "lines.tsv",
  "subtitles": {
   "edits": "subtitles.txt"

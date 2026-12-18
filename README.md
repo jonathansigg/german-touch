@@ -44,6 +44,12 @@ Gezählt sind Untertitel-Einträge mit gesprochenen Wörtern im ersten Textabsch
 - ein PC-Runner, der Mods lädt (getestet mit LarpCity)
 - kein anderer Dub-Mod gleichzeitig: German Touch und French Touch müssen einzeln benutzt werden
 
+## Menü zum Ein- und Ausschalten
+
+Läuft der Mod im Runner mit VISE (Skripterweiterung, Menü mit F4 oder Einfg), legt `installer/install.sh` das Skript `vise/german_touch.luau` nach `bin/scripts/` (nur unter Linux, wenn der Ordner existiert). Im Menü gibt es dann die Seite „German Touch“ mit dem Schalter „German dub active“. Aus: Der Mod verhält sich wie nicht installiert, ohne Neustart des Spiels. Die DLL prüft die Einstellung etwa einmal pro Sekunde (`bin/scripts/.data/german_touch.json`). Schon geladener Ton und schon angezeigte oder vom Spiel gemerkte Untertitel bleiben, bis das Spiel sie neu lädt; die nächste Szene folgt dem Schalter.
+
+Die Aktion „Dialect“ darunter wechselt zwischen „Hochdeutsch“ (Standard) und „Mundart (Swiss German)“. Mundart-Dateien enden auf `-gsw.ftp` bzw. `-gsw.ftt` und liegen neben den übrigen Dateien in `mods/german-touch/`; wo eine Szene keine hat, bleibt es Hochdeutsch. Es gilt dieselbe Grenze wie beim Schalter: Neu geladener Ton und neu abgefragte Texte folgen der Einstellung, bereits Geladenes erst beim nächsten Laden. Die DLL schreibt „dialect: mundart“ bzw. „dialect: hochdeutsch“ ins Log.
+
 ## Selbst bauen
 
 Nötig sind Python 3.9+, ffmpeg, libopus, Demucs und für die DLL MinGW-w64. Einzelheiten in [docs/PIPELINE.md](docs/PIPELINE.md).

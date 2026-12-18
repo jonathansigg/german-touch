@@ -23,12 +23,13 @@
    "clean": true
   }
  ],
- "echo": "replace",
+ "echo": "none",
  "match_tone": true,
  "preview": [
   0,
   28
  ],
+ "match_level": true,
  "lines": "lines.tsv",
  "subtitles": {
   "edits": "subtitles.txt"
